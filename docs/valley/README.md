@@ -17,7 +17,8 @@
 ## 素材来源
 
 - **山谷背景**由内置图像生成工具为本项目制作。提示描述原创 16-bit 田园全景，使用蓝天、远山、河流、石径以及右侧的木屋，前景留出放置可交互宠物的空间。没有提交参考图片或外部游戏素材。WebP 文件位于 `frontend/src/assets/valley/valley.webp`。
-- **边牧、猫咪与标志**由 [像素绘制脚本](../../scripts/draw-valley-sprites.py)在 64×64 网格原创绘制，使用透明背景。两种伙伴每种有八行动画，每行六帧。边牧的黑白毛色借鉴用户的角色方向，身体和动作由脚本重画。
+- **边牧与标志**直接使用用户提供的[八行六列像素图](assets/lucky-dog-frames.png)。[打包脚本](../../scripts/pack-lucky-dog.mjs)切分原图并去除与边缘相连的浅灰底。项目标志来自原图的坐姿帧，同步用于站内头像、浏览器标签页与 GitHub README。
+- **猫咪**由 [像素绘制脚本](../../scripts/draw-valley-sprites.py)在 64×64 网格绘制，每种动作六帧。
 - **图标与旅行地图**由项目代码绘制。中文正文使用系统字体。截图与 GIF 由 Playwright 实际画面生成。上述资产未引入第三方素材包或再分发字体；项目未声明开源许可证。
 
 ## 浏览器复现
@@ -38,4 +39,11 @@ export LUCKY_VALLEY_ARTIFACTS="$(mktemp -d /tmp/lucky-valley-capture-XXXXXX)"
 
 ```bash
 .venv-2/bin/python scripts/pack-valley-demo.py "$LUCKY_VALLEY_ARTIFACTS" docs/valley/media --font /path/to/chinese-font.ttf
+```
+
+更新用户提供的小狗素材时，先安装前端依赖和本机 Chromium，再执行：
+
+```bash
+node scripts/pack-lucky-dog.mjs
+cp frontend/src/assets/valley/lucky-mark.png docs/valley/media/logo.png
 ```

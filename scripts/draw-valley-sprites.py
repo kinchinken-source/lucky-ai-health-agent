@@ -1,4 +1,4 @@
-"""Draw the original Lucky Valley sprites on a 64px grid. Requires Pillow."""
+"""Draw the original Lucky Valley cat sprites on a 64px grid. Requires Pillow."""
 from pathlib import Path
 
 from PIL import Image, ImageDraw
@@ -17,14 +17,13 @@ MOSS = "#32664c"
 GOLD = "#ffca68"
 
 
-def frame(species: str, pose: str, tick: int) -> Image.Image:
+def frame(pose: str, tick: int) -> Image.Image:
     """All poses reuse the coat, eyes, ears and collar at the same scale."""
     cell = Image.new("RGBA", (SIZE, SIZE))
     draw = ImageDraw.Draw(cell)
-    cat = species == "cat"
-    coat = "#93563c" if cat else "#363433"
-    dark = "#684036" if cat else "#292626"
-    highlight = "#ba7d51" if cat else "#56504a"
+    coat = "#93563c"
+    dark = "#684036"
+    highlight = "#ba7d51"
     sleeping = pose == "sleep"
     seated = pose == "sit"
     moving = pose in ("walk", "run")
@@ -46,12 +45,8 @@ def frame(species: str, pose: str, tick: int) -> Image.Image:
     wag = (0, -3, -5, -3, 0, 2)[tick] if not sleeping else 3
     poly([(21, 37), (13, 36), (8, 30), (6, 22 + wag), (2, 24 + wag),
           (3, 33 + wag), (8, 41), (17, 44)], dark, y=dy, outline=INK)
-    if cat:
-        poly([(2, 24 + wag), (3, 22 + wag), (6, 22 + wag), (7, 27 + wag),
-              (4, 28 + wag)], highlight, y=dy)
-    else:
-        poly([(2, 24 + wag), (3, 21 + wag), (6, 22 + wag), (7, 27 + wag),
-              (4, 28 + wag)], SHADE, y=dy, outline=INK)
+    poly([(2, 24 + wag), (3, 22 + wag), (6, 22 + wag), (7, 27 + wag),
+          (4, 28 + wag)], highlight, y=dy)
 
     if sleeping:
         poly([(9, 44), (15, 36), (24, 33), (39, 35), (47, 41), (52, 48),
@@ -93,12 +88,8 @@ def frame(species: str, pose: str, tick: int) -> Image.Image:
 
     face_y = dy + (10 if sleeping else -1 if moving else 0)
     face_x = dx + (2 if moving or sleeping else 0)
-    left_ear = ([(26, 23), (25, 10), (27, 6), (37, 17)] if cat else
-                [(27, 25), (23, 23), (20, 19), (20, 14), (23, 11),
-                 (30, 9), (34, 10), (36, 15), (32, 21)])
-    right_ear = ([(42, 16), (49, 6), (52, 9), (53, 24)] if cat else
-                 [(41, 15), (44, 10), (49, 8), (54, 10), (58, 13),
-                  (59, 18), (56, 22), (50, 24)])
+    left_ear = [(26, 23), (25, 10), (27, 6), (37, 17)]
+    right_ear = [(42, 16), (49, 6), (52, 9), (53, 24)]
     for ear in (left_ear, right_ear):
         poly(ear, coat, face_x, face_y, INK)
     poly([(23, 14), (28, 12), (32, 12), (31, 15), (26, 19), (23, 20)],
@@ -129,9 +120,8 @@ def frame(species: str, pose: str, tick: int) -> Image.Image:
         box((42, 35, 44, 37), PINK, face_x, face_y)
     else:
         box((41, 34, 44, 34), INK, face_x, face_y)
-    if cat:
-        for x in (28, 50):
-            box((x, 31, x + 4, 31), SHADE, face_x, face_y)
+    for x in (28, 50):
+        box((x, 31, x + 4, 31), SHADE, face_x, face_y)
     poly([(30, 36), (35, 39), (42, 40), (48, 37), (47, 41), (43, 43),
           (36, 42), (31, 40)], MOSS, face_x, face_y, INK)
     box((41, 40, 43, 43), GOLD, face_x, face_y)
@@ -156,13 +146,11 @@ def frame(species: str, pose: str, tick: int) -> Image.Image:
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for species in ("dog", "cat"):
-        sheet = Image.new("RGBA", (SIZE * FRAMES, SIZE * len(POSES)))
-        for row, pose in enumerate(POSES):
-            for col in range(FRAMES):
-                sheet.alpha_composite(frame(species, pose, col), (col * SIZE, row * SIZE))
-        sheet.save(OUT / f"{species}-sprites.png", optimize=True)
-    frame("dog", "sit", 0).save(OUT / "lucky-mark.png", optimize=True)
+    sheet = Image.new("RGBA", (SIZE * FRAMES, SIZE * len(POSES)))
+    for row, pose in enumerate(POSES):
+        for col in range(FRAMES):
+            sheet.alpha_composite(frame(pose, col), (col * SIZE, row * SIZE))
+    sheet.save(OUT / "cat-sprites.png", optimize=True)
 
 
 if __name__ == "__main__":
