@@ -32,18 +32,28 @@ SEQUENCE = (
 )
 
 
+def verify_glyphs(font: ImageFont.FreeTypeFont) -> None:
+    text = "Lucky Valley · 合成环境实录" + "".join(caption for _, _, caption in SEQUENCE)
+    missing = bytes(font.getmask("\U0010ffff"))
+    unsupported = sorted({char for char in text if not char.isspace() and bytes(font.getmask(char)) == missing})
+    if unsupported:
+        raise ValueError("The caption font is missing: " + ", ".join(unsupported))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("captures", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--font", type=Path, required=True, help="A locally installed Chinese font file")
+    parser.add_argument("--font", type=Path, required=True, help="A local font supporting Chinese and Latin glyphs")
+    parser.add_argument("--font-index", type=int, default=0, help="Face index when using a font collection")
     args = parser.parse_args()
+    font = ImageFont.truetype(str(args.font), 20, index=args.font_index)
+    verify_glyphs(font)
     args.output.mkdir(parents=True, exist_ok=True)
     for source, name in SCREENSHOTS.items():
         image = Image.open(args.captures / f"{source}.png").convert("RGB")
         image.save(args.output / f"{name}.webp", quality=88, method=6)
 
-    font = ImageFont.truetype(str(args.font), 20)
     frames = []
     durations = []
     for source, duration, text in SEQUENCE:

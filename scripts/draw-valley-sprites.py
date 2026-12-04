@@ -22,9 +22,9 @@ def frame(species: str, pose: str, tick: int) -> Image.Image:
     cell = Image.new("RGBA", (SIZE, SIZE))
     draw = ImageDraw.Draw(cell)
     cat = species == "cat"
-    coat = "#93563c" if cat else "#373847"
-    dark = "#684036" if cat else "#2b2a38"
-    highlight = "#ba7d51" if cat else "#545365"
+    coat = "#93563c" if cat else "#363433"
+    dark = "#684036" if cat else "#292626"
+    highlight = "#ba7d51" if cat else "#56504a"
     sleeping = pose == "sleep"
     seated = pose == "sit"
     moving = pose in ("walk", "run")
@@ -63,52 +63,56 @@ def frame(species: str, pose: str, tick: int) -> Image.Image:
                   else (0, 5, 8, 1, -5, -7) if pose == "run"
                   else (0, 0, 0, 0, 0, 0))[tick]
         bend = -2 if jumping or pose == "run" and tick in (2, 3) else 0
-        for x, shift in ((20, stride), (36, -stride)):
-            poly([(x, 40), (x + 5, 41), (x + 5 + shift, 53 + bend),
-                  (x + 7 + shift, 53 + bend), (x + 7 + shift, 56 + bend),
-                  (x + shift, 56 + bend), (x - 2, 46)],
-                 dark, y=dy, outline=INK)
-        body = ([(13, 41), (22, 31), (34, 32), (43, 38), (41, 47),
+        def leg(hip, foot, ground, fur, sock, short=False):
+            top = 45 if short else 41
+            poly([(hip - 2, top + 1), (hip + 5, top),
+                  (foot + 4, ground - 6), (foot + 6, ground - 3),
+                  (foot + 8, ground - 3), (foot + 8, ground),
+                  (foot, ground), (foot - 1, ground - 2),
+                  (hip - 2, top + 5)], fur, y=dy, outline=INK)
+            poly([(foot, ground - 4), (foot + 4, ground - 4),
+                  (foot + 5, ground - 2), (foot + 7, ground - 2),
+                  (foot + 7, ground - 1), (foot, ground - 1)], sock, y=dy)
+
+        # Place the far paws above and to the right of the near paws.
+        # Offsetting the ground line keeps the two pairs readable in a small sprite.
+        leg(23, 24 + stride, 53 + bend, dark, SHADE)
+        leg(45, 47 - stride, 53 + bend, dark, SHADE)
+        body = ([(13, 41), (22, 31), (34, 32), (43, 38), (42, 47),
                  (34, 54), (14, 53), (11, 48)] if seated else
-                [(12, 36), (17, 32), (30, 31), (43, 33), (48, 40),
-                 (44, 47), (27, 48), (15, 46), (11, 42)])
+                [(12, 36), (17, 32), (30, 31), (43, 33), (49, 39),
+                 (45, 46), (28, 47), (15, 46), (11, 42)])
         poly(body, coat, y=dy, outline=INK)
         poly([(15, 37), (20, 34), (28, 34), (35, 36), (29, 37), (18, 38),
               (16, 43), (14, 41)], highlight, y=dy)
-        poly([(35, 35), (42, 36), (46, 40), (44, 46), (37, 49),
-              (34, 45), (37, 43), (34, 40)], CREAM, y=dy)
-        for x, shift in ((16, -stride), (40, stride)):
-            poly([(x, 43), (x + 6, 42), (x + 6 + shift, 54 + bend),
-                  (x + 9 + shift, 54 + bend), (x + 9 + shift, 57 + bend),
-                  (x + 2 + shift, 57 + bend), (x - 1 + shift, 54 + bend),
-                  (x + 1, 48)], coat, y=dy, outline=INK)
-            poly([(x + 1 + shift, 52 + bend), (x + 4 + shift, 52 + bend),
-                  (x + 5 + shift, 54 + bend), (x + 8 + shift, 55 + bend),
-                  (x + 8 + shift, 56 + bend), (x + 2 + shift, 56 + bend)],
-                 CREAM, y=dy)
+        leg(17, 13 - stride, 57 + bend, coat, CREAM, short=seated)
+        leg(39, 36 + stride, 57 + bend, coat, CREAM)
+        poly([(34, 35), (42, 36), (47, 39), (45, 42), (47, 44), (43, 44),
+              (43, 46), (41, 46), (41, 48), (38, 48), (38, 46), (35, 46),
+              (36, 44), (33, 43), (36, 41), (33, 40)], CREAM, y=dy)
 
     face_y = dy + (10 if sleeping else -1 if moving else 0)
     face_x = dx + (2 if moving or sleeping else 0)
     left_ear = ([(26, 23), (25, 10), (27, 6), (37, 17)] if cat else
-                [(27, 24), (23, 19), (22, 13), (26, 9), (32, 9),
-                 (36, 14), (33, 21)])
+                [(27, 25), (23, 23), (20, 19), (20, 14), (23, 11),
+                 (30, 9), (34, 10), (36, 15), (32, 21)])
     right_ear = ([(42, 16), (49, 6), (52, 9), (53, 24)] if cat else
-                 [(40, 15), (44, 9), (49, 8), (54, 10), (57, 15),
-                  (55, 23), (49, 24)])
+                 [(41, 15), (44, 10), (49, 8), (54, 10), (58, 13),
+                  (59, 18), (56, 22), (50, 24)])
     for ear in (left_ear, right_ear):
         poly(ear, coat, face_x, face_y, INK)
-    poly([(25, 14), (27, 12), (32, 12), (32, 15), (28, 18)], highlight,
-         face_x, face_y)
-    poly([(45, 12), (49, 10), (53, 12), (54, 15), (51, 14), (47, 16)],
+    poly([(23, 14), (28, 12), (32, 12), (31, 15), (26, 19), (23, 20)],
+         highlight, face_x, face_y)
+    poly([(45, 13), (49, 10), (53, 12), (56, 15), (53, 15), (49, 17)],
          highlight, face_x, face_y)
     poly([(28, 19), (34, 15), (44, 14), (51, 17), (54, 22), (55, 31),
           (51, 37), (46, 40), (34, 39), (27, 34), (25, 27)],
          coat, face_x, face_y, INK)
     poly([(29, 21), (35, 17), (40, 17), (38, 21), (32, 23), (30, 29),
           (27, 28)], highlight, face_x, face_y)
-    poly([(39, 16), (44, 16), (43, 22), (45, 26), (46, 29), (51, 31),
-          (51, 35), (47, 38), (37, 38), (32, 35), (33, 31), (37, 29),
-          (38, 25)], CREAM, face_x, face_y)
+    poly([(38, 16), (44, 16), (44, 20), (43, 21), (44, 25), (46, 29),
+          (50, 30), (52, 33), (51, 35), (47, 38), (38, 38), (34, 36),
+          (32, 33), (34, 31), (37, 29), (38, 24)], CREAM, face_x, face_y)
     poly([(34, 34), (38, 32), (46, 32), (49, 34), (47, 37), (38, 37)],
          WHITE, face_x, face_y)
     smiling = pose in ("pet", "happy", "reward")

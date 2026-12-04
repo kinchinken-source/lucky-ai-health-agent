@@ -34,7 +34,7 @@ export LUCKY_VALLEY_ARTIFACTS="$(mktemp -d /tmp/lucky-valley-capture-XXXXXX)"
 
 浏览器脚本按实际交互分别捕获桌面和手机画面。使用 Pillow 将指定阶段的 PNG 压缩为 WebP，再按操作顺序编排 GIF。镜头间压缩了填写表单和等待时间。登入页面、数据库、Checkpoint、Playwright 原始日志及私有 URL 均留在本地。
 
-生成文档媒体时可使用本机已安装的中文字体文件。
+生成文档媒体时使用本机同时覆盖中文和拉丁字母的字体。打包脚本会在生成 GIF 前校验字幕字形。
 
 ```bash
 .venv-2/bin/python scripts/pack-valley-demo.py "$LUCKY_VALLEY_ARTIFACTS" docs/valley/media --font /path/to/chinese-font.ttf
