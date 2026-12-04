@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { MapPin, Coins, Flag, Compass } from "lucide-react";
+import { PixelIcon } from "./ValleyUI";
 import { api } from "./api";
 export type City = {
   id: string;
@@ -60,30 +60,19 @@ export type Travel = {
 };
 function RouteArt() {
   return (
-    <svg viewBox="0 0 700 160" className="route-art" aria-hidden="true">
-      <path
-        d="M0 130Q80 65 170 126T350 100T540 120T700 80V160H0Z"
-        fill="#dce8d1"
-      />
-      <path d="M0 147Q130 90 240 139T500 125T700 133V160H0Z" fill="#c6d9be" />
-      <path
-        d="M55 137Q175 85 295 130T650 103"
-        stroke="#fffdf4"
-        strokeWidth="13"
-        fill="none"
-        strokeLinecap="round"
-      />
-      <circle cx="580" cy="40" r="23" fill="#efe1a1" />
-      <path
-        d="M144 116V72H182V117M135 72L163 52L190 72M448 125V83H478V126M440 83L463 64L486 83"
-        fill="#93b39a"
-      />
-      <path
-        d="M315 130V90M303 93L315 75L327 93M520 119V84M508 89L520 68L532 89"
-        stroke="#678c6d"
-        strokeWidth="6"
-        fill="#a7c0a0"
-      />
+    <svg viewBox="0 0 175 48" className="route-art" preserveAspectRatio="xMidYMid slice" shapeRendering="crispEdges" aria-hidden="true">
+      <path fill="#bddee2" d="M0 0h175v48H0z" />
+      <path fill="#fae8b6" d="M139 4h8v2h2v7h-2v2h-8v-2h-2V6h2zM15 12h4V9h9v3h4v3H15zM101 10h5V7h7v3h4v3h-16z" />
+      <path fill="#72948b" d="M0 30h13v-3h8v-3h6v-5h5v-4h5v5h6v5h10v5h14v-4h9v-5h6v-4h7v-4h6v5h6v5h8v4h12v3h17v-4h8v-4h7v-4h6v3h7v4h9v23H0z" />
+      <path fill="#98a96c" d="M0 34h15v-3h24v3h18v4h22v-5h16v-4h17v3h19v5h22v-3h22v14H0z" />
+      <path fill="#589bad" d="M108 29h7v4h-5v3h-11v4h-7v8H79v-5h6v-5h9v-4h10v-3h4z" />
+      <path fill="#f5d48c" d="M0 41h19v-2h28v3h20v2h38v-3h20v-4h13v-3h20v-2h17v4h-17v2h-19v3h-12v4h-20v3H65v-2H45v-3H19v2H0z" />
+      {[[18, 27, "#397356"], [46, 33, "#496745"], [61, 36, "#496745"], [121, 26, "#397356"], [149, 24, "#496745"], [158, 30, "#397356"]].map(([x, y, color]) =>
+        <g key={x} transform={`translate(${x} ${y})`}><path fill={String(color)} d="M3 0h2v2h2v3h2v3H0V5h2V2h1z" /><path fill="#81543c" d="M3 8h3v3H3z" /></g>
+      )}
+      {[[28, 34], [116, 32], [163, 25]].map(([x, y]) =>
+        <g key={x} transform={`translate(${x} ${y})`}><path fill="#a5543f" d="M0 4h2V2h2V0h3v2h2v2h2v2H0z" /><path fill="#f5dda9" d="M2 6h7v5H2z" /><path fill="#80583d" d="M5 8h2v3H5z" /></g>
+      )}
     </svg>
   );
 }
@@ -190,18 +179,17 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
     <div className="travel-page" aria-label="城市旅行">
       <div className="shop-heading">
         <div>
-          <p className="eyebrow">SMALL STEPS. NEW STORIES.</p>
           <h2>城市旅行</h2>
           <p>带着日常的小脚印，一起收集城市的故事。</p>
         </div>
         <div className="wallet">
-          <Coins size={20} />
+          <PixelIcon name="coin" size={20} />
           {scope === "demo" ? "演示金币" : "金币余额"}
           <strong>{travel?.balance ?? "—"}</strong>
         </div>
       </div>
       <div className="travel-disclaimer">
-        <Compass size={20} />
+        <PixelIcon name="map" size={20} />
         <span>
           这是虚拟城市旅行。游戏步数不等于城市间真实公里数，线路示意不是道路导航。
         </span>
@@ -231,7 +219,8 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
         <>
           {!travel.unlocked && (
             <section className="travel-lock card">
-              <MapPin size={32} />
+              <RouteArt />
+              <PixelIcon name="map" size={32} />
               <h2>长大一点，再一起远行</h2>
               <p>
                 曾达到累计 15,000 活动
@@ -251,7 +240,7 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
               <RouteArt />
               <ol className="city-track">
                 <li className="reached">
-                  <MapPin size={20} />
+                  <PixelIcon name="map" size={20} />
                   <b>{current.route.origin.name}</b>
                   <small>出发地</small>
                 </li>
@@ -266,7 +255,7 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
                     }
                     key={c.id}
                   >
-                    <Flag size={20} />
+                    <PixelIcon name="star" size={20} />
                     <b>{c.name}</b>
                     <small>
                       {i < current.completed_nodes
@@ -377,7 +366,7 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
                       onClick={() => choose(r)}
                       aria-label={`选择${r.name}`}
                     >
-                      选择这条路线 <MapPin size={16} />
+                      选择这条路线 <PixelIcon name="map" size={16} />
                     </button>
                   )}
                 </article>
@@ -398,7 +387,7 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
                   key={c.id}
                 >
                   <span className="city-badge">
-                    <MapPin size={22} />
+                    <PixelIcon name="map" size={22} />
                   </span>
                   <h3>
                     {c.name}
@@ -428,7 +417,7 @@ export default function TravelPage({ scope }: { scope: "real" | "demo" }) {
                         {t.start_day} 启程 · {t.completed_nodes} 站 · 已完成
                       </small>
                     </span>
-                    <Flag size={18} />
+                    <PixelIcon name="star" size={18} />
                   </li>
                 ))}
               </ul>

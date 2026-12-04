@@ -1,1 +1,45 @@
-:root{font-family:system-ui,sans-serif;color:#254338;background:#f5f7f0}body{margin:0}header,main{max-width:850px;margin:auto;padding:18px}header{display:flex;gap:18px;flex-wrap:wrap}a{color:#2b6650;overflow-wrap:anywhere}section,article{padding:18px;margin:16px 0;background:white;border:1px solid #dce6da;border-radius:16px}label{display:block;margin:14px 0}input:not([type=checkbox]),select,textarea,button{font:inherit;box-sizing:border-box;max-width:100%;padding:10px;border:1px solid #bdd1bf;border-radius:8px}input:not([type=checkbox]),select,textarea{display:block;width:100%;margin:6px 0}button{background:#e9f2e7;color:inherit;cursor:pointer;margin:5px 5px 5px 0}button:disabled{opacity:.5;cursor:wait}pre,p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}#message{position:sticky;top:0;background:#f5f7f0}h1{font-size:1.6rem}h2{font-size:1.2rem}fieldset{border:1px solid #dce6da;border-radius:10px;min-width:0}
+/* Presentation for the existing protected account, setup and review pages. */
+:root {
+  color: #352b24;
+  background: #f7ecd3;
+  font: 16px/1.65 system-ui, "Noto Sans SC", sans-serif;
+  --wood: #75472b;
+  --paper: #fff9e8;
+  --line: #c09357;
+  --leaf: #355e48;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header, main { max-width: 850px; margin: auto; padding: 18px; }
+header { display: flex; gap: 15px; flex-wrap: wrap; background: #5e3926; border-bottom: 3px solid #482f21; }
+header a { color: #fff0cd; }
+a { color: #244333; overflow-wrap: anywhere; text-underline-offset: 3px; }
+section, article, main > form {
+  padding: 18px;
+  margin: 16px 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: 0 3px #996d3e24;
+}
+label { display: block; margin: 14px 0; }
+input:not([type="checkbox"]), select, textarea, button {
+  font: inherit;
+  max-width: 100%;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+input:not([type="checkbox"]), select, textarea { display: block; width: 100%; margin: 6px 0; background: #fffdf2; }
+input[type="checkbox"] { accent-color: var(--leaf); }
+button { background: var(--leaf); color: #fff7de; cursor: pointer; margin: 5px 5px 5px 0; }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 3px solid #29558a; outline-offset: 3px; }
+header :focus-visible { outline-color: #ffda80; }
+pre, p { white-space: pre-wrap; overflow-wrap: anywhere; }
+#message { position: sticky; top: 0; background: #f7ecd3; }
+h1, h2 { font-family: Georgia, "Noto Serif SC", serif; }
+h1 { font-size: 1.65rem; }
+h2 { font-size: 1.22rem; }
+fieldset { border: 1px solid var(--line); border-radius: 3px; min-width: 0; }
+summary { cursor: pointer; }

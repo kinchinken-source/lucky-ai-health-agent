@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Coins, Heart, Trophy, Sparkles } from "lucide-react";
+import { PixelIcon, ValleyClouds, WoodTag } from "./ValleyUI";
 import { api, type Pet } from "./api";
-import PetArt from "./PetArt";
+import PetArt, { ValleyPet, type PetCue } from "./PetArt";
 export type Stage = "baby" | "youth" | "adult";
 export const stageNames = { baby: "幼崽", youth: "少年", adult: "成年" };
 export type Game = {
@@ -82,6 +82,7 @@ export default function GamePanel({
   onChange?: (game: Game) => void;
 }) {
   const [game, setGame] = useState<Game | null>(null);
+  const [cue, setCue] = useState<PetCue | null>(null);
   const [busy, setBusy] = useState(false),
     [loading, setLoading] = useState(true);
   const [error, setError] = useState(""),
@@ -128,6 +129,7 @@ export default function GamePanel({
     setBusy(true);
     setError("");
     setNotice("");
+    setCue(null);
     try {
       const g = await api<Game>(
         `${path}${path.includes("/demo/reset") ? "" : `?scope=${scope}`}`,
@@ -140,6 +142,8 @@ export default function GamePanel({
       setGame(g);
       onChange?.(g);
       setNotice(success);
+      if (path === "/pets/interact") setCue({ pose: "happy" });
+      if (path.endsWith("/claim")) setCue({ pose: "reward" });
     } catch (e) {
       if (path === "/settings/rest-day") setGame(previous);
       setError(message(e));
@@ -159,7 +163,7 @@ export default function GamePanel({
   }
   return (
     <div
-      className="game-panel"
+      className={view === "home" ? "game-panel valley-game-home" : "game-panel"}
       aria-label={scope === "demo" ? "演示游乐场" : "成长与任务"}
     >
       {error && (
@@ -172,6 +176,7 @@ export default function GamePanel({
       )}
       {notice && (
         <p className="game-notice" role="status">
+          {cue?.pose === "reward" && view !== "home" && <PetArt species={pet?.species} pose="reward" />}
           {notice}
         </p>
       )}
@@ -229,14 +234,10 @@ export default function GamePanel({
         </section>
       )}
       {pet && (view === "home" || view === "all") && (
-        <section className="pet-card" aria-label="宠物主页">
+        <section className="pet-card valley-scene" aria-label="宠物主页">
+          <ValleyClouds />
           <div className="pet-copy">
-            <span className="soft-tag">
-              <Sparkles size={14} />
-              {scope === "demo"
-                ? "模拟成长 · 独立金币"
-                : "把小小的日常，变成成长"}
-            </span>
+            <WoodTag><PixelIcon name="home" size={18} /> {scope === "demo" ? "演示小屋" : "伙伴小屋"}</WoodTag>
             <h2>嗨，我是 {pet.name}</h2>
             <p>散步、休息，或者只是陪我坐一会儿，都很好。</p>
             {game && (
@@ -313,7 +314,7 @@ export default function GamePanel({
                     )
                   }
                 >
-                  <Heart size={17} />
+                  <PixelIcon name="heart" size={17} />
                   抚摸 {pet.name}
                 </button>
                 <small className="muted">
@@ -323,15 +324,8 @@ export default function GamePanel({
             )}
           </div>
           <div className="pet-scene">
-            <PetArt
-              species={pet.species}
-              stage={game?.progression.appearance_stage || "baby"}
-            />
-            <span className="scene-label">
-              {game
-                ? `${stageNames[game.progression.appearance_stage]}形象`
-                : "YOUR LITTLE COMPANION"}
-            </span>
+            <ValleyPet species={pet.species} stage={game?.progression.appearance_stage || "baby"}
+              resting={game?.rest_day ?? false} cue={cue} />
           </div>
         </section>
       )}
@@ -339,7 +333,7 @@ export default function GamePanel({
         <>
           <div className="coin-strip">
             <span>
-              <Coins /> {scope === "demo" ? "演示金币" : "我的金币"}{" "}
+              <PixelIcon name="coin" /> {scope === "demo" ? "演示金币" : "我的金币"}{" "}
               <strong data-testid="coin-balance">{game.balance}</strong>
             </span>
             <span>
@@ -348,7 +342,7 @@ export default function GamePanel({
           </div>
           {view === "home" && (
             <section className="card task-summary">
-              <h2>今日任务进度</h2>
+              <h2><PixelIcon name="board" /> 今日任务进度</h2>
               <p>
                 {game.tasks.filter((t) => t.claimed || t.claimable).length} /{" "}
                 {game.tasks.length} 已完成 ·{" "}
@@ -475,7 +469,7 @@ export default function GamePanel({
               <section className="card">
                 <div className="section-title">
                   <h2>
-                    <Trophy size={20} /> 成就图鉴
+                    <PixelIcon name="star" size={20} /> 成就图鉴
                   </h2>
                   <span>
                     {game.achievements.filter((a) => a.unlocked).length} /{" "}

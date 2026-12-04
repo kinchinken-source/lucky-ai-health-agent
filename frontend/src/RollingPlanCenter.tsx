@@ -5,6 +5,7 @@ import PlanResearch from './PlanResearch';
 import type {ResearchReceipt} from './PlanResearch';
 import PlanEvidenceDetails from './PlanEvidenceDetails';
 import type {TaskSupport} from './PlanEvidenceDetails';
+import {PixelIcon, WoodTag} from './ValleyUI';
 
 type Choice = {slot_id:string;catalog_id:string;action_type:string;ingredient_id:string|null;reason_code:string;rationale:string;evidence_ids:string[]};
 type Item = {slot_id:string;kind:string;title:string;instruction:string;minutes:number;evidence_ids:string[];principle?:string};
@@ -112,13 +113,47 @@ export default function RollingPlanCenter({onHistory,productEnabled=false,initia
       <button disabled={busy||cycles.some(c=>c.phase!=='closed')||transition.plans.length>0&&(!transition.bridge||transition.stale)}>生成七日草稿</button>
     </form>
     <section className="card"><h3>周期历史</h3>{cycles.map(c=><button key={c.id} onClick={()=>choose(c)}>{c.start_date} 至 {c.end_date} · {phases[c.effective_phase]} · v{c.version}</button>)}{history.length>0&&<p>另有 {history.length} 份历史 V2/V2.1 计划，原契约与记录已保留；切换前需明确确认其结束情况。</p>}{onHistory&&<button onClick={onHistory}>查看历史计划与执行记录</button>}</section>
-    {selected&&<section className="card" data-testid="rolling-cycle"><h3>{phases[selected.effective_phase]} · {statuses[selected.status]} · 版本 {selected.version}</h3>
+    {selected&&<section className="card cycle-board" data-testid="rolling-cycle" data-plan-state={selected.status}><h3>{phases[selected.effective_phase]} · {statuses[selected.status]} · 版本 {selected.version}</h3>
       <p>{selected.start_date} 至 {selected.end_date} · {selected.timezone}</p>
       {selected.error_code==='PLAN_EVIDENCE_REQUIRED'&&<p role="alert">现有已核对资料不足以支持这个具体目标。请先检索并核对来源；未调用计划模型，论文不会自动变为已审证据。</p>}
       {selected.stale&&<p role="alert">输入已改变，旧候选已隐藏，请重新取数并审阅。</p>}
       {draft&&<><h4>本周期周概览</h4><p>{draft.weekly_summary.overview} 总安排 {draft.weekly_summary.planned_minutes} 分钟。</p>
         {draft.personalization_summary&&<details><summary>为什么这样安排：本次使用的实际资料</summary><p>近{draft.personalization_summary.window_days}日有 {draft.personalization_summary.training_records} 条训练日志、{draft.personalization_summary.meal_entries} 条餐食记录，参考了 {draft.personalization_summary.previous_plan_ids.length} 个已批准历史周期。</p>{Object.entries(draft.personalization_summary.training_reason_counts).map(([k,n])=><p key={k}>实际训练反馈 {recordReasons[k]??k}：{n} 条</p>)}<p>{draft.personalization_summary.note}</p></details>}
         {!!draft.review.review_issues.length&&<p role="alert">待复核：{draft.review.review_issues.map(x=>productEnabled?(reviewLabels[x.rule]??x.rule):x.rule).join('、')}</p>}
+      </>}
+      <PlanResearch research={draft?.research??selected.research}/>
+      <div className="plan-days valley-days">
+        {(selected.effective_schedule.length ? selected.effective_schedule : draft?.days ?? []).map(day => (
+          <article className="plan-day" key={day.date}>
+            <h4><PixelIcon name="board" size={18} /> <time dateTime={day.date}>{day.date}</time> · 第 {day.day} 日</h4>
+            {day.items.map(item => {
+              const record = selected.execution.find(entry => entry.slot_id === item.slot_id);
+              const kind = item.kind === 'rest' ? 'rest' : item.kind === 'diet' ? 'food'
+                : item.slot_id.split(':')[1]?.startsWith('strength') ? 'strength' : 'activity';
+              const labels = { rest: '休息', food: '饮食', strength: '力量', activity: '活动' };
+              return <div key={item.slot_id} className="plan-item">
+                <div className="plan-item-title"><PixelIcon name={kind} />
+                  <strong>{item.title}</strong><WoodTag>{labels[kind]}</WoodTag>
+                  {record?.has_record && record.status === 'completed' && <WoodTag tone="active"><PixelIcon name="check" size={14} />完成</WoodTag>}
+                </div>
+                <p>{item.minutes} 分钟 · {item.instruction}</p>
+                {item.principle && <p>一般来源原则：{item.principle}</p>}
+                <PlanEvidenceDetails support={draft?.recommendation_support?.find(entry => entry.slot_id === item.slot_id)} />
+                {item.evidence_ids.map(id => {
+                  const source = evidence.find(entry => entry.id === id);
+                  return source ? <a key={id} href={source.url} target="_blank" rel="noreferrer">{source.title}</a> : null;
+                })}
+                {day.assigned_plan_version && item.kind !== 'rest' && day.date <= today &&
+                  <SlotRecord key={item.slot_id} record={record} item={item} version={day.assigned_plan_version}
+                    disabled={busy} save={body => act(async () => {
+                      await saved(await send<Cycle>(`/cycles/${selected.id}/executions`, body), '执行记录已保存，修订历史保留。');
+                    })} />}
+              </div>;
+            })}
+          </article>
+        ))}
+      </div>
+      {draft&&<>
         {(pending||selected.published_version!==null)&&selected.phase!=='closed'&&choices.map((c,i)=><fieldset key={c.slot_id} disabled={busy||selected.published_version!==null&&c.slot_id.slice(0,10)<=today}>
           <legend>{c.slot_id.slice(0,10)} 候选选择</legend><label>槽位选择 {i+1}<select aria-label={`槽位选择 ${i+1}`} value={c.catalog_id} onChange={e=>{const item=catalog.items[e.target.value];update(i,{catalog_id:e.target.value,action_type:item.action_type,ingredient_id:productEnabled||item.action_type==='activity'?null:c.ingredient_id,...(productEnabled?{evidence_ids:item.evidence_ids_allowed??c.evidence_ids}:{})});}}>{Object.entries(catalog.items).filter(([,v])=>productEnabled?!!v.roles?.includes(c.slot_id.split(':')[1]?.replace(/[12]$/,'')):(v.action_type==='activity')===(c.action_type==='activity')).map(([id,v])=><option key={id} value={id}>{v.title}</option>)}</select></label>
           {!productEnabled&&c.action_type!=='activity'&&<label>食品标识 {i+1}<select aria-label={`食品标识 ${i+1}`} value={c.ingredient_id??''} onChange={e=>update(i,{ingredient_id:e.target.value||null})}><option value="">未知</option>{Object.entries(catalog.ingredients).map(([id,v])=><option key={id} value={id}>{v}</option>)}</select></label>}
@@ -136,9 +171,6 @@ export default function RollingPlanCenter({onHistory,productEnabled=false,initia
         {selected.operation.state==='unknown'&&<label><input type="checkbox" checked={retryUnknown} onChange={e=>setRetryUnknown(e.target.checked)}/>我确认未知请求结果后显式重试</label>}
         <button disabled={busy||selected.operation.calls_reserved>=selected.operation.call_limit&&selected.version===0||selected.operation.state==='unknown'&&!retryUnknown} onClick={()=>void act(async()=>{const op=selected.operation!;await saved(await send<Cycle>(`/operations/${op.id}/resume`,{expected_operation_revision:op.revision,retry_unknown:retryUnknown}),'恢复结果已保存，仍受审批意图和输入快照约束。');})}>恢复未完成操作</button>
       </div>}
-      <PlanResearch research={draft?.research??selected.research}/>
-      {(selected.effective_schedule.length?selected.effective_schedule:draft?.days??[]).map(day=><article className="plan-day" key={day.date}><h4>{day.date} · 第 {day.day} 日</h4>{day.items.map(item=><div key={item.slot_id}><strong>{item.title}</strong><p>{item.minutes} 分钟 · {item.instruction}</p>{item.principle&&<p>一般来源原则：{item.principle}</p>}<PlanEvidenceDetails support={draft?.recommendation_support?.find(s=>s.slot_id===item.slot_id)}/>{item.evidence_ids.map(id=>{const source=evidence.find(e=>e.id===id);return source?<a key={id} href={source.url} target="_blank" rel="noreferrer">{source.title}</a>:null;})}
-        {day.assigned_plan_version&&item.kind!=='rest'&&day.date<=today&&<SlotRecord key={item.slot_id} record={selected.execution.find(e=>e.slot_id===item.slot_id)} item={item} version={day.assigned_plan_version} disabled={busy} save={body=>act(async()=>{await saved(await send<Cycle>(`/cycles/${selected.id}/executions`,body),'执行记录已保存，修订历史保留。');})}/>}</div>)}</article>)}
       {selected.published_version!==null&&<><h4>周期复盘</h4>{productEnabled&&<label><input type="checkbox" checked={explain} onChange={e=>setExplain(e.target.checked)}/>请 AI 解释实际记录并提出待审调整</label>}<label>周期反馈<textarea value={feedback} onChange={e=>setFeedback(e.target.value)}/></label><button disabled={busy} onClick={()=>void act(()=>review('interim'))}>复盘当前数据</button><button disabled={busy} onClick={()=>void act(()=>review('final'))}>生成最终复盘</button></>}
       {report&&<div><p>已报告完成 {report.summary.status_counts.completed} · 部分 {report.summary.status_counts.partial} · 跳过 {report.summary.status_counts.skipped} · 未记录 {report.summary.status_counts.not_recorded}</p><p>已知分钟小计：{report.summary.observed_minutes_sum??'未知'}；时长未知槽位 {report.summary.minutes_unknown_slots}。{report.note}</p>
         {report.narrative&&<><h4>AI 复盘解释 · 待人工核对</h4>{report.narrative.observations.map(x=><p key={x}>{x}</p>)}{report.narrative.proposed_adjustments.map((x,i)=><p key={i}>候选调整：{x.description}</p>)}{report.narrative.limitations.map(x=><p key={x}>局限：{x}</p>)}</>}{report.narrative_status==='failed'&&<p role="alert">AI 解释未完成，实际统计已保存，请核查原因。<button disabled={busy} onClick={()=>void act(()=>review(report.mode,true))}>显式重试复盘解释（最多一次）</button></p>}{report.mode==='final'&&<><label><input type="checkbox" checked={missing} onChange={e=>setMissing(e.target.checked)}/>我已核对复盘的数据缺口</label>{selected.effective_phase==='active'&&<label><input type="checkbox" checked={early} onChange={e=>setEarly(e.target.checked)}/>我明确提前结束本周期，原结束日期保留</label>}

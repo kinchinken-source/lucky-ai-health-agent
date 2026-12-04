@@ -1,16 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import {
-  Fish,
-  Bone,
-  Feather,
-  Circle,
-  Shirt,
-  Bed,
-  Image,
-  Mail,
-  Coins,
-  ShoppingBag,
-} from "lucide-react";
+import { PixelIcon, type PixelName } from "./ValleyUI";
 import { api, ApiError } from "./api";
 export type Product = {
   item_id: string;
@@ -48,24 +37,12 @@ const categories: Record<string, string> = {
   decor: "装饰",
   souvenir: "城市纪念品",
 };
+const productIcons = new Set(["fish", "bone", "feather", "ball", "scarf", "bed", "picture", "postcard"]);
+
 function ProductArt({ icon }: { icon: string }) {
-  const Icon =
-    (
-      {
-        fish: Fish,
-        bone: Bone,
-        feather: Feather,
-        ball: Circle,
-        scarf: Shirt,
-        bed: Bed,
-        picture: Image,
-        postcard: Mail,
-      } as Record<string, typeof Fish>
-    )[icon] || Mail;
   return (
     <div className={`product-art art-${icon}`}>
-      <Icon size={46} strokeWidth={1.5} />
-      <span className="art-spark">✦</span>
+      <PixelIcon name={productIcons.has(icon) ? icon as PixelName : "postcard"} size={56} />
     </div>
   );
 }
@@ -157,12 +134,11 @@ export default function ShopPage({ scope }: { scope: "real" | "demo" }) {
     <div className="commerce-page" aria-label="幸运小铺">
       <div className="shop-heading">
         <div>
-          <p className="eyebrow">LITTLE THINGS, BIG JOY</p>
-          <h2>幸运小铺</h2>
+          <h2><PixelIcon name="shop" size={28} /> 幸运小铺</h2>
           <p>用日常积攒的小金币，收藏一些喜欢的东西。</p>
         </div>
         <div className="wallet">
-          <Coins size={20} />
+          <PixelIcon name="coin" size={20} />
           {scope === "demo" ? "演示金币" : "金币余额"}
           <strong data-testid="shop-balance">{shop?.balance ?? "—"}</strong>
         </div>
@@ -237,7 +213,7 @@ export default function ShopPage({ scope }: { scope: "real" | "demo" }) {
                         <p>{p.description}</p>
                         <div className="product-buy">
                           <b>
-                            <Coins size={15} /> {p.price}
+                            <PixelIcon name="coin" size={15} /> {p.price}
                           </b>
                           <button
                             className="primary"
@@ -264,7 +240,7 @@ export default function ShopPage({ scope }: { scope: "real" | "demo" }) {
           {view === "inventory" && (
             <section className="card">
               <h2>
-                <ShoppingBag size={20} /> 我的背包
+                <PixelIcon name="shop" size={20} /> 我的背包
               </h2>
               <p className="muted">物品仅作收藏，暂不支持使用、穿戴或摆放。</p>
               {!shop.inventory.length ? (

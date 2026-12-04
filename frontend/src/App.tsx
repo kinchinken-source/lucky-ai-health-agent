@@ -3,20 +3,13 @@ import MemoryPanel from "./MemoryPanel";
 import { ChatEvidence, ReplyText } from "./ChatEvidence";
 import { useEffect, useState, useRef, type FormEvent } from "react";
 import {
-  PawPrint,
-  Activity,
   MessageCircle,
   ArrowUpRight,
-  Footprints,
-  Flame,
-  Moon,
   Send,
   Plus,
   Leaf,
   Check,
   RefreshCw,
-  MapPin,
-  ShoppingBag,
 } from "lucide-react";
 import {
   api,
@@ -30,11 +23,13 @@ import {
   type ChatResult,
 } from "./api";
 import PetArt from "./PetArt";
+import { PixelIcon, ValleyClouds, ValleyMark, type PixelName } from "./ValleyUI";
 import ShopPage from "./ShopPage";
 import TravelPage from "./TravelPage";
 import GamePanel, { type Game } from "./GamePanel";
 import PlanIntakeCard from './PlanIntakeCard';
 import TaskPanel from './TaskPanel';
+import ProductTools from "./ProductTools";
 import {configureTasks} from './api';
 const CONVERSATION_KEY = "lucky.conversation.v1";
 const errorText = (e: unknown) =>
@@ -58,6 +53,12 @@ function App() {
   const [refresh, setRefresh] = useState(0),
     [modelReady, setModelReady] = useState(false);
   const scope = demo ? "demo" : "real";
+  const [still, setStill] = useState(() => localStorage.getItem("lucky.valley.still") === "true");
+  function toggleMotion() {
+    const next = !still;
+    setStill(next);
+    localStorage.setItem("lucky.valley.still", String(next));
+  }
   async function load() {
     setLoading(true);
     setError("");
@@ -91,11 +92,11 @@ function App() {
   const today = summary?.days.at(-1);
   const titles: Record<string, string> = {
     home: "每一天，都有陪伴。",
-    health: "健康与任务",
-    travel: "和 Lucky 一起看世界",
-    shop: "给日常一点小惊喜",
-    chat: "今天，想和 Lucky 聊些什么？",
-    plan: "把健康习惯，变成每天的小安排",
+    health: "健康日志",
+    travel: "山谷旅行地图",
+    shop: "山谷杂货铺",
+    chat: "Lucky 聊天",
+    plan: "七日任务公告板",
   };
   function go(next: string) {
     window.scrollTo(0, 0);
@@ -105,7 +106,7 @@ function App() {
   const metrics = (
     <div className="metrics">
       <Metric
-        icon={<Footprints />}
+        icon={<PixelIcon name="steps" />}
         title="今日步数"
         value={showValue(
           demo
@@ -118,7 +119,7 @@ function App() {
         tone="mint"
       />
       <Metric
-        icon={<Flame />}
+        icon={<PixelIcon name="flame" />}
         title="活动消耗"
         value={showValue(
           demo
@@ -132,7 +133,7 @@ function App() {
         tone="peach"
       />
       <Metric
-        icon={<Moon />}
+        icon={<PixelIcon name="moon" />}
         title="昨晚睡眠"
         value={showValue(demo ? null : today?.sleep_hours)}
         unit="小时"
@@ -141,85 +142,52 @@ function App() {
     </div>
   );
   return (
-    <div className="shell">
+    <div className="shell valley-shell" data-motion={still ? "reduced" : "system"}>
       <header className="topbar">
-        <a className="brand" href="#" onClick={() => go("home")}>
-          <span className="brand-mark">
-            <PawPrint size={22} />
-          </span>
-          lucky<span className="brand-dot">.</span>
+        <a className="brand" href="#" onClick={(event) => { event.preventDefault(); go("home"); }}>
+          <ValleyMark className="brand-mark" />
+          <span>Lucky <b>Valley</b></span>
         </a>
         <nav aria-label="主导航">
-          {[
-            ["home", "我的伙伴", PawPrint],
-            ["health", "健康与任务", Activity],
-            ["travel", "旅行", MapPin],
-            ["shop", "商城", ShoppingBag],
-            ["chat", "Lucky 聊天", MessageCircle],
-            ...(planningEnabled ? [["plan", "计划中心", Activity]] : []),
-          ].map(([id, label, Icon]) => {
-            const I = Icon as typeof PawPrint;
-            return (
-              <button
-                key={String(id)}
-                aria-current={tab === id ? "page" : undefined}
-                className={tab === id ? "active" : ""}
-                onClick={() => go(String(id))}
-              >
-                <I size={18} />
-                <span>{String(label)}</span>
-              </button>
-            );
-          })}
+          {([
+            ["home", "我的伙伴", "home"],
+            ["health", "健康与任务", "book"],
+            ["chat", "Lucky 聊天", "chat"],
+            ...(planningEnabled ? [["plan", "计划中心", "board"]] : []),
+            ["shop", "商城", "shop"],
+            ["travel", "旅行", "map"],
+          ] as [string, string, PixelName][]).map(([id, label, icon]) => (
+            <button key={id} aria-current={tab === id ? "page" : undefined}
+              className={tab === id ? "active" : ""} onClick={() => go(id)}>
+              <PixelIcon name={icon} />
+              <span>{label}</span>
+            </button>
+          ))}
         </nav>
-        <span className="local-badge">
-          <i />
-          本地单用户
-        </span>
+        <button className="motion-control" aria-label="减少动画" aria-pressed={still} onClick={toggleMotion}>
+          <PixelIcon name="leaf" size={16} /><span>{still ? "静态" : "动画"}</span>
+        </button>
       </header>
       <main>
-        {document.querySelector('meta[name="lucky-protected"]')&&<div className="release-shortcuts"><a href="/access/account">账户与隐私</a><a href="/access/review">健康建议核对</a></div>}
-        {tasksEnabled&&<TaskPanel onOpenPlan={id=>{setActivePlanId(id);go('plan');}}/>}
-        {synthetic && (
-          <p role="status" className="card">
-            Synthetic 合成环境：这里的健康、记忆、金币和旅行均为模拟测试数据。
-          </p>
-        )}
-        <div className="page-heading">
+        <div className={`page-heading valley-heading valley-heading--${tab}`}>
           <div>
-            <p className="eyebrow">LITTLE HABITS. LOVELY COMPANY.</p>
+            <p className="eyebrow">{tab === "home" ? "LUCKY VALLEY" : "LUCKY VALLEY / " + tab.toUpperCase()}</p>
             <h1>{titles[tab]}</h1>
-            <p className="muted">
-              不用每次都做到最好。小小的日常，也值得被看见。
-            </p>
           </div>
-          <span className="date-badge">
-            {summary?.today || "今天"}
-            <small>{summary?.timezone}</small>
-          </span>
+          <span className="date-badge"><PixelIcon name="leaf" size={18} /><span>{summary?.today || "今天"}<small>{summary?.timezone}</small></span></span>
         </div>
-        <div className="mode-switch" aria-label="数据模式">
-          <button
-            className={!demo ? "selected" : ""}
-            onClick={() => setDemo(false)}
-          >
-            我的记录
-          </button>
-          <button
-            className={demo ? "selected" : ""}
-            onClick={() => {
-              setDemo(true);
-              go("home");
-            }}
-          >
-            演示游乐场
-          </button>
-          <span>
-            {demo
-              ? "模拟数据 · 独立金币、物品与旅行"
-              : "仅手动记录参与正式成长与旅行"}
-          </span>
+        <div className="valley-tools">
+          <div className="mode-switch" aria-label="数据模式">
+            <button className={!demo ? "selected" : ""} onClick={() => setDemo(false)}>我的记录</button>
+            <button className={demo ? "selected" : ""} onClick={() => { setDemo(true); go("home"); }}>演示游乐场</button>
+            {demo && <span>模拟数据 · 独立金币、物品与旅行</span>}
+          </div>
+          {document.querySelector('meta[name="lucky-protected"]') && <div className="release-shortcuts"><a href="/access/account">账户与隐私</a><a href="/access/review">健康建议核对</a></div>}
         </div>
+        {tasksEnabled && <TaskPanel onOpenPlan={id => { setActivePlanId(id); go("plan"); }} />}
+        {synthetic && (
+          <p role="status" className="valley-demo"><PixelIcon name="star" size={15} /> Synthetic 合成环境<span>健康、记忆、金币与旅行均为模拟数据</span></p>
+        )}
         {error && (
           <div className="alert" role="alert">
             {error}
@@ -242,14 +210,15 @@ function App() {
                     onChange={setGame}
                   />
                 ) : (
-                  <section className="pet-card">
+                  <section className="pet-card valley-scene valley-welcome">
+                    <ValleyClouds />
                     <div className="pet-copy">
                       <h2>遇见你的新伙伴</h2>
                       <p>给日常多一点温暖。从一只属于你的猫咪或小狗开始吧。</p>
                       <PetForm onCreated={setPet} />
                     </div>
                     <div className="pet-scene">
-                      <PetArt />
+                      <PetArt pose="sit" />
                     </div>
                   </section>
                 )}
@@ -268,13 +237,15 @@ function App() {
                 </section>
                 <div className="home-links">
                   <section className="card">
-                    <h2>慢慢来，我一直都在。</h2>
-                    <p>想聊聊今天的小事吗？</p>
+                    <PixelIcon name="chat" size={30} />
+                    <h2>和 Lucky 聊聊</h2>
+                    <p>查询自己的健康记录，或一起想想下周目标。</p>
                     <button className="primary" onClick={() => go("chat")}>
                       去聊天 <ArrowUpRight size={16} />
                     </button>
                   </section>
                   <section className="card">
+                    <PixelIcon name="book" size={30} />
                     <h2>照顾自己的小习惯</h2>
                     <p>记录、任务和成就，都在健康与任务里。</p>
                     <button
@@ -286,6 +257,12 @@ function App() {
                       查看今日任务
                     </button>
                   </section>
+                  {planningEnabled && <section className="card">
+                    <PixelIcon name="board" size={30} />
+                    <h2>七日计划</h2>
+                    <p>查看候选任务和建议来源，审阅后再发布。</p>
+                    <button onClick={() => go("plan")}>打开计划中心</button>
+                  </section>}
                 </div>
               </>
             )}
@@ -319,6 +296,7 @@ function App() {
                     <>
                       {metrics}
                       <HealthPanel summary={summary} onSaved={healthSaved} />
+                      {productEnabled && <ProductTools />}
                       <section className="card recent">
                         <div className="section-title">
                           <h2>过去 7 天</h2>
@@ -397,7 +375,7 @@ function App() {
         )}
         <footer>
           <span>
-            <PawPrint size={14} /> LUCKY · A LITTLE CARE, EVERY DAY
+            <PixelIcon name="leaf" size={14} /> LUCKY VALLEY
           </span>
           <span>一般健康习惯陪伴，不提供医疗诊断</span>
         </footer>
@@ -769,7 +747,7 @@ function ChatPanel({
       {memoryOpen && <MemoryPanel />}
       <div className="chat-head">
         <div className="chat-avatar">
-          <PawPrint size={24} />
+          <ValleyMark />
         </div>
         <div>
           <h2>和 {name} 聊聊</h2>
@@ -813,7 +791,7 @@ function ChatPanel({
           ))
         ) : (
           <div className="chat-empty">
-            <span>✦</span>
+            <PixelIcon name="chat" size={34} />
             <h3>有些小事，可以和我说。</h3>
             <p>
               问问今天的步数、背包和旅行，也可以聊聊有资料依据的饮食、活动和睡眠习惯。
@@ -830,7 +808,7 @@ function ChatPanel({
         )}
         {busy && (
           <p className="thinking" role="status">
-            Lucky 正在查询记录或核对健康资料，请稍等…
+            Lucky 正在处理这条消息…
           </p>
         )}
       </div>
