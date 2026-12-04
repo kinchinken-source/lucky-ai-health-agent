@@ -93,8 +93,8 @@ function App() {
   const titles: Record<string, string> = {
     home: "每一天，都有陪伴。",
     health: "健康日志",
-    travel: "山谷旅行地图",
-    shop: "山谷杂货铺",
+    travel: "旅行地图",
+    shop: "商城与收藏",
     chat: "Lucky 聊天",
     plan: "七日任务公告板",
   };
@@ -146,7 +146,7 @@ function App() {
       <header className="topbar">
         <a className="brand" href="#" onClick={(event) => { event.preventDefault(); go("home"); }}>
           <ValleyMark className="brand-mark" />
-          <span>Lucky <b>Valley</b></span>
+          <span>Lucky</span>
         </a>
         <nav aria-label="主导航">
           {([
@@ -171,7 +171,7 @@ function App() {
       <main>
         <div className={`page-heading valley-heading valley-heading--${tab}`}>
           <div>
-            <p className="eyebrow">{tab === "home" ? "LUCKY VALLEY" : "LUCKY VALLEY / " + tab.toUpperCase()}</p>
+            {tab === "home" && <p className="eyebrow">Your AI Health Companion</p>}
             <h1>{titles[tab]}</h1>
           </div>
           <span className="date-badge"><PixelIcon name="leaf" size={18} /><span>{summary?.today || "今天"}<small>{summary?.timezone}</small></span></span>
@@ -375,7 +375,7 @@ function App() {
         )}
         <footer>
           <span>
-            <PixelIcon name="leaf" size={14} /> LUCKY VALLEY
+            <PixelIcon name="leaf" size={14} /> Lucky · Your AI Health Companion
           </span>
           <span>一般健康习惯陪伴，不提供医疗诊断</span>
         </footer>

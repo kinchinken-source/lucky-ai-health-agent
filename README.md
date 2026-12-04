@@ -2,11 +2,11 @@
 
 # Lucky — Your AI Health Companion
 
-**住在像素世界里的 AI 健康伙伴。**
+**用日常记录和科学资料，养成适合自己的健康习惯。**
 
-![Lucky Valley 的宠物小屋。桌面端 1440px 实际运行截图](docs/valley/media/home.webp)
+![Lucky 的像素田园宠物小屋。桌面端 1440px 实际运行截图](docs/valley/media/home.webp)
 
-Lucky 把现实中的健康习惯和虚拟宠物成长放进同一个像素山谷。记录步数、睡眠或餐食，和 Agent 一起讨论目标，再结合健康记录、长期偏好和科学资料整理出一周的计划。你可以查阅依据、修改安排、亲自审批，并在一周后带着实际记录做复盘。
+Lucky 是一个 AI 健康助手。你可以记录步数、睡眠和餐食，让 Lucky 结合健康记录、长期偏好和科学资料提出七日计划，随后查阅依据、调整安排并亲自审批。像素田园界面陪你记录日常，也把完成的习惯变成伙伴成长的一部分。
 
 [观看演示](#产品演示) · [核心功能](#核心功能) · [系统架构](#系统架构) · [快速开始](#快速开始)
 
@@ -38,7 +38,7 @@ Lucky 把现实中的健康习惯和虚拟宠物成长放进同一个像素山�
 
 ```mermaid
 flowchart LR
-    UI["React / Vite · Lucky Valley"] --> API["FastAPI · 本地会话"]
+    UI["React / Vite · Lucky"] --> API["FastAPI · 本地会话"]
     API --> Store[("SQLite · 记录、计划与 Memory")]
     API --> Queue[("持久任务")]
     Queue --> Worker["Worker · Lease / Fencing"]
@@ -62,7 +62,7 @@ flowchart LR
 | 本地检索配对实验 | 38 Chunk，独立保留集有 10 个正例、6 个负例。Recall@3 从 50% 到 70%，6 个负例均正确拒答。 |
 | 在线研究与真实模型 | 历史 E2E 工作流合同 8/8，进一步核对领域、日期、时长与槽位后 7/8。 |
 | V2.5 健康写入 | 20 并发用户、每组 60 秒、重复三轮。P95 从 1657 ms 降到 517 ms，错误率从 11.86% 降至 0/4470。此次对照的 P50 上升。 |
-| Valley 浏览器验收 | 1440px 桌面端走完登录、建档、聊天、人工审批、执行和下一周期。390px 移动端验证主页面导航、横向溢出及减少动画设置。 |
+| 浏览器验收 | 1440px 桌面端走完登录、建档、聊天、人工审批、执行和下一周期。390px 移动端验证主页面导航、横向溢出及减少动画设置。 |
 
 [完整评测口径与失败案例](EVALUATION_RESULTS.md) · [脱敏证据摘要](docs/release-evidence.json)
 
@@ -76,7 +76,7 @@ python3.11 -m venv .venv-2
 (cd frontend && npm ci --ignore-scripts && npm run build)
 .venv-2/bin/python -B scripts/prepare-rag-models.py
 
-index=$(mktemp -d /tmp/lucky-valley-index-XXXXXX)
+index=$(mktemp -d /tmp/lucky-demo-index-XXXXXX)
 LUCKY_SYNTHETIC=1 LUCKY_EVIDENCE_CORE_ENABLED=1 LUCKY_RAG_INDEX_DIR="$index" \
   .venv-2/bin/python -B scripts/build-knowledge.py
 
@@ -92,7 +92,7 @@ scripts/lucky-rc-demo "$instance" "$index" 18229
 - [产品截图、素材来源与浏览器复现](docs/valley/README.md)
 - [API 与示例](docs/API.md) · [规划工作流源码](backend/planning/workflow.py) · [在线研究步骤](backend/planning/research_step.py)
 - [限流、并发与背压专题](docs/lucky-final-technical/14_RATE_LIMITING_AND_BACKPRESSURE.md) · [Worker 源码](backend/tasks/worker.py)
-- [EvalLab 复现](evaluation/evallab/README.md) · [技术亮点与面试追问](INTERVIEW_PROJECT_HIGHLIGHTS.md) · [Valley 验收](docs/valley/VALIDATION.md) · [基线验收](TEST_ACCEPTANCE.md)
+- [EvalLab 复现](evaluation/evallab/README.md) · [技术亮点与面试追问](INTERVIEW_PROJECT_HIGHLIGHTS.md) · [浏览器验收](docs/valley/VALIDATION.md) · [基线验收](TEST_ACCEPTANCE.md)
 
 ## 适用范围
 

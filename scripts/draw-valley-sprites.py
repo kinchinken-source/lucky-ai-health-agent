@@ -1,4 +1,4 @@
-"""Draw the original Lucky Valley cat sprites on a 64px grid. Requires Pillow."""
+"""Draw the original Lucky cat sprites on a 64px grid. Requires Pillow."""
 from pathlib import Path
 
 from PIL import Image, ImageDraw

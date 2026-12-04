@@ -1,4 +1,4 @@
-"""Create the documentation media from the synthetic Valley browser captures."""
+"""Create Lucky documentation media from the synthetic browser captures."""
 import argparse
 from pathlib import Path
 
@@ -33,7 +33,7 @@ SEQUENCE = (
 
 
 def verify_glyphs(font: ImageFont.FreeTypeFont) -> None:
-    text = "Lucky Valley · 合成环境实录" + "".join(caption for _, _, caption in SEQUENCE)
+    text = "Lucky · 合成环境实录" + "".join(caption for _, _, caption in SEQUENCE)
     missing = bytes(font.getmask("\U0010ffff"))
     unsupported = sorted({char for char in text if not char.isspace() and bytes(font.getmask(char)) == missing})
     if unsupported:
@@ -63,7 +63,7 @@ def main() -> None:
         frame.paste(image, ((1040 - image.width) // 2, (730 - image.height) // 2))
         draw = ImageDraw.Draw(frame)
         draw.rectangle((0, 728, 1039, 769), fill="#482f21")
-        draw.text((20, 749), f"Lucky Valley  ·  {text}", fill="#fff0cc", font=font, anchor="lm")
+        draw.text((20, 749), f"Lucky  ·  {text}", fill="#fff0cc", font=font, anchor="lm")
         draw.text((1018, 749), "合成环境实录", fill="#ffcb71", font=font, anchor="rm")
         frames.append(frame.quantize(colors=192))
         durations.append(duration)

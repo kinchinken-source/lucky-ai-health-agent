@@ -17,7 +17,7 @@ async function capture(page: Page, name: string, focus?: Locator) {
   await page.screenshot({ path: join(folder, name + ".png") });
 }
 
-test("Lucky Valley desktop and mobile preserve the synthetic daily workflow", async ({ page, browser }) => {
+test("Lucky branding and daily workflow on desktop and mobile", async ({ page, browser }) => {
   mkdirSync(folder, { recursive: true });
   expect((await page.request.get("/api/healthcheck")).status()).toBe(401);
   const setup = new URL(readFileSync(join(instance, "private", "setup-link.txt"), "utf8").trim());
@@ -26,6 +26,9 @@ test("Lucky Valley desktop and mobile preserve the synthetic daily workflow", as
   await page.getByLabel("密码", { exact: true }).fill(randomUUID());
   await page.getByRole("button", { name: "设置并进入 Lucky" }).click();
   await expect(page.getByText(/Synthetic 合成环境/)).toBeVisible();
+  await expect(page).toHaveTitle("Lucky — Your AI Health Companion");
+  await expect(page.getByRole("banner").getByRole("link", { name: "Lucky", exact: true })).toBeVisible();
+  await expect(page.getByText("Your AI Health Companion", { exact: true })).toBeVisible();
 
   const health = await (await page.request.get("/api/healthcheck")).json();
   expect(health.synthetic).toBe(true);

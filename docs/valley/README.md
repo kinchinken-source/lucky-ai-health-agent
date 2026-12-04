@@ -1,4 +1,4 @@
-# Lucky Valley 演示与素材
+# Lucky 演示与像素田园素材
 
 所有截图来自本机独立合成服务。桌面视口为 1440px，手机为 390px。运行了真实 React 界面、FastAPI、独立 Worker 和 38 Chunk 核心索引。模型响应使用显式合成 Provider，文献详情展示已有本地指南的范围和待审状态。
 
@@ -28,7 +28,7 @@
 ```bash
 export LUCKY_VALLEY_INSTANCE=/tmp/lucky27-protected-qa-你的合成目录
 export LUCKY_VALLEY_URL=http://127.0.0.1:18229
-export LUCKY_VALLEY_ARTIFACTS="$(mktemp -d /tmp/lucky-valley-capture-XXXXXX)"
+export LUCKY_VALLEY_ARTIFACTS="$(mktemp -d /tmp/lucky-demo-capture-XXXXXX)"
 (cd frontend && npx playwright install chromium)
 (cd frontend && npx playwright test --config playwright.valley.config.ts)
 ```
