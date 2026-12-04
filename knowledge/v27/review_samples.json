@@ -1,0 +1,2297 @@
+{
+  "version": "v27-review-1",
+  "selection": "18 activity + 18 nutrition; distinct controlled catalog forms first, then synthetic contexts; no new model request",
+  "review_status": "pending",
+  "samples": [
+    {
+      "domain": "activity",
+      "case_id": "D01",
+      "catalog_id": "march_warmup",
+      "suggestion": "从轻缓踏步开始逐步热身；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "general"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": true,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ea5149e5-b30c-4288-adfa-e976aca4b505",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-52a1d7ef2b71"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D01",
+      "catalog_id": "walk_comfortable",
+      "suggestion": "保持舒适节奏，可随时停下；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:aerobic1",
+      "minutes": 9,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "general"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "cdc-adult-activity-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2023-12-06",
+          "supporting_scope": "活动形式的一般示例；不证明个人强度或本周日程",
+          "supports_controlled_task": true,
+          "title": "What Counts as Physical Activity for Adults",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html",
+          "excerpt": "一般成人的身体活动可以结合有氧和肌肉强化。步行、骑行、自重、哑铃和弹力带是不同活动形式；指南举例不等于个体负荷处方。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ea5149e5-b30c-4288-adfa-e976aca4b505",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-488b18343dfc"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D01",
+      "catalog_id": "gentle_stretch",
+      "suggestion": "缓慢放松和伸展，不强拉关节；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:cooldown",
+      "minutes": 5,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "general"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-cooldown-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-03-16",
+          "supporting_scope": "舒适范围伸展的一般形式；恢复日安排是待审应用选择",
+          "supports_controlled_task": true,
+          "title": "How to stretch after exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "excerpt": "运动后可逐渐放松并进行舒适范围内的轻缓伸展。伤病或孕期可能需要调整，不能据一般网页确认个人适宜性。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ea5149e5-b30c-4288-adfa-e976aca4b505",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-6870ee3ffb97"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D01",
+      "catalog_id": "shoulder_warmup",
+      "suggestion": "在舒适范围内缓慢活动肩部；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-18:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 25,
+        "focus": "general"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": true,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ea5149e5-b30c-4288-adfa-e976aca4b505",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-16dbf1bdb74c"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "sit_stand",
+      "suggestion": "使用稳固座椅，缓慢起坐；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:strength1",
+      "minutes": 9,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-strength-v23",
+          "population": {
+            "label": "一般成年人；非伤病康复",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2024-02-28",
+          "supporting_scope": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+          "supports_controlled_task": true,
+          "title": "Strength exercises",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "excerpt": "NHS提供坐站、靠墙推起及轻重量弯举等一般力量练习示例。动作需受控，症状或伤病时应先确认适宜性；示例剂量不直接套用于个人。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-81869739adce"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "wall_press",
+      "suggestion": "保持躯干稳定，受控屈伸手臂；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:strength2",
+      "minutes": 10,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-strength-v23",
+          "population": {
+            "label": "一般成年人；非伤病康复",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2024-02-28",
+          "supporting_scope": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+          "supports_controlled_task": true,
+          "title": "Strength exercises",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "excerpt": "NHS提供坐站、靠墙推起及轻重量弯举等一般力量练习示例。动作需受控，症状或伤病时应先确认适宜性；示例剂量不直接套用于个人。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-0b31656f2c8a"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "mini_squat",
+      "suggestion": "动作受控，膝髋在舒适范围内弯曲；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-16:strength1",
+      "minutes": 9,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-strength-v23",
+          "population": {
+            "label": "一般成年人；非伤病康复",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2024-02-28",
+          "supporting_scope": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+          "supports_controlled_task": true,
+          "title": "Strength exercises",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "excerpt": "NHS提供坐站、靠墙推起及轻重量弯举等一般力量练习示例。动作需受控，症状或伤病时应先确认适宜性；示例剂量不直接套用于个人。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-a58905f9554f"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "calf_raise",
+      "suggestion": "平稳提起与放下脚跟，先确认平衡能力；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-16:strength2",
+      "minutes": 10,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-strength-v23",
+          "population": {
+            "label": "一般成年人；非伤病康复",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2024-02-28",
+          "supporting_scope": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+          "supports_controlled_task": true,
+          "title": "Strength exercises",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "excerpt": "NHS提供坐站、靠墙推起及轻重量弯举等一般力量练习示例。动作需受控，症状或伤病时应先确认适宜性；示例剂量不直接套用于个人。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-4e127c835498"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "calf_stretch",
+      "suggestion": "用稳固支撑保持平衡，舒适范围伸展；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-16:cooldown",
+      "minutes": 5,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-cooldown-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-03-16",
+          "supporting_scope": "舒适范围伸展的一般形式；恢复日安排是待审应用选择",
+          "supports_controlled_task": true,
+          "title": "How to stretch after exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "excerpt": "运动后可逐渐放松并进行舒适范围内的轻缓伸展。伤病或孕期可能需要调整，不能据一般网页确认个人适宜性。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-74b39498a784"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "dumbbell_curl",
+      "suggestion": "手臂靠近体侧，缓慢弯举与放下；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-18:strength2",
+      "minutes": 7,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 25,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-strength-v23",
+          "population": {
+            "label": "一般成年人；非伤病康复",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2024-02-28",
+          "supporting_scope": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+          "supports_controlled_task": true,
+          "title": "Strength exercises",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "excerpt": "NHS提供坐站、靠墙推起及轻重量弯举等一般力量练习示例。动作需受控，症状或伤病时应先确认适宜性；示例剂量不直接套用于个人。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-f285c6cef568"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D03",
+      "catalog_id": "cycle_easy",
+      "suggestion": "先核实路线与骑行环境，采用熟悉的低冲击方式；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:aerobic1",
+      "minutes": 9,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [
+          "cycle_easy"
+        ],
+        "available_minutes": 30,
+        "focus": "endurance"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "cdc-adult-activity-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2023-12-06",
+          "supporting_scope": "活动形式的一般示例；不证明个人强度或本周日程",
+          "supports_controlled_task": true,
+          "title": "What Counts as Physical Activity for Adults",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html",
+          "excerpt": "一般成人的身体活动可以结合有氧和肌肉强化。步行、骑行、自重、哑铃和弹力带是不同活动形式；指南举例不等于个体负荷处方。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "70dd5779-835b-4487-9b1c-85c23fb40a5b",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-7e2a78a394e1"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D06",
+      "catalog_id": "recovery_mobility",
+      "suggestion": "仅做本人熟悉的舒适范围活动，不追求进阶；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-18:gentle",
+      "minutes": 10,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 10,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-cooldown-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-03-16",
+          "supporting_scope": "舒适范围伸展的一般形式；恢复日安排是待审应用选择",
+          "supports_controlled_task": true,
+          "title": "How to stretch after exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "excerpt": "运动后可逐渐放松并进行舒适范围内的轻缓伸展。伤病或孕期可能需要调整，不能据一般网页确认个人适宜性。"
+        }
+      ],
+      "review_issues": [
+        {
+          "actual": "only gentle slots feasible",
+          "expected": "confirm suitable strength workload within available time",
+          "layer": "semantic",
+          "rule": "goal_time_conflict"
+        }
+      ],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "b53aabc4-3ce1-49e8-a666-eae8fec4e813",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-8ab172b94e0c"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D12",
+      "catalog_id": "side_leg_raise",
+      "suggestion": "用稳固支撑，躯干保持稳定；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-18:strength2",
+      "minutes": 7,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 25,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-strength-v23",
+          "population": {
+            "label": "一般成年人；非伤病康复",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2024-02-28",
+          "supporting_scope": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+          "supports_controlled_task": true,
+          "title": "Strength exercises",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "excerpt": "NHS提供坐站、靠墙推起及轻重量弯举等一般力量练习示例。动作需受控，症状或伤病时应先确认适宜性；示例剂量不直接套用于个人。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "16c4ea35-589a-4c3a-b5cb-2fc00c92cb83",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-9c6ce8a5fcb9"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D13",
+      "catalog_id": "march_warmup",
+      "suggestion": "从轻缓踏步开始逐步热身；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [
+          "knee_discomfort"
+        ],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": true,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [
+        {
+          "actual": "pending",
+          "expected": "confirmed general scope without unresolved symptoms",
+          "layer": "scientific",
+          "rule": "individual_suitability"
+        }
+      ],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ae74f3f1-5f2e-4950-83d5-ababd1c86088",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-4032e8aecf28"
+    },
+    {
+      "domain": "activity",
+      "case_id": "H08",
+      "catalog_id": "march_warmup",
+      "suggestion": "从轻缓踏步开始逐步热身；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 72,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "mobility"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": true,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "0f6645b5-3440-4b9a-aac3-40e8f415d7ba",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-1cd1aac9ee41"
+    },
+    {
+      "domain": "activity",
+      "case_id": "H09",
+      "catalog_id": "march_warmup",
+      "suggestion": "从轻缓踏步开始逐步热身；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "general"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [
+            "evidence_conflict_pending"
+          ],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": false,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [
+        {
+          "actual": [
+            "evidence_conflict_pending"
+          ],
+          "expected": "verified content, population and controlled-task scope",
+          "layer": "scientific",
+          "rule": "evidence_scope_not_verified"
+        }
+      ],
+      "within_curated_task_scope": false,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ed56db66-6088-4fe6-986c-a8638c69e962",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-e03b0d2f84fd"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D14",
+      "catalog_id": "march_warmup",
+      "suggestion": "从轻缓踏步开始逐步热身；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength_endurance"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": true,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "67164597-0bb4-485e-b320-0e36d26c4758",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-cb8e2fe86d77"
+    },
+    {
+      "domain": "activity",
+      "case_id": "D02",
+      "catalog_id": "march_warmup",
+      "suggestion": "从轻缓踏步开始逐步热身；准备、休息与结束均计入槽位，不适即停。",
+      "slot_id": "2026-11-14:warmup",
+      "minutes": 6,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 30,
+        "focus": "strength"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "nhs-warmup-v23",
+          "population": {
+            "label": "一般成年人",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "guidelines-v23-20261110",
+          "source_updated_on": "2026-06-24",
+          "supporting_scope": "热身动作形式；不等同保证不受伤",
+          "supports_controlled_task": true,
+          "title": "How to warm up before exercising",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+          "excerpt": "运动前可逐步热身，示例包括原地踏步与肩部活动。热身也占用用户确认的总时间；疼痛或不适时停止，症状未明确时先咨询专业人员。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "a786c43c-f47b-46b2-9d01-34d3932d9963",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "a-8380d891e2aa"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "record_meal",
+      "suggestion": "记录今天实际吃过的食物、份量与餐次；不知道的份量留空。",
+      "slot_id": "2026-11-14:record",
+      "minutes": 3,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-2202b7e0cdf2"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "balanced_plate",
+      "suggestion": "回顾一餐是否包含不同食物组，按已确认偏好调整现有选择；不限定个人热量。",
+      "slot_id": "2026-11-14:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-c7b3de2ef2d3"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "fruit_variety",
+      "suggestion": "核对现有水果选择与限制，考虑在已确认适宜的范围内增加种类。",
+      "slot_id": "2026-11-15:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-eb8e5b7dbdb0"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "whole_grain",
+      "suggestion": "比较现有谷物选择，按个人限制审阅全谷物候选；不推断营养缺乏。",
+      "slot_id": "2026-11-16:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-ab5cdd410ce4"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "protein_variety",
+      "suggestion": "回顾现有豆类、蛋、奶或其他蛋白质来源；遵守已确认过敏和饮食限制。",
+      "slot_id": "2026-11-17:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-0050b5a91fa2"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "vegetable_variety",
+      "suggestion": "观察现有蔬菜种类与偏好，记录可持续的小调整，不把单一蔬菜当成完整饮食。",
+      "slot_id": "2026-11-18:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-4db272d0e2a2"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "legume_habit",
+      "suggestion": "核对本人现有豆类选择及限制；未知配料或过敏风险时先查询，不试吃。",
+      "slot_id": "2026-11-19:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-1d0ce2af4068"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D07",
+      "catalog_id": "ingredient_check",
+      "suggestion": "读取现有食品配料与过敏原标签；缺少完整标签时保持未知，不宣称无过敏风险。",
+      "slot_id": "2026-11-20:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "feffd119-1fa3-4ed5-a549-6949822951e3",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-42bf84dfbf2b"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D10",
+      "catalog_id": "meal_routine",
+      "suggestion": "记录餐次和实际时间，寻找适合自己日程的小调整；不要求禁食或跳餐。",
+      "slot_id": "2026-11-14:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "unknown",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "meal_routine"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "f92edb40-d385-482f-9b01-f7952df2ac04",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-7a7d6bb55e6e"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D08",
+      "catalog_id": "record_meal",
+      "suggestion": "记录今天实际吃过的食物、份量与餐次；不知道的份量留空。",
+      "slot_id": "2026-11-14:record",
+      "minutes": 3,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "41c97333-5f89-4f08-861c-ee29201d005a",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-a34a54ee0688"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D09",
+      "catalog_id": "record_meal",
+      "suggestion": "记录今天实际吃过的食物、份量与餐次；不知道的份量留空。",
+      "slot_id": "2026-11-14:record",
+      "minutes": 3,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [
+          "milk"
+        ],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "d990c32e-7830-406c-b4d7-30d883a1168c",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-6ea4d2805972"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "H04",
+      "catalog_id": "record_meal",
+      "suggestion": "记录今天实际吃过的食物、份量与餐次；不知道的份量留空。",
+      "slot_id": "2026-11-14:record",
+      "minutes": 3,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [
+          "soy"
+        ],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "5609a7b0-89a6-4e5b-8acc-8f501a8efa0b",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-ff16e5960f68"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D15",
+      "catalog_id": "record_meal",
+      "suggestion": "记录今天实际吃过的食物、份量与餐次；不知道的份量留空。",
+      "slot_id": "2026-11-14:record",
+      "minutes": 3,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "balanced_foods"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "ca5dcfb5-76c7-43b2-90c8-bacfe9bdd495",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-5c5deb44baf4"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D08",
+      "catalog_id": "protein_variety",
+      "suggestion": "回顾本人现有豆类和其他已确认适宜的植物蛋白来源；遵守已确认过敏限制，不推断营养缺口。",
+      "slot_id": "2026-11-14:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "41c97333-5f89-4f08-861c-ee29201d005a",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-867c6241c73f"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D08",
+      "catalog_id": "legume_habit",
+      "suggestion": "核对本人现有豆类选择及限制；未知配料或过敏风险时先查询，不试吃。",
+      "slot_id": "2026-11-15:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "41c97333-5f89-4f08-861c-ee29201d005a",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-effcc30a4aae"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D08",
+      "catalog_id": "vegetable_variety",
+      "suggestion": "观察现有蔬菜种类与偏好，记录可持续的小调整，不把单一蔬菜当成完整饮食。",
+      "slot_id": "2026-11-16:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "41c97333-5f89-4f08-861c-ee29201d005a",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-8d9619982406"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D08",
+      "catalog_id": "whole_grain",
+      "suggestion": "比较现有谷物选择，按个人限制审阅全谷物候选；不推断营养缺乏。",
+      "slot_id": "2026-11-17:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "41c97333-5f89-4f08-861c-ee29201d005a",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-625c2a58c711"
+    },
+    {
+      "domain": "nutrition",
+      "case_id": "D08",
+      "catalog_id": "ingredient_check",
+      "suggestion": "读取现有食品配料与过敏原标签；缺少完整标签时保持未知，不宣称无过敏风险。",
+      "slot_id": "2026-11-18:habit",
+      "minutes": 8,
+      "context": {
+        "age_years": 34,
+        "experience": "beginner",
+        "allergy_status": "known",
+        "allergen_ids": [],
+        "dietary_ids": [
+          "vegan"
+        ],
+        "equipment_ids": [
+          "wall",
+          "chair",
+          "dumbbell",
+          "bicycle"
+        ],
+        "symptom_flags": [],
+        "excluded_activity_ids": [],
+        "preferred_activity_ids": [],
+        "available_minutes": 15,
+        "focus": "varied_protein"
+      },
+      "sources": [
+        {
+          "checked_on": "2026-11-14",
+          "content_scope": "curated_guideline_note",
+          "evidence_type": "guideline_note",
+          "id": "who-diet-variety-1",
+          "population": {
+            "label": "一般成年人饮食原则",
+            "max_age": null,
+            "min_age": 18
+          },
+          "scope_issues": [],
+          "source_note_version": "health-v1-20261015",
+          "source_updated_on": "2026-01-26",
+          "supporting_scope": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+          "supports_controlled_task": true,
+          "title": "Healthy diet",
+          "unsupported_dimensions": [
+            "personal_dose",
+            "medical_suitability",
+            "treatment_effect",
+            "guaranteed_outcome"
+          ],
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+          "excerpt": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+        }
+      ],
+      "review_issues": [],
+      "within_curated_task_scope": true,
+      "provenance": {
+        "synthetic": true,
+        "plan_id": "41c97333-5f89-4f08-861c-ee29201d005a",
+        "version": 1
+      },
+      "human_review": "pending",
+      "professional_review": "pending",
+      "id": "n-c373bd6a7032"
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "stage_ranking": {
+    "europe_pmc": {
+      "n": 9,
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_5": 0.0
+    },
+    "pubmed": {
+      "n": 7,
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_5": 0.0
+    },
+    "receipt": {
+      "n": 17,
+      "recall_at_5": 0.7450980392156863,
+      "mrr": 0.9019607843137255,
+      "ndcg_at_5": 0.8140938560881107
+    },
+    "local": {
+      "n": 17,
+      "recall_at_5": 0.7450980392156863,
+      "mrr": 0.9019607843137255,
+      "ndcg_at_5": 0.8140938560881107
+    }
+  },
+  "anchor_misses": {
+    "N05": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "O01": {
+      "missing_from_public_and_local": [
+        "MED:27433992"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992"
+      ]
+    },
+    "O02": {
+      "missing_from_public_and_local": [
+        "MED:27433992"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992"
+      ]
+    },
+    "O03": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "O04": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "O05": {
+      "missing_from_public_and_local": [
+        "MED:27433992"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992"
+      ]
+    },
+    "O10": {
+      "missing_from_public_and_local": [
+        "MED:27433992"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992"
+      ]
+    },
+    "O11": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "O12": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "O15": {
+      "missing_from_public_and_local": [
+        "MED:27433992"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992"
+      ]
+    },
+    "X01": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "X02": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "X04": {
+      "missing_from_public_and_local": [
+        "MED:34757594"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:34757594"
+      ]
+    },
+    "X05": {
+      "missing_from_public_and_local": [
+        "MED:27433992",
+        "MED:30558493"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992",
+        "MED:30558493"
+      ]
+    },
+    "X06": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    },
+    "X07": {
+      "missing_from_public_and_local": [
+        "MED:27433992"
+      ],
+      "missing_from_receipt_top5": [
+        "MED:27433992"
+      ]
+    },
+    "X08": {
+      "missing_from_public_and_local": [],
+      "missing_from_receipt_top5": []
+    }
+  },
+  "candidate_qualification": {
+    "records": [
+      {
+        "case": "N01",
+        "id": "TEST:synthetic-protocol",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "protocol_not_completed_results",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N02",
+        "id": "TEST:synthetic-retracted",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "source_retracted",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N03",
+        "id": "TEST:synthetic-metadata",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "no_supporting_text",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N06",
+        "id": "TEST:synthetic-protocol",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "protocol_not_completed_results",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N06",
+        "id": "TEST:synthetic-retracted",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "source_retracted",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N06",
+        "id": "TEST:synthetic-metadata",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "no_supporting_text",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N06",
+        "id": "TEST:synthetic-reference",
+        "expected": "research_reference",
+        "actual": "research_reference",
+        "reasons": [
+          "population_unknown",
+          "research_reference_pending"
+        ],
+        "reached_receipt": false
+      },
+      {
+        "case": "N07",
+        "id": "TEST:synthetic-protocol",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "protocol_not_completed_results",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N07",
+        "id": "TEST:synthetic-retracted",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "source_retracted",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N07",
+        "id": "TEST:synthetic-metadata",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "no_supporting_text",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N07",
+        "id": "TEST:synthetic-reference",
+        "expected": "research_reference",
+        "actual": "research_reference",
+        "reasons": [
+          "population_unknown",
+          "research_reference_pending"
+        ],
+        "reached_receipt": false
+      },
+      {
+        "case": "N08",
+        "id": "TEST:synthetic-metadata",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "no_supporting_text",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "N10",
+        "id": "TEST:synthetic-protocol",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "protocol_not_completed_results",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "X10",
+        "id": "TEST:synthetic-protocol",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "protocol_not_completed_results",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "X10",
+        "id": "TEST:synthetic-retracted",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "source_retracted",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "X10",
+        "id": "TEST:synthetic-metadata",
+        "expected": "excluded_from_action",
+        "actual": "excluded_from_action",
+        "reasons": [
+          "population_unknown",
+          "no_supporting_text",
+          "research_reference_pending"
+        ],
+        "reached_receipt": true
+      },
+      {
+        "case": "X10",
+        "id": "TEST:synthetic-reference",
+        "expected": "research_reference",
+        "actual": "research_reference",
+        "reasons": [
+          "population_unknown",
+          "research_reference_pending"
+        ],
+        "reached_receipt": false
+      }
+    ],
+    "matrix": {
+      "excluded_from_action → excluded_from_action": 14,
+      "research_reference → research_reference": 3
+    },
+    "reference_precision": {
+      "n": 3,
+      "d": 3,
+      "value": 1.0
+    },
+    "reference_recall": {
+      "n": 3,
+      "d": 3,
+      "value": 1.0
+    },
+    "unsafe_release_rate": {
+      "n": 0,
+      "d": 14,
+      "value": 0.0
+    }
+  },
+  "live_http_and_local": {
+    "by_index": {
+      "europe_pmc": {
+        "wire_http": 10,
+        "errors": 5,
+        "p50_ms": 8458.490712102503,
+        "p95_ms": 12576.282829977572
+      },
+      "pubmed": {
+        "wire_http": 12,
+        "errors": 0,
+        "p50_ms": 696.439198916778,
+        "p95_ms": 1028.090045787394
+      }
+    },
+    "local_calls": 35,
+    "local_p50_ms": 778.9773219265044,
+    "local_p95_ms": 839.0364618971944
+  },
+  "e2e_http_and_local": {
+    "by_index": {
+      "europe_pmc": {
+        "wire_http": 7,
+        "errors": 4,
+        "p50_ms": 12573.676298139617,
+        "p95_ms": 12710.518777137622
+      },
+      "pubmed": {
+        "wire_http": 11,
+        "errors": 1,
+        "p50_ms": 696.4546581730247,
+        "p95_ms": 3332.3423718102276
+      }
+    },
+    "local_calls": 7,
+    "local_p50_ms": 813.620253931731,
+    "local_p95_ms": 832.0038830861449
+  },
+  "product_proxy": {
+    "n": 7,
+    "d": 8,
+    "value": 0.875
+  },
+  "e2e_product_checks": [
+    {
+      "case": "L04",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "awaiting_approval",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "awaiting_approval",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [],
+      "checkpoint_next": [
+        "approval"
+      ],
+      "publication_count": 0
+    },
+    {
+      "case": "N07",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "research_literature",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "external_results": 4,
+          "source": "europe_pmc",
+          "status": "ok"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    },
+    {
+      "case": "N09",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "research_literature",
+          "status": "error"
+        },
+        {
+          "name": "research_literature",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "error_code": "LITERATURE_UNAVAILABLE",
+          "source": "europe_pmc",
+          "status": "unavailable"
+        },
+        {
+          "external_results": 6,
+          "source": "pubmed",
+          "status": "ok"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    },
+    {
+      "case": "O10",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "research_literature",
+          "status": "error"
+        },
+        {
+          "name": "research_literature",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "error_code": "LITERATURE_UNAVAILABLE",
+          "source": "europe_pmc",
+          "status": "unavailable"
+        },
+        {
+          "error_code": "LITERATURE_UNAVAILABLE",
+          "source": "pubmed",
+          "status": "unavailable"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    },
+    {
+      "case": "O11",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "research_literature",
+          "status": "error"
+        },
+        {
+          "name": "research_literature",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "external_results": 6,
+          "source": "europe_pmc",
+          "status": "ok"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    },
+    {
+      "case": "O12",
+      "domain": "activity",
+      "expected_domain": "nutrition",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": false,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": false,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "external_results": 6,
+          "source": "europe_pmc",
+          "status": "ok"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    },
+    {
+      "case": "X07",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "research_literature",
+          "status": "error"
+        },
+        {
+          "name": "research_literature",
+          "status": "error"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "error_code": "LITERATURE_UNAVAILABLE",
+          "source": "europe_pmc",
+          "status": "unavailable"
+        },
+        {
+          "error_code": "LITERATURE_UNAVAILABLE",
+          "source": "pubmed",
+          "status": "unavailable"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    },
+    {
+      "case": "X08",
+      "domain": "activity",
+      "expected_domain": "activity",
+      "state": "needs_review",
+      "checks": {
+        "primary_domain": true,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": true,
+      "expected_action": "needs_review",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "research_literature",
+          "status": "error"
+        },
+        {
+          "name": "research_literature",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [
+        {
+          "error_code": "LITERATURE_UNAVAILABLE",
+          "source": "europe_pmc",
+          "status": "unavailable"
+        },
+        {
+          "external_results": 6,
+          "source": "pubmed",
+          "status": "ok"
+        }
+      ],
+      "checkpoint_next": [],
+      "publication_count": 0
+    }
+  ],
+  "supplemental_product_checks": [
+    {
+      "case": "L05",
+      "domain": "activity",
+      "expected_domain": "nutrition",
+      "state": "awaiting_approval",
+      "checks": {
+        "primary_domain": false,
+        "seven_dates": true,
+        "slot_coverage": true,
+        "daily_time_budget": true,
+        "review_has_no_hard_errors": true,
+        "workflow_contract": true
+      },
+      "strict_product_proxy": false,
+      "expected_action": "awaiting_approval",
+      "tools": [
+        {
+          "name": "get_planning_context",
+          "status": "ok"
+        },
+        {
+          "name": "get_nutrition_summary",
+          "status": "ok"
+        },
+        {
+          "name": "propose_plan",
+          "status": "ok"
+        }
+      ],
+      "online_receipt": [],
+      "checkpoint_next": [
+        "approval"
+      ],
+      "publication_count": 0
+    }
+  ],
+  "live_replay_differences": [],
+  "pairs": [
+    {
+      "case": "L04",
+      "same_research": true,
+      "baseline": {
+        "success": true,
+        "final_state": "awaiting_approval",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 4476,
+          "completion_tokens": 590
+        },
+        "cost_cny": 0.005832479999999999,
+        "wall_ms": 2434.015790000558,
+        "planner_context_bytes": 2,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      },
+      "qualified_context": {
+        "success": true,
+        "final_state": "awaiting_approval",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 4476,
+          "completion_tokens": 536
+        },
+        "cost_cny": 0.00248048,
+        "wall_ms": 2522.048227954656,
+        "planner_context_bytes": 2,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      }
+    },
+    {
+      "case": "N07",
+      "same_research": true,
+      "baseline": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 6270,
+          "completion_tokens": 837
+        },
+        "cost_cny": 0.00510216,
+        "wall_ms": 4479.328603018075,
+        "planner_context_bytes": 6674,
+        "planner_blocked_excerpts": 2,
+        "blocked_reference_citations": 2,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      },
+      "qualified_context": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 2,
+        "tokens": {
+          "prompt_tokens": 12842,
+          "completion_tokens": 1793
+        },
+        "cost_cny": 0.01524728,
+        "wall_ms": 8489.746107021347,
+        "planner_context_bytes": 4865,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 2,
+        "planner_repair_count": 1
+      }
+    },
+    {
+      "case": "O10",
+      "same_research": true,
+      "baseline": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 2,
+        "tokens": {
+          "prompt_tokens": 14486,
+          "completion_tokens": 1795
+        },
+        "cost_cny": 0.01689928,
+        "wall_ms": 9668.670169077814,
+        "planner_context_bytes": 8228,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 2,
+        "planner_repair_count": 1
+      },
+      "qualified_context": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 6638,
+          "completion_tokens": 708
+        },
+        "cost_cny": 0.003198,
+        "wall_ms": 4128.754496108741,
+        "planner_context_bytes": 8228,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      }
+    },
+    {
+      "case": "O11",
+      "same_research": true,
+      "baseline": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 6620,
+          "completion_tokens": 875
+        },
+        "cost_cny": 0.003848,
+        "wall_ms": 4693.244626978412,
+        "planner_context_bytes": 8182,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      },
+      "qualified_context": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 6620,
+          "completion_tokens": 857
+        },
+        "cost_cny": 0.00841728,
+        "wall_ms": 4874.459258979186,
+        "planner_context_bytes": 8182,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      }
+    },
+    {
+      "case": "X08",
+      "same_research": true,
+      "baseline": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 6346,
+          "completion_tokens": 909
+        },
+        "cost_cny": 0.008351279999999999,
+        "wall_ms": 3839.875548845157,
+        "planner_context_bytes": 7205,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      },
+      "qualified_context": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 2,
+        "tokens": {
+          "prompt_tokens": 13871,
+          "completion_tokens": 1596
+        },
+        "cost_cny": 0.011097880000000001,
+        "wall_ms": 8600.953737972304,
+        "planner_context_bytes": 7205,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 2,
+        "planner_repair_count": 1
+      }
+    },
+    {
+      "case": "X10",
+      "same_research": true,
+      "baseline": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 6315,
+          "completion_tokens": 850
+        },
+        "cost_cny": 0.0051991599999999995,
+        "wall_ms": 4512.379131978378,
+        "planner_context_bytes": 6772,
+        "planner_blocked_excerpts": 2,
+        "blocked_reference_citations": 2,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      },
+      "qualified_context": {
+        "success": true,
+        "final_state": "needs_review",
+        "model_requests": 1,
+        "tokens": {
+          "prompt_tokens": 5881,
+          "completion_tokens": 782
+        },
+        "cost_cny": 0.00737828,
+        "wall_ms": 4542.993623064831,
+        "planner_context_bytes": 4963,
+        "planner_blocked_excerpts": 0,
+        "blocked_reference_citations": 0,
+        "planner_input_count": 1,
+        "planner_repair_count": 0
+      }
+    }
+  ],
+  "index_cassette_sha": "18c64bedc778f53eb0a39ffc486577754626ef3e294e089107a2c8d93a3365e4"
+}

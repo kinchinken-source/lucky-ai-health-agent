@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+lucky_project_dir="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$lucky_project_dir"
+export PYTHONDONTWRITEBYTECODE=1
+exec "$lucky_project_dir/.venv-2/bin/python" -B -m backend.release.cli "$@"

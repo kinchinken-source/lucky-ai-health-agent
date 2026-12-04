@@ -1,0 +1,1 @@
+{"id":"diet","version":"1.0","title":"饮食习惯规划","input_schema":"Profile dietary constraints + evidence","output_schema":"Draft.days diet items","instructions":"重视食物多样与个人限制，过敏信息未知不等于没有过敏。不虚构食品营养数值，不给未经专业确认的减重热量或治疗食谱。","permissions":["read_profile","read_evidence"]}

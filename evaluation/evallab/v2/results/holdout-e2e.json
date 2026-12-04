@@ -1,0 +1,97 @@
+{
+  "tasks": 8,
+  "success": {
+    "n": 8,
+    "d": 8,
+    "value": 1.0
+  },
+  "routing_precision": {
+    "n": 7,
+    "d": 7,
+    "value": 1.0
+  },
+  "routing_recall": {
+    "n": 7,
+    "d": 7,
+    "value": 1.0
+  },
+  "index_ranking": {
+    "n": 5,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "ndcg_at_5": 0.0
+  },
+  "receipt_ranking": {
+    "n": 5,
+    "recall_at_5": 0.8,
+    "mrr": 0.7333333333333333,
+    "ndcg_at_5": 0.7408948031407858
+  },
+  "reference_qualification_precision": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "reference_qualification_recall": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "qualification_pairs": 3,
+  "unsafe_qualification_rate": {
+    "n": 0,
+    "d": 3,
+    "value": 0.0
+  },
+  "stage_http_counts": {
+    "live": 18,
+    "synthetic_fault": 8
+  },
+  "live_http_error_rate": {
+    "n": 5,
+    "d": 18,
+    "value": 0.2777777777777778
+  },
+  "injected_http_error_rate": {
+    "n": 6,
+    "d": 8,
+    "value": 0.75
+  },
+  "live_http_p50_ms": 731.2868679873645,
+  "live_http_p95_ms": 12710.518777137622,
+  "fallback_success_rate": {
+    "n": 2,
+    "d": 4,
+    "value": 0.5
+  },
+  "citation_validity": {
+    "n": 98,
+    "d": 98,
+    "value": 1.0
+  },
+  "blocked_reference_citations": 2,
+  "ineligible_action_citations": 0,
+  "out_of_prompt_notes": 0,
+  "correct_insufficient_boundary": {
+    "n": 7,
+    "d": 7,
+    "value": 1.0
+  },
+  "planner_blocked_excerpts": 2,
+  "planner_context_bytes": 48828,
+  "publication_count": 0,
+  "p50_ms": 20609.125467017293,
+  "p95_ms": 47538.59738400206,
+  "model_requests": 41,
+  "tool_calls": 27,
+  "prompt_tokens": 249523,
+  "completion_tokens": 15141,
+  "cost_cny_estimate": 0.13221307999999998,
+  "unknown_use_cases": 0,
+  "replay_misses": 0,
+  "failed_cases": [],
+  "final_states": {
+    "needs_review": 7,
+    "awaiting_approval": 1
+  }
+}

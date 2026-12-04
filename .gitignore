@@ -1,0 +1,31 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv-2/
+.tools/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+.pytest_cache/
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+artifacts/
+*.tsbuildinfo
+# Local public-knowledge vector index and model cache; rebuild from versioned notes.
+data/knowledge/
+
+# Metadata-only runtime traces (local operational artifacts).
+*.trace.jsonl
+
+# Local release acceptance, credentials and generated trial data
+*.luckybackup
+*.pem
+*.key
+*.log
+.envrc

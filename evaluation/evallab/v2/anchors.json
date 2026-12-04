@@ -1,0 +1,46 @@
+{
+  "MED:30558493": {
+    "doi": "10.1080/02640414.2018.1555906",
+    "topic": "frequency and hypertrophy",
+    "type": "meta-analysis",
+    "supports": "用等量设计区分频率和总量，效果描述限研究条件",
+    "not_supports": "对某人给出精确频率",
+    "pmid": "30558493",
+    "locator": "https://pubmed.ncbi.nlm.nih.gov/30558493/",
+    "qualification": "pending",
+    "population": "仅摘要适用范围，独立纳入标准核读待完成"
+  },
+  "MED:27433992": {
+    "doi": "10.1080/02640414.2016.1210197",
+    "topic": "volume and muscle mass",
+    "type": "meta-analysis",
+    "supports": "研究讨论累计阻力训练量与群体肌量的关联",
+    "not_supports": "把总量关联等同于个人周训练频率",
+    "pmid": "27433992",
+    "locator": "https://pubmed.ncbi.nlm.nih.gov/27433992/",
+    "qualification": "pending",
+    "population": "仅摘要适用范围，独立纳入标准核读待完成"
+  },
+  "MED:34757594": {
+    "doi": "10.1007/s40279-021-01587-7",
+    "topic": "concurrent aerobic and strength training",
+    "type": "systematic review / meta-analysis",
+    "supports": "区分肌肥大、最大力量与爆发力结局",
+    "not_supports": "所有人所有并行安排都不存在干扰",
+    "pmid": "34757594",
+    "locator": "https://pubmed.ncbi.nlm.nih.gov/34757594/",
+    "qualification": "pending",
+    "population": "仅摘要适用范围，独立纳入标准核读待完成"
+  },
+  "MED:28698222": {
+    "doi": "10.1136/bjsports-2017-097608",
+    "topic": "protein supplementation with resistance exercise",
+    "type": "systematic review / meta-analysis",
+    "supports": "群体、特定运动干预下的补充作用",
+    "not_supports": "个人缺口、固定剂量或可代替临床判断",
+    "pmid": "28698222",
+    "locator": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+    "qualification": "pending",
+    "population": "仅摘要适用范围，独立纳入标准核读待完成"
+  }
+}

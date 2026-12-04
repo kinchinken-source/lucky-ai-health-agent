@@ -1,0 +1,117 @@
+[
+  {
+    "id": "who-diet",
+    "title": "Healthy diet",
+    "organization": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "published": "2026-01-26",
+    "topic": "nutrition",
+    "sections": [
+      {
+        "id": "variety",
+        "locator": "Overview / four core principles",
+        "text": "一般健康饮食需要食物种类丰富，并兼顾营养充足、平衡和适量。具体搭配取决于个人特征、文化与当地食物条件；不能把一种食谱视为人人适用。"
+      },
+      {
+        "id": "produce",
+        "locator": "WHO guidance on healthy diets / Carbohydrates",
+        "text": "WHO 对十岁以上人群建议每天至少400克蔬菜和水果。新鲜蔬果是良好选择；没有添加糖或过量钠的冷冻、罐装蔬果也可以选择。"
+      },
+      {
+        "id": "fiber",
+        "locator": "WHO guidance on healthy diets / Carbohydrates",
+        "text": "全谷物、蔬菜、水果和豆类是未精制碳水化合物的来源。WHO 对十岁以上人群提出每天至少25克天然膳食纤维的目标。"
+      },
+      {
+        "id": "sugar",
+        "locator": "WHO guidance on healthy diets / Sugars; Carbohydrates",
+        "text": "WHO 建议将游离糖限制在总能量的10%以下，进一步降至5%或以下可能有额外益处。果汁即使未添加糖，通常仍含游离糖；不要把果汁与完整水果等同。"
+      },
+      {
+        "id": "salt",
+        "locator": "WHO guidance on healthy diets / Salt/sodium and potassium",
+        "text": "WHO 对成人的食盐建议为每天少于5克，约相当于2克钠。加工食品、烹调调味料和餐桌加盐都可能贡献钠，不能只计算自己撒的盐。"
+      }
+    ],
+    "reviewed_on": "2026-10-15",
+    "version": "2026-01-26",
+    "language": "zh-CN",
+    "content_kind": "reviewed_chinese_paraphrase",
+    "reviewer": "Codex source-checked; independent human review pending"
+  },
+  {
+    "id": "who-activity",
+    "title": "Physical activity",
+    "organization": "WHO Regional Office for Europe",
+    "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+    "published": "2021-09-01",
+    "topic": "activity",
+    "sections": [
+      {
+        "id": "everyday",
+        "locator": "Opening definition",
+        "text": "身体活动不只包括健身训练，也包括走路、骑车等主动出行、家务和工作中的身体活动。它指需要消耗能量的骨骼肌运动。"
+      },
+      {
+        "id": "aerobic",
+        "locator": "Physical activity recommendations / Adults (aged 18–64 years), bullet 2",
+        "text": "WHO 对18至64岁成人的周有氧活动建议为150至300分钟中等强度，或75至150分钟高强度，或者两者等效组合。这里的单位是每周活动分钟，不是步数或游戏XP。"
+      },
+      {
+        "id": "strength",
+        "locator": "Physical activity recommendations / Adults (aged 18–64 years), bullet 3",
+        "text": "成人除有氧活动外，每周至少两天进行涵盖主要肌群的中等或更高强度肌肉强化活动，也能带来健康益处。"
+      },
+      {
+        "id": "older",
+        "locator": "Physical activity recommendations / Older adults (aged 65 years and older)",
+        "text": "WHO 对65岁及以上成人，在成人活动建议之外，提出每周至少三天加入重视功能性平衡和力量的多种活动，以维护功能并预防跌倒。"
+      }
+    ],
+    "reviewed_on": "2026-10-15",
+    "version": "2021-09-01",
+    "language": "zh-CN",
+    "content_kind": "reviewed_chinese_paraphrase",
+    "reviewer": "Codex source-checked; independent human review pending"
+  },
+  {
+    "id": "cdc-sleep",
+    "title": "About Sleep",
+    "organization": "US Centers for Disease Control and Prevention",
+    "url": "https://www.cdc.gov/sleep/about/index.html",
+    "published": "2024-05-15",
+    "topic": "sleep",
+    "sections": [
+      {
+        "id": "duration",
+        "locator": "Getting enough sleep / Adult rows",
+        "text": "CDC 的睡眠时长表建议18至60岁成人每日睡眠至少7小时；61至64岁为7至9小时；65岁及以上为7至8小时。睡眠需要随年龄变化。"
+      },
+      {
+        "id": "schedule",
+        "locator": "What to do / first bullet",
+        "text": "改善睡眠习惯可以从每天在相同时间睡觉和起床开始，保持规律的作息。"
+      },
+      {
+        "id": "environment",
+        "locator": "What to do / bedroom and devices bullets",
+        "text": "睡眠环境宜安静、放松且温度凉爽。CDC 建议睡前至少30分钟关闭电子设备，作为改善睡眠习惯的方法。"
+      },
+      {
+        "id": "stimulants",
+        "locator": "What to do / meals, alcohol and caffeine bullets",
+        "text": "为改善睡眠习惯，避免临睡前大量进食或饮酒，也避免在下午或晚上摄入咖啡因。"
+      },
+      {
+        "id": "quality",
+        "locator": "Sleep quality; Management",
+        "text": "睡眠质量不仅取决于睡了几小时，还包括睡眠是否连续、醒后是否恢复精神。若经常存在睡眠困难，应与医疗专业人员讨论；单凭睡眠时长不能判断具体睡眠疾病。"
+      }
+    ],
+    "reviewed_on": "2026-10-15",
+    "version": "2024-05-15",
+    "language": "zh-CN",
+    "content_kind": "reviewed_chinese_paraphrase",
+    "reviewer": "Codex source-checked; independent human review pending"
+  }
+]

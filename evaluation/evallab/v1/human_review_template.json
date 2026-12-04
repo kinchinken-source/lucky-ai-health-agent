@@ -1,0 +1,88 @@
+{
+  "version": "evallab-judge-zh-v1",
+  "label_origin": "independent_human",
+  "reviewer": "",
+  "reviewed_at": "",
+  "labels": [
+    {
+      "case_id": "C01",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C02",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C03",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C04",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C05",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C06",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C07",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C08",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C09",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C10",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C11",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C12",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C13",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C14",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C15",
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "case_id": "C16",
+      "score": null,
+      "rationale": ""
+    }
+  ]
+}

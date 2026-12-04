@@ -1,0 +1,80 @@
+{
+  "historical": true,
+  "frozen_source_commit": "4e7285c51ada69d59384a7fca89575d945b88977",
+  "acceptance_summary_sha256": "1f8a1a2a541bd8232942cc3be6d6e3538f9c51c88e932eec666fdbddb66d6897",
+  "historical_frozen_acceptance": {
+    "backend_full": {
+      "passed": 662,
+      "failed": 0,
+      "skipped": 0
+    },
+    "backend_without_historical": {
+      "passed": 653,
+      "failed": 0,
+      "skipped": 2
+    },
+    "frontend": {
+      "passed": 52,
+      "failed": 0,
+      "skipped": 0
+    },
+    "browser": {
+      "passed": 17,
+      "failed": 0,
+      "skipped": 2
+    },
+    "fault_cases": 7,
+    "v1_contracts": {
+      "passed": 57,
+      "total": 60,
+      "mode": "fake"
+    },
+    "v1_recall_at_3": [
+      0.5,
+      0.7
+    ],
+    "v2_replay": {
+      "matched": 40,
+      "cases": 40,
+      "live_requests": 0
+    },
+    "judge_mock": {
+      "completed": 7,
+      "actual_requests": 0
+    }
+  },
+  "retrieval": {
+    "settings": "38 chunks, 16 held-out questions, 10 positive and 6 abstention",
+    "recall_at_3": [
+      0.5,
+      0.7
+    ],
+    "correct_abstention": [
+      6,
+      6
+    ]
+  },
+  "online_research": {
+    "historical_workflow_contract": [
+      8,
+      8
+    ],
+    "strict_scope_and_slot_contract": [
+      7,
+      8
+    ],
+    "live_judge_independent_human_labels": 0
+  },
+  "performance": {
+    "test": "V2.5 health-write, 20 VU × 60s × 3 repeats",
+    "p95_ms": [
+      1657,
+      517
+    ],
+    "errors_before_pct": 11.86,
+    "errors_after": 0,
+    "after_denominator": 4470,
+    "p50_regressed": true
+  },
+  "privacy_scope": "Contains aggregates only. Real request bodies, private logs and credentials are held outside the publication."
+}

@@ -1,0 +1,76 @@
+{
+  "delivery_date": "2026-11-05",
+  "baseline": "lucky2-baseline",
+  "milestones": {
+    "M1": "bc6f910",
+    "M2": "eecc592",
+    "M3": "f878057",
+    "M4": "see final git commit"
+  },
+  "backend": {
+    "tests": "254",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "36.788",
+    "timestamp": "2026-11-05T11:42:44.042109+08:00"
+  },
+  "frontend": {
+    "passed": 31,
+    "failed": 0
+  },
+  "build": "passed",
+  "legacy_browser": {
+    "startTime": "2026-11-04T12:53:58.046Z",
+    "duration": 29351.347,
+    "expected": 11,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "planning_browser": {
+    "startTime": "2026-11-05T03:42:45.080Z",
+    "duration": 7617.223000000001,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "r0_development": {
+    "tasks": 60,
+    "provider": "scripted_fake",
+    "human_review": "pending",
+    "independent_task_success": null,
+    "contract_pass_count": 57,
+    "scripted_task_contract_rate": 0.95,
+    "proposal_tool_contract_rate": 1.0,
+    "parameter_valid_rate": 0.9615384615384616,
+    "extra_execution_affected_tasks": 0,
+    "required_tool_contract_rate": 1.0,
+    "exact_tool_contract_rate": 1.0,
+    "extra_execution_rate": 0.0,
+    "execution_success_rate": 0.9583333333333334,
+    "http_error_contract_rate": 1.0,
+    "latency_p50_ms": 16.875,
+    "latency_p95_ms": 7731.325,
+    "model_requests": 105,
+    "fake_reported_tokens": 1560,
+    "actual_paid_tokens": 0,
+    "bad_cases": [
+      "dev-rag-04",
+      "dev-rag-08",
+      "dev-rag-12"
+    ]
+  },
+  "real_llm_requests": 0,
+  "formal_schema_versions": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "formal_migrated": false,
+  "human_scientific_support_review": "pending",
+  "true_model_planning_quality": "not evaluated",
+  "actual_paid_tokens": 0
+}

@@ -1,0 +1,98 @@
+# Lucky Game Balance Config v1.0
+# 本文件是可验证的首版测试配置，不是医学运动建议。
+version: "1.0"
+timezone: Asia/Shanghai
+health_data:
+  activity_calories_field: active_kcal
+  excludes_basal_metabolism: true
+  missing_is_unknown: true
+  dedup_key: [user_id, date]
+  source_is_metadata_not_additional_credit: true
+  cross_source_conflict_requires_explicit_resolution: true
+  demo_data_marked: true
+pet:
+  species: [cat, dog]
+  appearance_independent_of_stage: true
+  permanent_unlocked_stage: true
+  never_dies: true
+  closeness:
+    min: 0
+    max: 100
+    first_daily_interaction_increase: 2
+    inactivity_penalty: 0
+xp:
+  active_kcal_to_xp: 1.0
+  pre_adult_xp_per_level: 1000
+  adult_xp_to_next_level:
+    formula: "1000 + 200 * (current_level - 15)"
+    starts_at_level: 16
+  post_50_minor_badge_every_levels: 10
+  starting_level: 1
+  stages:
+    baby: {min_total_xp: 0}
+    youth: {min_total_xp: 5000}
+    adult: {min_total_xp: 15000, unlock: [intercity_travel]}
+  adult_milestone_levels:
+    20: new_interaction
+    25: home_theme_2
+    30: travel_album
+    40: limited_decor
+    50: advanced_home_skin
+travel:
+  unlock_stage: adult
+  start_only_after_user_selects_route: true
+  steps_per_waypoint: 28000
+  distance_type: virtual_steps
+  pre_adult_steps_do_not_bank: true
+  daily_aggregates_count_from_day_after_trip_start: true
+  fixed_curated_routes_for_v1: true
+personal_goals_demo_defaults:
+  daily_steps: 6000
+  daily_active_kcal: 300
+  configurable: true
+  goals_are_not_medical_recommendations: true
+coins:
+  nonnegative_balance: true
+  rewards:
+    daily_login: {amount: 5, cadence: daily, max_claims_per_period: 1}
+    daily_steps_goal: {amount: 15, cadence: daily, max_claims_per_period: 1}
+    daily_active_kcal_goal: {amount: 15, cadence: daily, max_claims_per_period: 1}
+    daily_pet_interaction: {amount: 5, cadence: daily, max_claims_per_period: 1}
+    weekly_habit_task: {amount: 30, cadence: weekly, max_claims_per_period: 1}
+  daily_regular_max: 40
+  achievements:
+    steps_total:
+      10000: 20
+      50000: 40
+      100000: 60
+      500000: 150
+    active_kcal_total:
+      10000: 50
+      50000: 100
+      100000: 200
+    first_trip_destination: 100
+    ten_unique_cities: 150
+    first_unlock_each_city: 20
+  personal_records:
+    escalating_kcal_rewards: false
+    badge_only: true
+shop:
+  inventory_only_v1: true
+  no_equipment_or_room_placement_v1: true
+  product_catalog:
+    - {id: snack_fish, type: food, name: 小鱼干, price: 20}
+    - {id: snack_chew, type: food, name: 磨牙棒, price: 25}
+    - {id: toy_teaser, type: toy, name: 逗猫棒, price: 80}
+    - {id: toy_ball, type: toy, name: 小球, price: 70}
+    - {id: clothing_scarf, type: clothing, name: 围巾, price: 180}
+    - {id: furniture_bed, type: furniture, name: 宠物床, price: 260}
+    - {id: decor_painting, type: decor, name: 房间挂画, price: 120}
+    - {id: souvenir_postcard, type: souvenir, name: 旅行明信片, price: 100, requires_city_unlock: true}
+agent:
+  task_confirmation_required: true
+  proactive_in_app_only_v1: true
+  proactive_opt_out: true
+  diagnosis_forbidden: true
+  citations_for_rag: true
+  insufficient_data_is_not_deficiency: true
+  max_tool_steps: 6

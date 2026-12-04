@@ -1,0 +1,87 @@
+{
+  "tasks": 1,
+  "success": {
+    "n": 1,
+    "d": 1,
+    "value": 1.0
+  },
+  "routing_precision": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "routing_recall": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "index_ranking": {
+    "n": 0
+  },
+  "receipt_ranking": {
+    "n": 0
+  },
+  "reference_qualification_precision": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "reference_qualification_recall": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "qualification_pairs": 0,
+  "unsafe_qualification_rate": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "stage_http_counts": {},
+  "live_http_error_rate": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "injected_http_error_rate": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "live_http_p50_ms": null,
+  "live_http_p95_ms": null,
+  "fallback_success_rate": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "citation_validity": {
+    "n": 9,
+    "d": 9,
+    "value": 1.0
+  },
+  "blocked_reference_citations": 0,
+  "ineligible_action_citations": 0,
+  "out_of_prompt_notes": 0,
+  "correct_insufficient_boundary": {
+    "n": 0,
+    "d": 0,
+    "value": null
+  },
+  "planner_blocked_excerpts": 0,
+  "planner_context_bytes": 2,
+  "publication_count": 0,
+  "p50_ms": 8354.70837703906,
+  "p95_ms": 8354.70837703906,
+  "model_requests": 5,
+  "tool_calls": 3,
+  "prompt_tokens": 27079,
+  "completion_tokens": 1202,
+  "cost_cny_estimate": 0.01131484,
+  "unknown_use_cases": 0,
+  "replay_misses": 0,
+  "failed_cases": [],
+  "final_states": {
+    "awaiting_approval": 1
+  }
+}

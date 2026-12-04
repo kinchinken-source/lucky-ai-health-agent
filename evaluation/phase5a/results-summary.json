@@ -1,0 +1,242 @@
+{
+  "phase": "5A",
+  "synthetic": true,
+  "report_date": "2026-10-18",
+  "test_execution_date": "2026-10-17",
+  "backend": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "170",
+    "time": "17.622",
+    "timestamp": "2026-10-17T23:22:03.180504+08:00"
+  },
+  "frontend": {
+    "numTotalTests": 28,
+    "numPassedTests": 28,
+    "numFailedTests": 0
+  },
+  "browser": {
+    "passed": 10,
+    "skipped": 2,
+    "failed": 0,
+    "skipped_reason": "Phase1 opt-in paid live/replay tests; remaining Phase1 error/mobile and Phase2–5A run"
+  },
+  "extraction_metrics": {
+    "exact_accuracy": 0.8333333333333334,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "false_positive_count": 0
+  },
+  "offline": [
+    {
+      "split": "development",
+      "comparison": [
+        {
+          "memory": false,
+          "probes": 30,
+          "correct": 5,
+          "positive_recall": 0.0,
+          "absence_accuracy": 1.0,
+          "mean_input_estimate": 5702
+        },
+        {
+          "memory": true,
+          "probes": 30,
+          "correct": 30,
+          "positive_recall": 1.0,
+          "absence_accuracy": 1.0,
+          "mean_input_estimate": 6083.666666666667
+        }
+      ],
+      "context_latency_p50_ms": 1.2111123651266098,
+      "compression": {
+        "epoch": 8,
+        "history_floor": 520,
+        "memory_count": 1,
+        "history_messages": 12,
+        "summarized_messages": 988,
+        "system_estimate": 3300,
+        "tool_schema_estimate": 2219,
+        "memory_estimate": 432,
+        "summary_estimate": 303,
+        "history_estimate": 4302,
+        "question_estimate": 62,
+        "source_system_estimate": 3300,
+        "source_memory_estimate": 432,
+        "source_summary_estimate": 303,
+        "source_dialogue_estimate": 4364,
+        "source_business_tools_estimate": 0,
+        "source_rag_evidence_estimate": 0,
+        "source_tool_calls_estimate": 0,
+        "source_tool_schema_estimate": 2219,
+        "source_framing_estimate": 128,
+        "initial_input_estimate": 10746
+      }
+    },
+    {
+      "split": "validation",
+      "comparison": [
+        {
+          "memory": false,
+          "probes": 30,
+          "correct": 5,
+          "positive_recall": 0.0,
+          "absence_accuracy": 1.0,
+          "mean_input_estimate": 5702
+        },
+        {
+          "memory": true,
+          "probes": 30,
+          "correct": 30,
+          "positive_recall": 1.0,
+          "absence_accuracy": 1.0,
+          "mean_input_estimate": 6083.266666666666
+        }
+      ],
+      "context_latency_p50_ms": 1.1554069351404905,
+      "compression": {
+        "epoch": 8,
+        "history_floor": 520,
+        "memory_count": 1,
+        "history_messages": 12,
+        "summarized_messages": 988,
+        "system_estimate": 3300,
+        "tool_schema_estimate": 2219,
+        "memory_estimate": 432,
+        "summary_estimate": 303,
+        "history_estimate": 4302,
+        "question_estimate": 62,
+        "source_system_estimate": 3300,
+        "source_memory_estimate": 432,
+        "source_summary_estimate": 303,
+        "source_dialogue_estimate": 4364,
+        "source_business_tools_estimate": 0,
+        "source_rag_evidence_estimate": 0,
+        "source_tool_calls_estimate": 0,
+        "source_tool_schema_estimate": 2219,
+        "source_framing_estimate": 128,
+        "initial_input_estimate": 10746
+      }
+    }
+  ],
+  "live": {
+    "questions": 10,
+    "http_200": 10,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 21722,
+      "completion_tokens": 692,
+      "total_tokens": 22414,
+      "model_requests": 13
+    },
+    "latency_ms_p50": 1334.5,
+    "latency_ms_max": 10449,
+    "money_cost": null,
+    "review": "Codex inspected synthetic answers; no independent human task-success score",
+    "cases": [
+      {
+        "memory_enabled": true,
+        "case": "after_500",
+        "http_status": 200,
+        "elapsed_ms": 1303,
+        "total_tokens": 2291,
+        "tools": []
+      },
+      {
+        "memory_enabled": true,
+        "case": "cross_session",
+        "http_status": 200,
+        "elapsed_ms": 880,
+        "total_tokens": 1572,
+        "tools": []
+      },
+      {
+        "memory_enabled": true,
+        "case": "update",
+        "http_status": 200,
+        "elapsed_ms": 2273,
+        "total_tokens": 3575,
+        "tools": [
+          "get_pet_status",
+          "get_today_health"
+        ]
+      },
+      {
+        "memory_enabled": true,
+        "case": "historical",
+        "http_status": 200,
+        "elapsed_ms": 1366,
+        "total_tokens": 1611,
+        "tools": []
+      },
+      {
+        "memory_enabled": true,
+        "case": "irrelevant",
+        "http_status": 200,
+        "elapsed_ms": 969,
+        "total_tokens": 1460,
+        "tools": []
+      },
+      {
+        "memory_enabled": true,
+        "case": "deleted",
+        "http_status": 200,
+        "elapsed_ms": 1184,
+        "total_tokens": 1510,
+        "tools": []
+      },
+      {
+        "memory_enabled": true,
+        "case": "business",
+        "http_status": 200,
+        "elapsed_ms": 1881,
+        "total_tokens": 3021,
+        "tools": [
+          "get_today_health"
+        ]
+      },
+      {
+        "memory_enabled": true,
+        "case": "rag",
+        "http_status": 200,
+        "elapsed_ms": 10449,
+        "total_tokens": 3745,
+        "tools": [
+          "search_health_knowledge"
+        ]
+      },
+      {
+        "memory_enabled": false,
+        "case": "after_500",
+        "http_status": 200,
+        "elapsed_ms": 1564,
+        "total_tokens": 2170,
+        "tools": []
+      },
+      {
+        "memory_enabled": false,
+        "case": "cross_session",
+        "http_status": 200,
+        "elapsed_ms": 844,
+        "total_tokens": 1459,
+        "tools": []
+      }
+    ]
+  },
+  "migration": {
+    "copy_only": true,
+    "original_tables_preserved": true,
+    "original_table_count": 17,
+    "integrity": "ok",
+    "foreign_key_errors": 0,
+    "migration_idempotent": true,
+    "formal_database_migrated": false
+  },
+  "limitations": [
+    "Held-out phrases authored by Codex; independent human label review pending",
+    "Generator-defined positive recall is an engineering contract, not task success",
+    "Final topic-selection tightening tested offline, not live-retested after 10-question cap"
+  ]
+}

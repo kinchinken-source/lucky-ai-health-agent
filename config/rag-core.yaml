@@ -1,0 +1,18 @@
+kb_version: health-v27-evidence-20261117
+corpus: knowledge/v27/core/documents.json
+index_dir: data/knowledge/health-v27-evidence-20261117
+collection: lucky_health_v27
+embedding:
+  model: BAAI/bge-small-zh-v1.5
+  revision: 7999e1d3359715c523056ef9478215996d62a620
+  query_prefix: 为这个句子生成表示以用于检索相关文章：
+reranker:
+  mode: cross_encoder
+  model: BAAI/bge-reranker-base
+  revision: 2cfc18c9415c912f9d8155881c133215df768a70
+candidate_k: 12
+top_k: 3
+min_similarity: 0.45
+min_top_rerank_score: 0.2
+chunk_chars: 380
+cpu_threads: 2

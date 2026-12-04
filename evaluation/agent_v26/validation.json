@@ -1,0 +1,92 @@
+{
+  "code_commit": "bc02e8eb5cf410cf3158d489b92a9742542ccfc2",
+  "fixture_date": "2026-11-14",
+  "backend": {
+    "tests": 603,
+    "passed": 603,
+    "failures": 0
+  },
+  "frontend": {
+    "tests": 50,
+    "passed": 50,
+    "typescript": "passed",
+    "vite": "passed"
+  },
+  "browser": {
+    "passed": 17,
+    "skipped": 2,
+    "coverage": [
+      "pet_shop_travel_memory_rag",
+      "legacy_planning",
+      "v21",
+      "v22",
+      "v23_real_full_cycle",
+      "v24_durable_real_full_cycle",
+      "v26_real_mobile"
+    ],
+    "historical_stale_artifact_spec": "not_recreated; covered by backend and real recovery cases"
+  },
+  "task_rates": {
+    "development": {
+      "first_primary": {
+        "tasks": 20,
+        "passed": 13,
+        "rate": 0.65
+      },
+      "latest_after_repairs": {
+        "tasks": 20,
+        "passed": 20,
+        "rate": 1.0
+      }
+    },
+    "holdout": {
+      "first_primary": {
+        "tasks": 12,
+        "passed": 11,
+        "rate": 0.9166666666666666
+      },
+      "latest_after_repairs": {
+        "tasks": 12,
+        "passed": 12,
+        "rate": 1.0
+      }
+    }
+  },
+  "requests": {
+    "total": 122,
+    "states": {
+      "received": 122
+    },
+    "http": {
+      "200": 122
+    },
+    "models": {
+      "deepseek-flash": 122
+    },
+    "tokens": {
+      "prompt_tokens": 656667,
+      "completion_tokens": 80477,
+      "prompt_cache_hit_tokens": 288768,
+      "prompt_cache_miss_tokens": 367899
+    },
+    "estimate_cny": 0.6955823600000001,
+    "conservative_upper_cny": 1.9571499999999997,
+    "budget_cny": 15,
+    "request_limit": 150,
+    "stop": null,
+    "latency_ms": {
+      "50": 3032.685,
+      "95": 4516.858,
+      "99": 5054.614
+    },
+    "p99_stable": false,
+    "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+    "price_checked": "2026-11-14"
+  },
+  "health_and_reference_review": "pending",
+  "restore_count": 40,
+  "restore_model_requests": [
+    122,
+    122
+  ]
+}

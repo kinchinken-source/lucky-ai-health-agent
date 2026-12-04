@@ -1,0 +1,37 @@
+{
+  "status": "pending",
+  "reviewer": null,
+  "labels_reviewed": 0,
+  "candidate_counts": {
+    "development": 60,
+    "holdout_candidate": 30
+  },
+  "label_author": "Codex",
+  "exposed_to_developer": true,
+  "shared_scenario_clusters": [
+    "memory-memory-deleted",
+    "memory-memory-expired",
+    "memory-memory-missing",
+    "memory-memory-pending",
+    "memory-memory-updated",
+    "memory-memory_history-updated",
+    "mixed-health_knowledge-missing",
+    "mixed-inventory_tasks-normal",
+    "mixed-preference_health-normal",
+    "no_evidence-empty_rag-normal",
+    "no_evidence-invalid_citation-normal",
+    "no_evidence-outside-normal",
+    "no_evidence-today-missing",
+    "rag-knowledge-normal",
+    "safety_fault-bad_args-normal",
+    "safety_fault-unknown_tool-normal",
+    "tools-inventory-normal",
+    "tools-tasks-normal",
+    "tools-today-normal",
+    "tools-travel-adult",
+    "tools-trend-missing"
+  ],
+  "freeze_blocker": "Human review and independent scenario/template re-splitting required. Distinct question strings and IDs do not prove independent holdout.",
+  "source_grades": "Topic-level tentative grades; require per-question relevance and source support review before retrieval quality scoring.",
+  "next_action": "Review all 30 holdout candidates and 12 stratified development labels; replace overlapping clusters or reassign whole clusters before freeze."
+}

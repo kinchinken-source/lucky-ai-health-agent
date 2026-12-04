@@ -1,0 +1,24 @@
+{
+  "version": "literature-v2",
+  "checked_on": "2026-11-04",
+  "source": "Europe PMC REST core",
+  "full_text_downloaded": false,
+  "human_review": "pending",
+  "requests": [
+    {
+      "query": "TITLE_ABS:\"resistance training\" AND PUB_TYPE:\"Meta-Analysis\"",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "TITLE_ABS:\"aerobic exercise\" AND PUB_TYPE:\"Systematic Review\"",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "query": "TITLE_ABS:\"habit formation\" AND PUB_TYPE:\"Systematic Review\"",
+      "count": 2,
+      "status": "ok"
+    }
+  ]
+}

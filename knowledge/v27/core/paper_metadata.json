@@ -1,0 +1,64 @@
+[
+  {
+    "id": "28698222",
+    "source": "MED",
+    "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+    "doi": "10.1136/bjsports-2017-097608",
+    "pmid": "28698222",
+    "pmcid": "PMC5867436",
+    "pubYear": "2018",
+    "pubTypeList": {
+      "pubType": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "systematic-review",
+        "Journal Article"
+      ]
+    },
+    "firstPublicationDate": "2017-07-11",
+    "dateOfRevision": "2025-06-23",
+    "isOpenAccess": "Y",
+    "license": "cc by-nc"
+  },
+  {
+    "id": "34757594",
+    "source": "MED",
+    "title": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
+    "doi": "10.1007/s40279-021-01587-7",
+    "pmid": "34757594",
+    "pmcid": "PMC8891239",
+    "pubYear": "2022",
+    "pubTypeList": {
+      "pubType": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "review-article",
+        "Journal Article"
+      ]
+    },
+    "firstPublicationDate": "2021-11-10",
+    "dateOfRevision": "2023-02-22",
+    "isOpenAccess": "Y",
+    "license": "cc by"
+  },
+  {
+    "id": "30558493",
+    "source": "MED",
+    "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency.",
+    "doi": "10.1080/02640414.2018.1555906",
+    "pmid": "30558493",
+    "pmcid": null,
+    "pubYear": "2019",
+    "pubTypeList": {
+      "pubType": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article"
+      ]
+    },
+    "firstPublicationDate": "2018-12-17",
+    "dateOfRevision": "2019-04-19",
+    "isOpenAccess": "N",
+    "license": null
+  }
+]

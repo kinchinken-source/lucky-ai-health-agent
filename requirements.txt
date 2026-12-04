@@ -1,0 +1,15 @@
+fastapi==0.141.1
+uvicorn==0.54.0
+pydantic==2.14.0
+openai==3.19.2
+python-dotenv==1.2.2
+httpx==0.28.1
+pytest==9.0.2
+
+PyYAML==6.0.3
+# RAG uses CPU-only Torch; install it from the official CPU index before this file.
+torch==2.6.0+cpu
+sentence-transformers==3.4.1
+transformers==4.48.3
+chromadb==1.0.20
+sentencepiece==0.2.1

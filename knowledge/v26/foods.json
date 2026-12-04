@@ -1,0 +1,6489 @@
+[
+  {
+    "id": "FDC:2346396",
+    "name": "燕麦片（原味干） · USDA参照",
+    "description": "Oats, whole grain, rolled, old fashioned",
+    "food_group": "grains",
+    "fdc_id": 2346396,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346396/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 382,
+      "protein_g": 13.5,
+      "fat_g": 5.89,
+      "carbohydrate_g": 68.7,
+      "fiber_g": null,
+      "sodium_mg": 0.668,
+      "calcium_mg": 45.5,
+      "iron_mg": 4.34
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "b7de968814d04f895a35f59c1e1bae1f81f987646afc13ff4e34371434f78df9",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346397",
+    "name": "钢切燕麦（干） · USDA参照",
+    "description": "Oats, whole grain, steel cut",
+    "food_group": "grains",
+    "fdc_id": 2346397,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346397/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 381,
+      "protein_g": 12.5,
+      "fat_g": 5.8,
+      "carbohydrate_g": 69.8,
+      "fiber_g": null,
+      "sodium_mg": 0.311,
+      "calcium_mg": 51.3,
+      "iron_mg": 3.8
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "a3a91b184f70d86f16fe9fd0258e225416d544525bed3a56f09e3d04a2f5d07a",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2512380",
+    "name": "糙米（生） · USDA参照",
+    "description": "Rice, brown, long grain, unenriched, raw",
+    "food_group": "grains",
+    "fdc_id": 2512380,
+    "data_type": "Foundation",
+    "publication_date": "4/20/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2512380/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 366,
+      "protein_g": 7.25,
+      "fat_g": 3.31,
+      "carbohydrate_g": 76.7,
+      "fiber_g": 3.02,
+      "sodium_mg": 0.0,
+      "calcium_mg": 8.06,
+      "iron_mg": 1.24
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "95c2209f9060c5878233ccd472cfed13dbe656d596cd1ba657ff348f0cc0ccda",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2512381",
+    "name": "白米（生） · USDA参照",
+    "description": "Rice, white, long grain, unenriched, raw",
+    "food_group": "grains",
+    "fdc_id": 2512381,
+    "data_type": "Foundation",
+    "publication_date": "4/20/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2512381/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 359,
+      "protein_g": 7.04,
+      "fat_g": 1.03,
+      "carbohydrate_g": 80.3,
+      "fiber_g": 0.149,
+      "sodium_mg": 0.462,
+      "calcium_mg": 4.46,
+      "iron_mg": 0.14
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "c0d79004f33fbf3ad7376dc2ed3a331f2d95085445784eaa18290e903d720037",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2512379",
+    "name": "小米（干） · USDA参照",
+    "description": "Millet, whole grain",
+    "food_group": "grains",
+    "fdc_id": 2512379,
+    "data_type": "Foundation",
+    "publication_date": "4/20/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2512379/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 376,
+      "protein_g": 10.0,
+      "fat_g": 4.19,
+      "carbohydrate_g": 74.4,
+      "fiber_g": 2.62,
+      "sodium_mg": 0.0,
+      "calcium_mg": 9.1,
+      "iron_mg": 2.53
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "fe464bcf98f07e47e103915bbffe8ef4b63939558877301fe690eebbbc5f0686",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2512378",
+    "name": "荞麦（干） · USDA参照",
+    "description": "Buckwheat, whole grain",
+    "food_group": "grains",
+    "fdc_id": 2512378,
+    "data_type": "Foundation",
+    "publication_date": "4/20/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2512378/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 356,
+      "protein_g": 11.1,
+      "fat_g": 3.04,
+      "carbohydrate_g": 71.1,
+      "fiber_g": 4.05,
+      "sodium_mg": 0.0,
+      "calcium_mg": 13.6,
+      "iron_mg": 2.44
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "7c266967b595bb418ab4268109b5246b5870e53acd3533e9be6897edbdc61f65",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:790085",
+    "name": "全麦面粉（干） · USDA参照",
+    "description": "Flour, whole wheat, unenriched",
+    "food_group": "grains",
+    "fdc_id": 790085,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2020",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/790085/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 370,
+      "protein_g": 15.1,
+      "fat_g": 2.73,
+      "carbohydrate_g": 71.2,
+      "fiber_g": 10.6,
+      "sodium_mg": 3.0,
+      "calcium_mg": 38.0,
+      "iron_mg": 3.86
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "wheat"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "f70a00ebe73855fef3d71b4a818743aa090eab4a0e07e576626308ef9029cd40",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:748967",
+    "name": "鸡蛋（全蛋生） · USDA参照",
+    "description": "Eggs, Grade A, Large, egg whole",
+    "food_group": "protein",
+    "fdc_id": 748967,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/748967/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 148,
+      "protein_g": 12.4,
+      "fat_g": 9.96,
+      "carbohydrate_g": 0.96,
+      "fiber_g": 0.0,
+      "sodium_mg": 129,
+      "calcium_mg": 48.0,
+      "iron_mg": 1.67
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "egg"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "741c2cbdd8840e82b6ce6da54ea2081264482c0e7f28b8e10f1aa57186da5a6c",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:331960",
+    "name": "鸡胸肉（去皮炖熟） · USDA参照",
+    "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",
+    "food_group": "protein",
+    "fdc_id": 331960,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/331960/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 166,
+      "protein_g": 32.1,
+      "fat_g": 3.24,
+      "carbohydrate_g": 0.0,
+      "fiber_g": null,
+      "sodium_mg": 47.0,
+      "calcium_mg": 6.0,
+      "iron_mg": 0.49
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "09f2f6ee66e117379280e99fcd27974168c0cc2d3618773c15d7b65b5e9f50df",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2646170",
+    "name": "鸡胸肉（去皮生） · USDA参照",
+    "description": "Chicken, breast, boneless, skinless, raw",
+    "food_group": "protein",
+    "fdc_id": 2646170,
+    "data_type": "Foundation",
+    "publication_date": "10/26/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2646170/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 106,
+      "protein_g": 22.5,
+      "fat_g": 1.93,
+      "carbohydrate_g": 0.0,
+      "fiber_g": null,
+      "sodium_mg": 65.8,
+      "calcium_mg": 3.94,
+      "iron_mg": 0.354
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "e9efe6374e5485d8375344e63dac5dd06aa457edbfa88fe5f80d30980f98bc1c",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2684441",
+    "name": "养殖大西洋三文鱼（生） · USDA参照",
+    "description": "Fish, salmon, Atlantic, farm raised, raw",
+    "food_group": "protein",
+    "fdc_id": 2684441,
+    "data_type": "Foundation",
+    "publication_date": "4/18/2024",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2684441/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 197,
+      "protein_g": 20.3,
+      "fat_g": 13.1,
+      "carbohydrate_g": 0.0,
+      "fiber_g": null,
+      "sodium_mg": 49.5,
+      "calcium_mg": 9.42,
+      "iron_mg": 0.259
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "seafood"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "f77c6bc43e215e5b8bec19fa4017a47a0daae34f9f439f5918bed02f73511f29",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:334194",
+    "name": "金枪鱼（水浸罐头沥干） · USDA参照",
+    "description": "Fish, tuna, light, canned in water, drained solids",
+    "food_group": "protein",
+    "fdc_id": 334194,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/334194/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 90.0,
+      "protein_g": 19.0,
+      "fat_g": 0.94,
+      "carbohydrate_g": 0.08,
+      "fiber_g": null,
+      "sodium_mg": 219,
+      "calcium_mg": 18.0,
+      "iron_mg": 1.67
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "seafood"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "bec8e6e26c3111624405ff335470254178a9531e219e1bcdcf99d4c86814a525",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2646169",
+    "name": "猪里脊（生） · USDA参照",
+    "description": "Pork, loin, tenderloin, boneless, raw",
+    "food_group": "protein",
+    "fdc_id": 2646169,
+    "data_type": "Foundation",
+    "publication_date": "10/26/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2646169/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 119,
+      "protein_g": 21.6,
+      "fat_g": 3.9,
+      "carbohydrate_g": 0.0,
+      "fiber_g": null,
+      "sodium_mg": 41.4,
+      "calcium_mg": 4.53,
+      "iron_mg": 0.929
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "0593238da6c6bc13ed2a6bba000bff67d16bb4d7923a758412ce10cf82c31b6f",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:747447",
+    "name": "西兰花（生） · USDA参照",
+    "description": "Broccoli, raw",
+    "food_group": "vegetables",
+    "fdc_id": 747447,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/747447/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 31.0,
+      "protein_g": 2.57,
+      "fat_g": 0.34,
+      "carbohydrate_g": 6.27,
+      "fiber_g": 2.4,
+      "sodium_mg": 36.0,
+      "calcium_mg": 46.0,
+      "iron_mg": 0.69
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "c7a666daf699a55797ff66cbf2cb9801c18b2e06332671f23ccde044793a3085",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2685572",
+    "name": "小白菜（生） · USDA参照",
+    "description": "Cabbage, bok choy, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2685572,
+    "data_type": "Foundation",
+    "publication_date": "4/18/2024",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2685572/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 20.3,
+      "protein_g": 1.02,
+      "fat_g": 0.234,
+      "carbohydrate_g": 3.51,
+      "fiber_g": 1.26,
+      "sodium_mg": 14.3,
+      "calcium_mg": 61.9,
+      "iron_mg": 0.439
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "cedcbf4daabbb1d31516824748bdeb51916c3924ee5cad87a11bb730c1487fea",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:1999633",
+    "name": "菠菜（生） · USDA参照",
+    "description": "Spinach, mature",
+    "food_group": "vegetables",
+    "fdc_id": 1999633,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2021",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/1999633/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 27.6,
+      "protein_g": 2.91,
+      "fat_g": 0.604,
+      "carbohydrate_g": 2.64,
+      "fiber_g": 1.59,
+      "sodium_mg": 107,
+      "calcium_mg": 66.6,
+      "iron_mg": 1.05
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "f285790f11c3edd738702612336b812619715a06fcd0c76dd41f8bc4023d21e9",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2258586",
+    "name": "胡萝卜（生） · USDA参照",
+    "description": "Carrots, mature, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2258586,
+    "data_type": "Foundation",
+    "publication_date": "4/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2258586/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 48.0,
+      "protein_g": 0.941,
+      "fat_g": 0.351,
+      "carbohydrate_g": 10.3,
+      "fiber_g": 3.1,
+      "sodium_mg": 86.6,
+      "calcium_mg": 30.5,
+      "iron_mg": 0.15
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "a6927f1156437f60744a62fe878220c47eb0c01e371f7ae5a25a36a153524c6a",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346407",
+    "name": "卷心菜（生） · USDA参照",
+    "description": "Cabbage, green, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2346407,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346407/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 31.4,
+      "protein_g": 0.961,
+      "fat_g": 0.228,
+      "carbohydrate_g": 6.38,
+      "fiber_g": null,
+      "sodium_mg": 16.1,
+      "calcium_mg": 41.8,
+      "iron_mg": 0.066
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "88bec4819f0243de72ad7ada9f6f4f9295e66f3e19892710d4757adc41d70b8f",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2258590",
+    "name": "红甜椒（生） · USDA参照",
+    "description": "Peppers, bell, red, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2258590,
+    "data_type": "Foundation",
+    "publication_date": "4/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2258590/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 31.3,
+      "protein_g": 0.896,
+      "fat_g": 0.126,
+      "carbohydrate_g": 6.65,
+      "fiber_g": 1.16,
+      "sodium_mg": 0.0,
+      "calcium_mg": 6.36,
+      "iron_mg": 0.353
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "a655c6abba8cdf03fb092f1f5ee81256995f3e0a18d758dac64fa2e0186aaf7b",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:1999634",
+    "name": "罗马番茄（生） · USDA参照",
+    "description": "Tomato, roma",
+    "food_group": "vegetables",
+    "fdc_id": 1999634,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2021",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/1999634/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 22.0,
+      "protein_g": 0.696,
+      "fat_g": 0.425,
+      "carbohydrate_g": 3.84,
+      "fiber_g": 0.971,
+      "sodium_mg": 0.0,
+      "calcium_mg": 9.96,
+      "iron_mg": 0.103
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "bd89f830aaafb4a13fb64c21bd32cb64056dfb2eb4b73853a08d7afa22462e4b",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346406",
+    "name": "黄瓜（带皮生） · USDA参照",
+    "description": "Cucumber, with peel, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2346406,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346406/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 15.9,
+      "protein_g": 0.625,
+      "fat_g": 0.178,
+      "carbohydrate_g": 2.95,
+      "fiber_g": null,
+      "sodium_mg": 1.52,
+      "calcium_mg": 16.3,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "b7d896d11ca8300d3f961624d107180a1e64f6ed7c2e73171f02a4bf3a8ff9bd",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2003600",
+    "name": "金针菇（生） · USDA参照",
+    "description": "Mushroom, enoki",
+    "food_group": "vegetables",
+    "fdc_id": 2003600,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2021",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2003600/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 44.4,
+      "protein_g": 2.42,
+      "fat_g": 0.245,
+      "carbohydrate_g": 8.14,
+      "fiber_g": 2.94,
+      "sodium_mg": 0.417,
+      "calcium_mg": 1.43,
+      "iron_mg": 1.28
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "d498a60998287aed13d9948f75cd70f1dee935d9433ae26ecb292c885a8c37af",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2685577",
+    "name": "茄子（生） · USDA参照",
+    "description": "Eggplant, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2685577,
+    "data_type": "Foundation",
+    "publication_date": "4/18/2024",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2685577/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 26.1,
+      "protein_g": 0.852,
+      "fat_g": 0.12,
+      "carbohydrate_g": 5.4,
+      "fiber_g": 2.45,
+      "sodium_mg": 0.442,
+      "calcium_mg": 11.1,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "e512a069f146670dd69259cacbfa2940016ef625bb78185f4fa1b47aa1aecacd",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346405",
+    "name": "芹菜（生） · USDA参照",
+    "description": "Celery, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2346405,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346405/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 16.7,
+      "protein_g": 0.492,
+      "fat_g": 0.162,
+      "carbohydrate_g": 3.32,
+      "fiber_g": null,
+      "sodium_mg": 97.2,
+      "calcium_mg": 46.3,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "fbc7e4d771428bb22aea56462228f9a5e7b7be2563a6e4df956a357532fabfcd",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2685573",
+    "name": "花椰菜（生） · USDA参照",
+    "description": "Cauliflower, raw",
+    "food_group": "vegetables",
+    "fdc_id": 2685573,
+    "data_type": "Foundation",
+    "publication_date": "4/18/2024",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2685573/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 27.6,
+      "protein_g": 1.64,
+      "fat_g": 0.238,
+      "carbohydrate_g": 4.72,
+      "fiber_g": 1.95,
+      "sodium_mg": 20.0,
+      "calcium_mg": 20.4,
+      "iron_mg": 0.334
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "f0576cd9d420ba2c0d12c02a47295866bad2d23be79bfc276ccdeddf607b4e0a",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:1750340",
+    "name": "富士苹果（带皮生） · USDA参照",
+    "description": "Apples, fuji, with skin, raw",
+    "food_group": "fruit",
+    "fdc_id": 1750340,
+    "data_type": "Foundation",
+    "publication_date": "10/30/2020",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/1750340/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 64.7,
+      "protein_g": 0.148,
+      "fat_g": 0.162,
+      "carbohydrate_g": 15.7,
+      "fiber_g": 2.08,
+      "sodium_mg": 1.01,
+      "calcium_mg": 5.98,
+      "iron_mg": 0.015
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "9f1c60f4d2953e1719b0775b90aef84e87ba1f9e78df6841d7ba045009cc5eb5",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:1105314",
+    "name": "香蕉（成熟生） · USDA参照",
+    "description": "Bananas, ripe and slightly ripe, raw",
+    "food_group": "fruit",
+    "fdc_id": 1105314,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2020",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/1105314/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 97.0,
+      "protein_g": 0.74,
+      "fat_g": 0.29,
+      "carbohydrate_g": 23.0,
+      "fiber_g": 1.7,
+      "sodium_mg": 0.0,
+      "calcium_mg": 5.0,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "c40f223ec66e730ee75f7e616793759c870478f0096af05d3d1374016f8c115e",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:746771",
+    "name": "脐橙（生） · USDA参照",
+    "description": "Oranges, raw, navels",
+    "food_group": "fruit",
+    "fdc_id": 746771,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/746771/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 47.0,
+      "protein_g": 0.91,
+      "fat_g": 0.15,
+      "carbohydrate_g": 11.8,
+      "fiber_g": 2.0,
+      "sodium_mg": 9.0,
+      "calcium_mg": 43.0,
+      "iron_mg": 0.33
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "9bb72cd79f8a78fc0f63c70cdb11bba2984f0ae8065a12060d1b0d4937a77a82",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:327046",
+    "name": "绿奇异果（生） · USDA参照",
+    "description": "Kiwifruit, green, raw",
+    "food_group": "fruit",
+    "fdc_id": 327046,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/327046/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 58.0,
+      "protein_g": 1.06,
+      "fat_g": 0.44,
+      "carbohydrate_g": 14.0,
+      "fiber_g": 3.0,
+      "sodium_mg": 5.0,
+      "calcium_mg": 35.0,
+      "iron_mg": 0.24
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "3127f96b2a7e44bfa40e8634cb59fbc9a266c85df57f47b8f188d9f5079f8f68",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:746773",
+    "name": "巴特梨（生） · USDA参照",
+    "description": "Pears, raw, bartlett",
+    "food_group": "fruit",
+    "fdc_id": 746773,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/746773/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 57.0,
+      "protein_g": 0.38,
+      "fat_g": 0.16,
+      "carbohydrate_g": 15.1,
+      "fiber_g": 3.1,
+      "sodium_mg": 7.0,
+      "calcium_mg": 8.0,
+      "iron_mg": 0.17
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "1f3c59c95cea73253326ef5af3e6c7eca02c758e89aa595b342496cac9ab4df4",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346409",
+    "name": "草莓（生） · USDA参照",
+    "description": "Strawberries, raw",
+    "food_group": "fruit",
+    "fdc_id": 2346409,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346409/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 36.4,
+      "protein_g": 0.641,
+      "fat_g": 0.22,
+      "carbohydrate_g": 7.96,
+      "fiber_g": null,
+      "sodium_mg": 0.0,
+      "calcium_mg": 16.9,
+      "iron_mg": 0.255
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "a44eb215065bebfac6ba906deaa749821308332156b1b90fc40a5dbcc9f6af28",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346411",
+    "name": "蓝莓（生） · USDA参照",
+    "description": "Blueberries, raw",
+    "food_group": "fruit",
+    "fdc_id": 2346411,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346411/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 63.9,
+      "protein_g": 0.703,
+      "fat_g": 0.306,
+      "carbohydrate_g": 14.6,
+      "fiber_g": null,
+      "sodium_mg": 0.0,
+      "calcium_mg": 11.7,
+      "iron_mg": 0.34
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "f83cf64a29bb073dfe03656ef730a3317da51c1226577cd112d46829d00c1e2e",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346412",
+    "name": "红葡萄（无籽生） · USDA参照",
+    "description": "Grapes, red, seedless, raw",
+    "food_group": "fruit",
+    "fdc_id": 2346412,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346412/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 85.9,
+      "protein_g": 0.914,
+      "fat_g": 0.164,
+      "carbohydrate_g": 20.2,
+      "fiber_g": null,
+      "sodium_mg": 7.0,
+      "calcium_mg": 10.2,
+      "iron_mg": 0.162
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "96f331d51aa6e81df31705426ebe5e58dede909eba7fe975242d5dadcfc86027",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346398",
+    "name": "菠萝（生） · USDA参照",
+    "description": "Pineapple, raw",
+    "food_group": "fruit",
+    "fdc_id": 2346398,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346398/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 60.1,
+      "protein_g": 0.461,
+      "fat_g": 0.211,
+      "carbohydrate_g": 14.1,
+      "fiber_g": 0.935,
+      "sodium_mg": 0.0,
+      "calcium_mg": 12.5,
+      "iron_mg": 0.054
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "c331b4cbcd3ff082c908ec0a5ae9a8ded08abadcfdc9893c6c49ca3f25783dbc",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:325430",
+    "name": "黄桃（生） · USDA参照",
+    "description": "Peaches, yellow, raw",
+    "food_group": "fruit",
+    "fdc_id": 325430,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/325430/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 42.0,
+      "protein_g": 0.91,
+      "fat_g": 0.27,
+      "carbohydrate_g": 10.1,
+      "fiber_g": 1.5,
+      "sodium_mg": 13.0,
+      "calcium_mg": 4.0,
+      "iron_mg": 0.34
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "AS",
+          "description": "Summed",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "5f83737e14562e72ce8b34cce2f21059bc5b584620dc0d95ac85e72c4757bfc2",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:321358",
+    "name": "鹰嘴豆泥（市售参照） · USDA参照",
+    "description": "Hummus, commercial",
+    "food_group": "legumes",
+    "fdc_id": 321358,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/321358/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 229,
+      "protein_g": 7.35,
+      "fat_g": 17.1,
+      "carbohydrate_g": 14.9,
+      "fiber_g": 5.4,
+      "sodium_mg": 438,
+      "calcium_mg": 41.0,
+      "iron_mg": 2.41
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "93de45f5dac49f675fa804241ccb0a7c32a195a44423918fb4b43366689c0a89",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2644288",
+    "name": "鹰嘴豆（罐头沥干冲洗） · USDA参照",
+    "description": "Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",
+    "food_group": "legumes",
+    "fdc_id": 2644288,
+    "data_type": "Foundation",
+    "publication_date": "10/26/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2644288/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 137,
+      "protein_g": 7.02,
+      "fat_g": 3.1,
+      "carbohydrate_g": 20.3,
+      "fiber_g": null,
+      "sodium_mg": 202,
+      "calcium_mg": 40.5,
+      "iron_mg": 1.04
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "d369e999d09bc5e73742bcfd466350874a3671f6c96f9d916c6cecff5787f08f",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2644285",
+    "name": "黑豆（罐头沥干冲洗） · USDA参照",
+    "description": "Beans, black, canned, sodium added, drained and rinsed",
+    "food_group": "legumes",
+    "fdc_id": 2644285,
+    "data_type": "Foundation",
+    "publication_date": "10/26/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2644285/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 118,
+      "protein_g": 6.91,
+      "fat_g": 1.27,
+      "carbohydrate_g": 19.8,
+      "fiber_g": null,
+      "sodium_mg": 218,
+      "calcium_mg": 43.3,
+      "iron_mg": 1.69
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "b2e32066eeb463137d35b84670e3c26504c5fa62f32734946a8b59e404d4e2e6",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2644283",
+    "name": "扁豆（干） · USDA参照",
+    "description": "Lentils, dry",
+    "food_group": "legumes",
+    "fdc_id": 2644283,
+    "data_type": "Foundation",
+    "publication_date": "10/26/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2644283/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 360,
+      "protein_g": 23.6,
+      "fat_g": 1.92,
+      "carbohydrate_g": 62.2,
+      "fiber_g": null,
+      "sodium_mg": 0.0,
+      "calcium_mg": 61.8,
+      "iron_mg": 7.16
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "9e642e832f2b297e853055eb9ad7beabdc664dd3f812401ee98506110e5108af",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:1999630",
+    "name": "豆奶（无糖原味） · USDA参照",
+    "description": "Soy milk, unsweetened, plain, shelf stable",
+    "food_group": "legumes",
+    "fdc_id": 1999630,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2021",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 38.5,
+      "protein_g": 3.55,
+      "fat_g": 2.12,
+      "carbohydrate_g": 1.29,
+      "fiber_g": 0.0,
+      "sodium_mg": 34.3,
+      "calcium_mg": 101,
+      "iron_mg": 0.542
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "soy"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "2564457b791201b6450bb0570d066e1f456273ef4b1f706fa6707db64fb18d01",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:746782",
+    "name": "全脂牛奶（含强化维生素D） · USDA参照",
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "food_group": "dairy",
+    "fdc_id": 746782,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/746782/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 60.0,
+      "protein_g": 3.27,
+      "fat_g": 3.2,
+      "carbohydrate_g": 4.63,
+      "fiber_g": null,
+      "sodium_mg": 38.0,
+      "calcium_mg": 123,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "milk"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "d47f3f02974e2b98e92ac1f727bf5e01988f0d4e4e987461a62ed3a703196e30",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:746772",
+    "name": "低脂牛奶（1%脂肪强化） · USDA参照",
+    "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+    "food_group": "dairy",
+    "fdc_id": 746772,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/746772/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 43.0,
+      "protein_g": 3.38,
+      "fat_g": 0.95,
+      "carbohydrate_g": 5.18,
+      "fiber_g": null,
+      "sodium_mg": 39.0,
+      "calcium_mg": 126,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "milk"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "99492e5e6e66f5c7ab21884f64b6342fe88a94df664c7fd89b08bdc47c0f932e",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2259793",
+    "name": "原味全脂酸奶 · USDA参照",
+    "description": "Yogurt, plain, whole milk",
+    "food_group": "dairy",
+    "fdc_id": 2259793,
+    "data_type": "Foundation",
+    "publication_date": "4/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2259793/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 78.0,
+      "protein_g": 3.82,
+      "fat_g": 4.48,
+      "carbohydrate_g": 5.57,
+      "fiber_g": null,
+      "sodium_mg": 41.8,
+      "calcium_mg": 127,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "milk"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "a9da9aecdc61c4a4676050874efc45480f59b054222273c144290d86f1317d40",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2259794",
+    "name": "原味全脂希腊酸奶 · USDA参照",
+    "description": "Yogurt, Greek, plain, whole milk",
+    "food_group": "dairy",
+    "fdc_id": 2259794,
+    "data_type": "Foundation",
+    "publication_date": "4/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2259794/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 93.7,
+      "protein_g": 8.78,
+      "fat_g": 4.39,
+      "carbohydrate_g": 4.75,
+      "fiber_g": null,
+      "sodium_mg": 33.8,
+      "calcium_mg": 111,
+      "iron_mg": 0.0
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "milk"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "17440edd4cc8765f625e588f8cb443c9c322ef4890795507a8c0dcb484e1589f",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:330137",
+    "name": "原味脱脂希腊酸奶 · USDA参照",
+    "description": "Yogurt, Greek, plain, nonfat",
+    "food_group": "dairy",
+    "fdc_id": 330137,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 61.0,
+      "protein_g": 10.3,
+      "fat_g": 0.37,
+      "carbohydrate_g": 3.64,
+      "fiber_g": null,
+      "sodium_mg": 36.0,
+      "calcium_mg": 111,
+      "iron_mg": 0.07
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "milk"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "a272b39a006184ec53b0e2ec66618da0eb98b8ad13849d6789cb47f02747aacd",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:328637",
+    "name": "切达奶酪 · USDA参照",
+    "description": "Cheese, cheddar",
+    "food_group": "dairy",
+    "fdc_id": 328637,
+    "data_type": "Foundation",
+    "publication_date": "4/1/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/328637/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 408,
+      "protein_g": 23.3,
+      "fat_g": 34.0,
+      "carbohydrate_g": 2.44,
+      "fiber_g": null,
+      "sodium_mg": 654,
+      "calcium_mg": 707,
+      "iron_mg": 0.16
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 1008,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "milk"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "90e65e6f4486f9927135af66fb0b384db3be5982d4f16eb9df19b80b0eab7609",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2515376",
+    "name": "花生（生） · USDA参照",
+    "description": "Peanuts, raw",
+    "food_group": "fats",
+    "fdc_id": 2515376,
+    "data_type": "Foundation",
+    "publication_date": "4/20/2023",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2515376/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 588,
+      "protein_g": 23.2,
+      "fat_g": 43.3,
+      "carbohydrate_g": 26.5,
+      "fiber_g": 8.01,
+      "sodium_mg": 1.49,
+      "calcium_mg": 49.1,
+      "iron_mg": 1.55
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "peanut"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "fad57f284e46fdedb5bcf751cd3e3390ba1cceeaff57649cb196b2d871a55ecf",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346393",
+    "name": "杏仁（整粒生） · USDA参照",
+    "description": "Nuts, almonds, whole, raw",
+    "food_group": "fats",
+    "fdc_id": 2346393,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346393/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 626,
+      "protein_g": 21.5,
+      "fat_g": 51.1,
+      "carbohydrate_g": 20.0,
+      "fiber_g": 10.8,
+      "sodium_mg": 0.0,
+      "calcium_mg": 254,
+      "iron_mg": 3.74
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "tree_nut"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "8baeb85a48d4ff0f3c44712b3df909dc7869008b8e72058bcb2aff65e71bb2a1",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:2346394",
+    "name": "核桃仁（生） · USDA参照",
+    "description": "Nuts, walnuts, English, halves, raw",
+    "food_group": "fats",
+    "fdc_id": 2346394,
+    "data_type": "Foundation",
+    "publication_date": "10/28/2022",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/2346394/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": 730,
+      "protein_g": 14.6,
+      "fat_g": 69.7,
+      "carbohydrate_g": 10.9,
+      "fiber_g": 5.21,
+      "sodium_mg": 0.0,
+      "calcium_mg": 88.3,
+      "iron_mg": 2.24
+    },
+    "nutrient_provenance": {
+      "energy_kcal": {
+        "nutrient_id": 2047,
+        "unit": "kcal",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "protein_g": {
+        "nutrient_id": 1003,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fat_g": {
+        "nutrient_id": 1004,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "carbohydrate_g": {
+        "nutrient_id": 1005,
+        "unit": "g",
+        "derivation": {
+          "code": "NC",
+          "description": "Calculated",
+          "foodNutrientSource": {
+            "id": 2,
+            "code": "4",
+            "description": "Calculated or imputed"
+          }
+        }
+      },
+      "fiber_g": {
+        "nutrient_id": 1079,
+        "unit": "g",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "sodium_mg": {
+        "nutrient_id": 1093,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "calcium_mg": {
+        "nutrient_id": 1087,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      },
+      "iron_mg": {
+        "nutrient_id": 1089,
+        "unit": "mg",
+        "derivation": {
+          "code": "A",
+          "description": "Analytical",
+          "foodNutrientSource": {
+            "id": 1,
+            "code": "1",
+            "description": "Analytical or derived from analytical"
+          }
+        }
+      }
+    },
+    "allergen_candidates": [
+      "tree_nut"
+    ],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "b1b31dab5d171d396af112a3eb6775521c04d95e571560e123c3eb6bde136123",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  },
+  {
+    "id": "FDC:748608",
+    "name": "特级初榨橄榄油 · USDA参照",
+    "description": "Oil, olive, extra virgin",
+    "food_group": "fats",
+    "fdc_id": 748608,
+    "data_type": "Foundation",
+    "publication_date": "12/16/2019",
+    "retrieved_at": "2026-11-14",
+    "source": "USDA FoodData Central",
+    "license": "CC0-1.0",
+    "source_url": "https://fdc.nal.usda.gov/food-details/748608/nutrients",
+    "reference_amount": 100,
+    "reference_unit": "g",
+    "nutrients_per_100g": {
+      "energy_kcal": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbohydrate_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "calcium_mg": null,
+      "iron_mg": null
+    },
+    "nutrient_provenance": {},
+    "allergen_candidates": [],
+    "allergen_scope": "类别提示，不能代替完整配料与交叉接触标签核对。",
+    "raw_sha256": "6e5a06e27bf0dce34be2f5acac5f6c3fb23de983414004bf7a47981b2cc31022",
+    "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+    "dataset_release": "Foundation-2026-10",
+    "scope": "美国通用食品参照；以原文生熟/加工状态及可食部分100克为准，不等同中国品牌或餐馆菜品。未知成分不补零。"
+  }
+]

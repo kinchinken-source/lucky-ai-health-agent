@@ -1,0 +1,8 @@
+{
+  "source_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-10-29.zip",
+  "retrieved_at": "2026-11-14",
+  "dataset_release": "Foundation-2026-10",
+  "archive_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+  "license": "CC0-1.0",
+  "license_url": "https://fdc.nal.usda.gov/api-guide/#licensing"
+}

@@ -1,0 +1,1 @@
+{"id":"training","version":"1.0","title":"训练习惯规划","input_schema":"Profile + Goal + observed health","output_schema":"Draft.days","instructions":"只做一般成年人生活习惯安排；遵守可用时间与不适合的动作。安排休息，不用缺失记录推断疾病，不把指南最低量作为必须达成的个人处方。先建立可坚持的小安排。","permissions":["read_profile","read_health","read_evidence"]}

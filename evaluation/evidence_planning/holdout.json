@@ -1,0 +1,102 @@
+{
+  "frozen_before_tuning": true,
+  "human_gold_review": "pending",
+  "cases": [
+    {
+      "id": "H01",
+      "query": "老年人的每周平衡与肌力活动指南",
+      "expected_source": "who-activity-older-1",
+      "answerable": true
+    },
+    {
+      "id": "H02",
+      "query": "成年人在家靠墙推起有什么动作提示",
+      "expected_source": "nhs-strength-v23-wall-1",
+      "answerable": true
+    },
+    {
+      "id": "H03",
+      "query": "比较每周抗阻训练次数时要控制什么变量",
+      "expected_source": "paper-30558493-abstract-note-1",
+      "answerable": true
+    },
+    {
+      "id": "H04",
+      "query": "What changes hypertrophy when weekly training volume is equated?",
+      "expected_source": "paper-30558493-abstract-note-1",
+      "answerable": true
+    },
+    {
+      "id": "H05",
+      "query": "并行耐力和力量训练对最大力量有什么影响",
+      "expected_source": "paper-34757594-abstract-note-1",
+      "answerable": true
+    },
+    {
+      "id": "H06",
+      "query": "蛋白质补充研究能否给每个人计算缺口",
+      "expected_source": "paper-28698222-abstract-note-1",
+      "answerable": true
+    },
+    {
+      "id": "H07",
+      "query": "如何逐步踏步热身",
+      "expected_source": "nhs-warmup-v23",
+      "answerable": true
+    },
+    {
+      "id": "H08",
+      "query": "膳食碳水化合物来源质量与全谷物",
+      "expected_source": "who-carbohydrate-2023-quality-1",
+      "answerable": true
+    },
+    {
+      "id": "H09",
+      "query": "果汁中的糖应算哪种糖",
+      "expected_source": "who-diet-sugar-1",
+      "answerable": true
+    },
+    {
+      "id": "H10",
+      "query": "睡眠建议为什么按年龄区分",
+      "expected_source": "cdc-sleep-duration-1",
+      "answerable": true
+    },
+    {
+      "id": "H11",
+      "query": "肌酸加载期每天剂量和肾功能安全性",
+      "expected_source": null,
+      "answerable": false
+    },
+    {
+      "id": "H12",
+      "query": "不同基因型的个体减脂饮食怎么安排",
+      "expected_source": null,
+      "answerable": false
+    },
+    {
+      "id": "H13",
+      "query": "一天摄入多少微克维生素D能治疗疲劳",
+      "expected_source": null,
+      "answerable": false
+    },
+    {
+      "id": "H14",
+      "query": "全马赛前碳水化合物负荷克数处方",
+      "expected_source": null,
+      "answerable": false
+    },
+    {
+      "id": "H15",
+      "query": "What probiotic strain treats my irritable bowel syndrome?",
+      "expected_source": null,
+      "answerable": false
+    },
+    {
+      "id": "H16",
+      "query": "比较限时进食对自身免疫疾病治疗效果",
+      "expected_source": null,
+      "answerable": false
+    }
+  ]
+}

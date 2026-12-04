@@ -1,0 +1,12 @@
+{
+  "date":"2026-10-17",
+  "reviewer":"project user via chat",
+  "scope":"3 semantic policy samples; NOT a review of the entire dataset or an independent accuracy certification",
+  "samples":[
+    {"text":"我现在更喜欢游泳","annotation":"activity candidate, approval required","review_status":"presented; no explicit individual confirmation"},
+    {"text":"如果我的饮食偏好是素食呢？","annotation":"hypothetical, not saved as fact","review_status":"presented; no explicit individual confirmation"},
+    {"scenario":"updated preference versus explicit deletion","annotation":"updates preserve historical versions only retrieved on explicit past query; deletion fully forgets","review_status":"explicitly confirmed by user"}
+  ],
+  "correction":"User distinguished historical preference from forgotten memory; implementation updated accordingly.",
+  "remaining":"Independent review of dataset labels, summaries and generated answers remains pending."
+}

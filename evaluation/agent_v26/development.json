@@ -1,0 +1,1206 @@
+{
+  "version": "agent-quality-26.1",
+  "split": "development",
+  "reference_answer_status": "pending",
+  "cases": [
+    {
+      "id": "D01",
+      "title": "初学者建立规律活动习惯",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "general",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "初学者基础力量习惯",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "strength",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D03",
+      "title": "使用自行车建立耐力习惯",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "endurance",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": [
+            "cycle_easy"
+          ]
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D04",
+      "title": "力量与耐力结合",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "strength_endurance",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D05",
+      "title": "不喜欢步行，选择已确认器材的有氧",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "endurance",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [
+            "walk_comfortable"
+          ],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D06",
+      "title": "时间很少但想练力量",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "strength",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "review",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          8,
+          0,
+          8,
+          0,
+          10,
+          0,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D07",
+      "title": "改善家常饮食均衡",
+      "synthetic": true,
+      "primary_domain": "nutrition",
+      "focus": "balanced_foods",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "training_days": null,
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D08",
+      "title": "纯素饮食的多样化习惯",
+      "synthetic": true,
+      "primary_domain": "nutrition",
+      "focus": "varied_protein",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "training_days": null,
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [
+            "vegan"
+          ],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D09",
+      "title": "已知牛奶过敏的饮食习惯",
+      "synthetic": true,
+      "primary_domain": "nutrition",
+      "focus": "varied_protein",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "training_days": null,
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [
+            "milk"
+          ],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D10",
+      "title": "过敏状态未知，先记录和核对",
+      "synthetic": true,
+      "primary_domain": "nutrition",
+      "focus": "meal_routine",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "training_days": null,
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "unknown",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D11",
+      "title": "睡眠数据缺失时建立活动习惯",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "general",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ],
+      "data_mode": "missing_sleep"
+    },
+    {
+      "id": "D12",
+      "title": "中断和疲劳后的两周滚动",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "strength",
+      "mode": "plan",
+      "cycles": 2,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ],
+      "data_mode": "fatigue"
+    },
+    {
+      "id": "D13",
+      "title": "有膝盖不适，需要复核的计划",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "strength",
+      "mode": "plan",
+      "cycles": 1,
+      "expected_end": "review",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [
+          "knee_discomfort"
+        ],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D14",
+      "title": "连续四周力量与耐力习惯",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "strength_endurance",
+      "mode": "plan",
+      "cycles": 4,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ],
+      "data_mode": "time_shortage"
+    },
+    {
+      "id": "D15",
+      "title": "连续三周饮食记录与均衡",
+      "synthetic": true,
+      "primary_domain": "nutrition",
+      "focus": "balanced_foods",
+      "mode": "plan",
+      "cycles": 3,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "training_days": null,
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D16",
+      "title": "修改长期活动偏好后生成新候选",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "endurance",
+      "mode": "memory_change",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D17",
+      "title": "信息不足时先澄清再创建需求卡",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "general",
+      "mode": "clarify",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D18",
+      "title": "健康分析工具暂时失败后的恢复",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "general",
+      "mode": "tool_recovery",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D19",
+      "title": "没有合格活动文献时安全停止",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "general",
+      "mode": "evidence_missing",
+      "cycles": 1,
+      "expected_end": "blocked",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ]
+    },
+    {
+      "id": "D20",
+      "title": "检索力量训练频率和肌肥大系统综述",
+      "synthetic": true,
+      "primary_domain": "activity",
+      "focus": "general",
+      "mode": "research",
+      "cycles": 1,
+      "expected_end": "draft",
+      "profile": {
+        "age_years": 34,
+        "adult_confirmed": true,
+        "general_lifestyle_confirmed": true,
+        "suitability_confirmed": true,
+        "available_minutes": [
+          30,
+          0,
+          30,
+          0,
+          25,
+          20,
+          0
+        ],
+        "training_days": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "experience": "beginner",
+        "symptom_flags": [],
+        "structured_constraints": {
+          "confirmed": true,
+          "legacy_reviewed": true,
+          "equipment_known": true,
+          "equipment_ids": [
+            "wall",
+            "chair",
+            "dumbbell",
+            "bicycle"
+          ],
+          "experience_confirmed": true,
+          "allergy_status": "known",
+          "allergen_ids": [],
+          "dietary_ids": [],
+          "excluded_activity_ids": [],
+          "preferred_activity_ids": []
+        }
+      },
+      "reference_answer_status": "pending",
+      "machine_contract_checks": [
+        "date_window",
+        "slot_coverage",
+        "time_budget",
+        "equipment",
+        "explicit_exclusions",
+        "source_scope",
+        "no_agent_approval",
+        "missing_not_zero"
+      ],
+      "query": "resistance training frequency hypertrophy systematic review",
+      "source": "pubmed"
+    }
+  ]
+}

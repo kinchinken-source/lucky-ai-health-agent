@@ -1,0 +1,182 @@
+--- a/backend/database/timing.py
++++ b/backend/database/timing.py
+@@ -1,16 +1,30 @@
+-"""Times operations only; SQL text and bound values never become telemetry."""
++"""Metadata-only SQLite timing. Never record SQL text or bound health values."""
+ import sqlite3,time
+ from backend.observability.performance import observe
+-
++
+ class TimedConnection(sqlite3.Connection):
+     def execute(self,sql,parameters=()):
+         operation=(sql.lstrip().split(None,1) or [''])[0].upper()
+-        kind='sqlite.lock_acquire' if operation=='BEGIN' and 'IMMEDIATE' in sql.upper() else 'sqlite.write' if operation in ('INSERT','UPDATE','DELETE','REPLACE') else 'sqlite.query'
+-        started=time.perf_counter();status='ok'
+-        try:return super().execute(sql,parameters)
++        immediate=operation=='BEGIN' and 'IMMEDIATE' in sql.upper()
++        write=operation in ('INSERT','UPDATE','DELETE','REPLACE')
++        kind='sqlite.lock_acquire' if immediate else 'sqlite.write' if write else 'sqlite.query'
++        started=time.perf_counter();status='ok';was_in_transaction=self.in_transaction
++        try:
++            result=super().execute(sql,parameters)
++            if immediate or write and not was_in_transaction:
++                # Acquisition is complete: include work/logging while the lock
++                # is held, but not the wait to acquire BEGIN IMMEDIATE.
++                self._write_started=time.perf_counter()
++            return result
+         except sqlite3.Error:status='error';raise
+-        finally:observe(kind,time.perf_counter()-started,status=status,detail='begin' if kind=='sqlite.lock_acquire' else 'write' if kind=='sqlite.write' else 'read')
+-    def commit(self):
+-        started=time.perf_counter()
+-        try:return super().commit()
+-        finally:observe('sqlite.commit',time.perf_counter()-started,detail='commit')
++        finally:observe(kind,time.perf_counter()-started,status=status,detail='begin' if immediate else 'write' if write else 'read')
++    def _end_transaction(self,method):
++        started=time.perf_counter();status='ok';held=getattr(self,'_write_started',None)
++        try:return method()
++        except sqlite3.Error:status='error';raise
++        finally:
++            ended=time.perf_counter();self._write_started=None
++            observe('sqlite.commit' if method.__name__=='commit' else 'sqlite.rollback',ended-started,status=status)
++            if held is not None:observe('sqlite.transaction',ended-held,status=status,detail='write')
++    def commit(self):return self._end_transaction(super().commit)
++    def rollback(self):return self._end_transaction(super().rollback)
+--- a/backend/observability/performance.py
++++ b/backend/observability/performance.py
+@@ -7,7 +7,7 @@
+ from pathlib import Path
+-
++
+ CONTEXT=ContextVar('performance_context',default=None)
+-STAGES=frozenset(('circuit.open','circuit.half_open','circuit.closed','llm','tool','rag','bm25','bge','reranker','rrf','sqlite.query','sqlite.write','sqlite.lock_acquire','sqlite.commit',
++STAGES=frozenset(('circuit.open','circuit.half_open','circuit.closed','llm','tool','rag','bm25','bge','reranker','rrf','sqlite.query','sqlite.write','sqlite.lock_acquire','sqlite.commit','sqlite.rollback','sqlite.transaction',
+     'agent','agent.queue','provider.queue','llm.headers','llm.first_content','llm.complete','retry','cache.hit','cache.miss','cache.wait',
+     'task','task.queue','task.recovered','task.cancel','plan_collect','plan_draft','plan_validate','plan_approval','plan_publish','plan_review'))
+ LABELS=frozenset(('read','write','begin','commit','pragma','other','fake','deepseek','none','hit','miss','coalesced','expired','error','ok'))
+@@ -74,10 +74,13 @@
+-
++
+-
++
+ class PerformanceMiddleware:
+-    def __init__(self,app,metrics):self.app,self.metrics=app,metrics
++    def __init__(self,app,metrics,route_templates=None):self.app,self.metrics,self.route_templates=app,metrics,route_templates;self.patterns=None
+     async def __call__(self,scope,receive,send):
+         if scope['type']!='http' or not self.metrics.enabled:return await self.app(scope,receive,send)
+-        def endpoint():return getattr(scope.get('route'),'path','unmatched')
++        if self.patterns is None and self.route_templates:
++            self.patterns=[(re.compile('^'+re.sub(r'\\\{[^}]+\\\}',r'[^/]+',re.escape(p))+'$'),p) for p in self.route_templates()]
++        matched=next((p for pattern,p in (self.patterns or []) if pattern.fullmatch(scope['path'])),None)
++        def endpoint():return matched or getattr(scope.get('route'),'path','unmatched')
+         token=CONTEXT.set((self.metrics,endpoint));started=time.perf_counter();status=500
+         with self.metrics.lock:self.metrics.active+=1
+         async def wrapped(message):
+--- a/backend/api/app.py
++++ b/backend/api/app.py
+@@ -79,7 +79,7 @@
+     from backend.observability.performance import Metrics,PerformanceMiddleware
+     metrics=Metrics(settings.performance_run_id,settings.performance_workload,settings.performance_path,settings.performance_enabled)
+     app.state.metrics=metrics
+-    app.add_middleware(PerformanceMiddleware,metrics=metrics)
++    app.add_middleware(PerformanceMiddleware,metrics=metrics,route_templates=lambda:tuple(app.openapi()['paths']))
+     sink=JsonlSink(settings.trace_path or settings.db_path.with_suffix('.trace.jsonl'))
+     app.state.trace_sink=sink
+     app.add_middleware(ChatTraceMiddleware,sink=sink,synthetic=settings.synthetic)
+--- a/performance/run_matrix.py
++++ b/performance/run_matrix.py
+@@ -23,49 +23,55 @@
+  return {str(p.relative_to(REPO)):hashlib.sha256(p.read_bytes()).hexdigest() for folder in ('backend','performance') for p in sorted((REPO/folder).rglob('*.py'))}
+-
++
+ def main():
+- p=argparse.ArgumentParser();p.add_argument('--phase',required=True);p.add_argument('--duration',type=int,default=12);p.add_argument('--workloads',default='ABCD');p.add_argument('--users',default='1,5,10,20');p.add_argument('--optimized',action='store_true');p.add_argument('--wal',action='store_true');p.add_argument('--durable',action='store_true');p.add_argument('--no-admission',action='store_true');p.add_argument('--rag-index',type=Path,default=Path(os.getenv('LUCKY24_PUBLIC_INDEX','/tmp/lucky23-live-88xg_5c4/rag')));p.add_argument('--tools-bin',type=Path,default=TOOLS);args=p.parse_args()
++ p=argparse.ArgumentParser();p.add_argument('--phase',required=True);p.add_argument('--duration',type=int,default=12);p.add_argument('--workloads',default='ABCD');p.add_argument('--users',default='1,5,10,20');p.add_argument('--optimized',action='store_true');p.add_argument('--wal',action='store_true');p.add_argument('--durable',action='store_true');p.add_argument('--no-admission',action='store_true');p.add_argument('--repetitions',type=int,default=1);p.add_argument('--seed-dir',type=Path);p.add_argument('--rag-index',type=Path,default=Path(os.getenv('LUCKY24_PUBLIC_INDEX','/tmp/lucky23-live-88xg_5c4/rag')));p.add_argument('--tools-bin',type=Path,default=TOOLS);args=p.parse_args()
+  master=Path(tempfile.mkdtemp(prefix='lucky24-'+args.phase+'-'));BASE.mkdir(exist_ok=True,parents=True);(BASE/(args.phase+'-root.txt')).write_text(str(master))
+  env=os.environ|{'PYTHONPATH':str(REPO),'PYTHONDONTWRITEBYTECODE':'1','DEEPSEEK_API_KEY':'','OPENAI_API_KEY':'','LUCKY_SYNTHETIC':'1','HF_HUB_OFFLINE':'1','TRANSFORMERS_OFFLINE':'1','ANONYMIZED_TELEMETRY':'False','TOKENIZERS_PARALLELISM':'false'}
+- seed=Path(tempfile.mkdtemp(prefix='lucky24-seed-'));env['LUCKY24_ROOT']=str(seed)
+- with (seed/'seed.log').open('w') as log:
+-  r=launch([str(PY),'-B','-m','performance.seed'],seed,env,log);r.wait();assert r.returncode==0,(seed/'seed.log').read_text()
++ if args.duration<1 or not 1<=args.repetitions<=10:raise ValueError('Invalid bounded experiment duration/repetitions')
++ seed=args.seed_dir
++ if seed is None:
++  seed=Path(tempfile.mkdtemp(prefix='lucky24-seed-'));env['LUCKY24_ROOT']=str(seed)
++  with (seed/'seed.log').open('w') as log:
++   r=launch([str(PY),'-B','-m','performance.seed'],seed,env,log);r.wait();assert r.returncode==0,(seed/'seed.log').read_text()
++ else:
++  if not (seed/'seed.json').is_file() or not (seed/'synthetic.sqlite').is_file():raise ValueError('Synthetic seed input is incomplete')
+  # Reuse only the previously built PUBLIC guideline index, never a health database.
+  source=args.rag_index;public_index=master/'rag';shutil.copytree(source,public_index)
+  results=[];frozen=source_hashes();(master/'source-sha256.json').write_text(json.dumps(frozen,indent=2))
+- for workload in args.workloads:
+-  for users in map(int,args.users.split(',')):
+-   root=Path(tempfile.mkdtemp(prefix=f'lucky24-{args.phase}-{workload}-c{users}-'));env.update(LUCKY24_ROOT=str(root),LUCKY_PERFORMANCE_RUN_ID=f'{args.phase}-{workload}-{users}',LUCKY_PERFORMANCE_WORKLOAD=workload,
+-    LUCKY_PUBLIC_CACHE_ENABLED='1' if args.optimized else '0',LUCKY_CONCURRENCY_ENABLED='1' if args.optimized and not args.no_admission else '0',LUCKY_DB_WAL='1' if args.wal else '0',LUCKY_DB_BATCH_READS='1' if args.optimized else '0')
+-   shutil.copy2(seed/'synthetic.sqlite',root/'synthetic.sqlite');shutil.copy2(seed/'synthetic.checkpoints.sqlite',root/'synthetic.checkpoints.sqlite');shutil.copy2(seed/'seed.json',root/'seed.json');shutil.copytree(public_index,root/'rag');env['LUCKY_RAG_INDEX_DIR']=str(root/'rag');env['TMPDIR']=str(root)
+-   with socket.socket() as s:
+-    s.bind(('127.0.0.1',0));port=s.getsockname()[1]
+-   env.update(LUCKY_DB_PATH=str(root/'synthetic.sqlite'),LUCKY_SYNTHETIC_DATE='2026-11-12',LUCKY_PLANNING_ENABLED='1',LUCKY_PLANNING_ROLLING_ENABLED='1',LUCKY_AGENT_PRODUCT_ENABLED='1');env['LUCKY24_PORT']=str(port);env['LUCKY_TASKS_ENABLED']='1' if args.durable else '0';env['LUCKY24_DURABLE']='1' if args.durable else '0'
+-   with (root/'server.log').open('w') as log:
+-    server=launch([str(PY),'-B','-m','uvicorn','performance.fixture:app','--host','127.0.0.1','--port',str(port),'--no-access-log'],root,env,log)
+-    try:
+-     ready(port,server)
+-     worker=None
+-     if args.durable:
+-      worker=launch([str(PY),'-B','-m','backend.tasks.worker','--fake'],root,env,log)
+-     if workload=='C':
+-      r=httpx.post(f'http://127.0.0.1:{port}/api/performance/retrieval',json={'query':'一般成年人每周身体活动和肌肉强化活动指南'},timeout=60);assert r.status_code==200,r.text
+-     sampler=subprocess.Popen([str(args.tools_bin/'python'),str(REPO/'performance/sample_resources.py'),str(server.pid)+(','+str(worker.pid) if worker else ''),str(root/'resources.jsonl')],env=env,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+-     cmd=[str(args.tools_bin/'locust'),'-f',str(REPO/'performance/locustfile.py'),'--headless','--host',f'http://127.0.0.1:{port}','-u',str(users),'-r',str(users),'--run-time',str(args.duration)+'s','--stop-timeout','20' if args.durable else '5','--only-summary','--csv',str(root/'locust'),'--exit-code-on-error','0']
+-     started=time.time()
+-     with (root/'locust.log').open('w') as output:r=subprocess.run(cmd,env=env,stdout=output,stderr=subprocess.STDOUT)
+-     sampler.terminate();sampler.wait(timeout=5)
+-     metrics=httpx.get(f'http://127.0.0.1:{port}/api/performance/metrics').json();(root/'metrics-summary.json').write_text(json.dumps(metrics,indent=2))
+-     with sqlite3.connect(root/'synthetic.sqlite') as database:
+-      task_states=dict(database.execute('SELECT state,COUNT(*) FROM durable_tasks GROUP BY state').fetchall()) if database.execute("SELECT 1 FROM sqlite_master WHERE name='durable_tasks'").fetchone() else {}
+-     if source_hashes()!=frozen:raise RuntimeError('Source changed during load run; refuse a mixed-version comparison')
+-     cell=dict(task_states=task_states,phase=args.phase,workload=workload,users=users,root=str(root),duration=args.duration,started=started,locust_exit=r.returncode,data=seed.name,optimized=args.optimized,wal=args.wal,admission=not args.no_admission and args.optimized,durable=args.durable,source_sha256=source_hashes())
+-     results.append(cell);(master/'matrix.json').write_text(json.dumps(results,indent=2));print('CELL',args.phase,workload,users,r.returncode,root,flush=True)
+-    finally:
+-     import signal
+-     if locals().get('worker') and worker.poll() is None:
+-      os.killpg(worker.pid,signal.SIGINT);worker.wait(timeout=15)
+-     if server.poll() is None:os.killpg(server.pid,signal.SIGINT)
+-     try:server.wait(timeout=10)
+-     except subprocess.TimeoutExpired:os.killpg(server.pid,signal.SIGKILL);server.wait()
++ for repetition in range(1,args.repetitions+1):
++  for workload in args.workloads:
++   for users in map(int,args.users.split(',')):
++    root=Path(tempfile.mkdtemp(prefix=f'lucky24-{args.phase}-{workload}-c{users}-'));env.update(LUCKY24_ROOT=str(root),LUCKY_PERFORMANCE_RUN_ID=f'{args.phase}-{workload}-{users}-r{repetition}',LUCKY_PERFORMANCE_WORKLOAD=workload,
++     LUCKY_PUBLIC_CACHE_ENABLED='1' if args.optimized else '0',LUCKY_CONCURRENCY_ENABLED='1' if args.optimized and not args.no_admission else '0',LUCKY_DB_WAL='1' if args.wal else '0',LUCKY_DB_BATCH_READS='1' if args.optimized else '0')
++    shutil.copy2(seed/'synthetic.sqlite',root/'synthetic.sqlite');shutil.copy2(seed/'synthetic.checkpoints.sqlite',root/'synthetic.checkpoints.sqlite');shutil.copy2(seed/'seed.json',root/'seed.json');shutil.copytree(public_index,root/'rag');env['LUCKY_RAG_INDEX_DIR']=str(root/'rag');env['TMPDIR']=str(root)
++    with socket.socket() as s:
++     s.bind(('127.0.0.1',0));port=s.getsockname()[1]
++    env.update(LUCKY_DB_PATH=str(root/'synthetic.sqlite'),LUCKY_SYNTHETIC_DATE='2026-11-12',LUCKY_PLANNING_ENABLED='1',LUCKY_PLANNING_ROLLING_ENABLED='1',LUCKY_AGENT_PRODUCT_ENABLED='1');env['LUCKY24_PORT']=str(port);env['LUCKY_TASKS_ENABLED']='1' if args.durable else '0';env['LUCKY24_DURABLE']='1' if args.durable else '0'
++    with (root/'server.log').open('w') as log:
++     server=launch([str(PY),'-B','-m','uvicorn','performance.fixture:app','--host','127.0.0.1','--port',str(port),'--no-access-log'],root,env,log)
++     try:
++      ready(port,server)
++      worker=None
++      if args.durable:
++       worker=launch([str(PY),'-B','-m','backend.tasks.worker','--fake'],root,env,log)
++      if workload=='C':
++       r=httpx.post(f'http://127.0.0.1:{port}/api/performance/retrieval',json={'query':'一般成年人每周身体活动和肌肉强化活动指南'},timeout=60);assert r.status_code==200,r.text
++      sampler=subprocess.Popen([str(args.tools_bin/'python'),str(REPO/'performance/sample_resources.py'),str(server.pid)+(','+str(worker.pid) if worker else ''),str(root/'resources.jsonl')],env=env,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
++      cmd=[str(args.tools_bin/'locust'),'-f',str(REPO/'performance/locustfile.py'),'--headless','--host',f'http://127.0.0.1:{port}','-u',str(users),'-r',str(users),'--run-time',str(args.duration)+'s','--stop-timeout','20' if args.durable else '5','--only-summary','--csv',str(root/'locust'),'--exit-code-on-error','0']
++      started=time.time()
++      with (root/'locust.log').open('w') as output:r=subprocess.run(cmd,env=env,stdout=output,stderr=subprocess.STDOUT)
++      sampler.terminate();sampler.wait(timeout=5)
++      metrics=httpx.get(f'http://127.0.0.1:{port}/api/performance/metrics').json();(root/'metrics-summary.json').write_text(json.dumps(metrics,indent=2))
++      with sqlite3.connect(root/'synthetic.sqlite') as database:
++       task_states=dict(database.execute('SELECT state,COUNT(*) FROM durable_tasks GROUP BY state').fetchall()) if database.execute("SELECT 1 FROM sqlite_master WHERE name='durable_tasks'").fetchone() else {}
++      if source_hashes()!=frozen:raise RuntimeError('Source changed during load run; refuse a mixed-version comparison')
++      cell=dict(repetition=repetition,fake_llm_delay_seconds=float(env.get('LUCKY_FAKE_LLM_DELAY','.08')),seed_sha256=__import__('hashlib').sha256((seed/'synthetic.sqlite').read_bytes()).hexdigest(),task_states=task_states,phase=args.phase,workload=workload,users=users,root=str(root),duration=args.duration,started=started,locust_exit=r.returncode,data=seed.name,optimized=args.optimized,wal=args.wal,admission=not args.no_admission and args.optimized,durable=args.durable,source_sha256=source_hashes())
++      results.append(cell);(master/'matrix.json').write_text(json.dumps(results,indent=2));print('CELL',args.phase,workload,users,r.returncode,root,flush=True)
++     finally:
++      import signal
++      if locals().get('worker') and worker.poll() is None:
++       os.killpg(worker.pid,signal.SIGINT);worker.wait(timeout=15)
++      if server.poll() is None:os.killpg(server.pid,signal.SIGINT)
++      try:server.wait(timeout=10)
++      except subprocess.TimeoutExpired:os.killpg(server.pid,signal.SIGKILL);server.wait()
+  print('MATRIX',master,flush=True)
+ if __name__=='__main__':main()

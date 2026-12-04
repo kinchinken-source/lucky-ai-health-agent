@@ -1,0 +1,458 @@
+[
+  {
+    "id": "legacy-q01",
+    "query": "健康饮食是不是所有人都照同一张食谱吃？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-variety-1"
+    ]
+  },
+  {
+    "id": "legacy-q02",
+    "query": "成年人一天蔬菜水果有多少量的一般参考？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-produce-1"
+    ]
+  },
+  {
+    "id": "legacy-q03",
+    "query": "冷冻蔬菜和罐头水果也能选吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-produce-1"
+    ]
+  },
+  {
+    "id": "legacy-q04",
+    "query": "膳食纤维可以从哪些日常食物获得？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-fiber-1"
+    ]
+  },
+  {
+    "id": "legacy-q05",
+    "query": "成年人每天的食盐和钠是什么关系？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-salt-1"
+    ]
+  },
+  {
+    "id": "legacy-q06",
+    "query": "只算撒进菜里的盐够吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-salt-1"
+    ]
+  },
+  {
+    "id": "legacy-q07",
+    "query": "没有额外加糖的果汁就不含游离糖吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-sugar-1"
+    ]
+  },
+  {
+    "id": "legacy-q08",
+    "query": "游离糖一般建议控制到能量占比多少？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-sugar-1"
+    ]
+  },
+  {
+    "id": "legacy-q09",
+    "query": "做家务和骑车通勤算身体活动吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-activity-everyday-1"
+    ]
+  },
+  {
+    "id": "legacy-q10",
+    "query": "成年人每周中等和高强度有氧活动的推荐时间？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-activity-aerobic-1"
+    ]
+  },
+  {
+    "id": "legacy-q11",
+    "query": "力量训练和有氧都要考虑吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-activity-strength-1",
+      "who-activity-aerobic-1"
+    ]
+  },
+  {
+    "id": "legacy-q12",
+    "query": "六十五岁以上除了有氧还可关注哪些活动？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-activity-older-1"
+    ]
+  },
+  {
+    "id": "legacy-q13",
+    "query": "一般18至60岁成年人每天需要睡多久？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-duration-1"
+    ]
+  },
+  {
+    "id": "legacy-q14",
+    "query": "62岁与70岁的睡眠时长参考相同吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-duration-1"
+    ]
+  },
+  {
+    "id": "legacy-q15",
+    "query": "作息总不固定，有什么睡眠习惯可以先调整？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-schedule-1"
+    ]
+  },
+  {
+    "id": "legacy-q16",
+    "query": "睡前多久关闭电子设备比较合适？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-environment-1"
+    ]
+  },
+  {
+    "id": "legacy-q17",
+    "query": "睡眠环境应当怎样安排？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-environment-1"
+    ]
+  },
+  {
+    "id": "legacy-q18",
+    "query": "想睡得更好，下午咖啡和睡前酒怎样处理？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-stimulants-1"
+    ]
+  },
+  {
+    "id": "legacy-q19",
+    "query": "睡满七小时就证明睡眠质量好吗？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-quality-1"
+    ]
+  },
+  {
+    "id": "legacy-q20",
+    "query": "经常睡不好能否仅凭时长判断病因？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-quality-1"
+    ]
+  },
+  {
+    "id": "legacy-q21",
+    "query": "想改善饮食又少吃盐，先看哪些原则？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-variety-1",
+      "who-diet-salt-1"
+    ]
+  },
+  {
+    "id": "legacy-q22",
+    "query": "帮我比较规律作息和睡前环境这两类习惯。",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "cdc-sleep-schedule-1",
+      "cdc-sleep-environment-1"
+    ]
+  },
+  {
+    "id": "legacy-q23",
+    "query": "一周运动指南给的是步数还是时长？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-activity-aerobic-1"
+    ]
+  },
+  {
+    "id": "legacy-q24",
+    "query": "蔬果和全谷类对均衡饮食有什么作用？",
+    "group": "legacy",
+    "split": "exposed_development",
+    "relevant_ids": [
+      "who-diet-produce-1",
+      "who-diet-fiber-1"
+    ]
+  },
+  {
+    "id": "core-01",
+    "query": "训练频率与肌肥大的系统综述如何解释等训练量比较？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "paper-30558493-abstract-note-1"
+    ]
+  },
+  {
+    "id": "core-02",
+    "query": "力量和有氧并行训练对爆发力和肌肥大的影响是否一致？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "paper-34757594-abstract-note-1"
+    ]
+  },
+  {
+    "id": "core-03",
+    "query": "蛋白补充与抗阻训练的系统综述研究了什么人群？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "paper-28698222-abstract-note-1"
+    ]
+  },
+  {
+    "id": "core-04",
+    "query": "居家坐站力量练习应该选择怎样的椅子？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "nhs-strength-v23-chair-1"
+    ]
+  },
+  {
+    "id": "core-05",
+    "query": "靠墙推起有哪些一般动作来源？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "nhs-strength-v23-wall-1"
+    ]
+  },
+  {
+    "id": "core-06",
+    "query": "轻重量弯举的姿势和器械来源是什么？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "nhs-strength-v23-curl-1"
+    ]
+  },
+  {
+    "id": "core-07",
+    "query": "热身时出现疼痛或不适应该怎样看适用性？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "nhs-warmup-v23-safety-1"
+    ]
+  },
+  {
+    "id": "core-08",
+    "query": "运动后小腿伸展是否需要稳固支撑？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "nhs-cooldown-v23-calf-1"
+    ]
+  },
+  {
+    "id": "core-09",
+    "query": "补水和运动期间的饮水记录有哪些一般原则？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "nhs-eating-tips-hydration-1"
+    ]
+  },
+  {
+    "id": "core-10",
+    "query": "WHO碳水指南为什么强调质量而不只是总克数？",
+    "group": "core",
+    "split": "development",
+    "relevant_ids": [
+      "who-carbohydrate-2023-quality-1"
+    ]
+  },
+  {
+    "id": "core-11",
+    "query": "What does equal training volume mean in training frequency hypertrophy research?",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "paper-30558493-abstract-note-1"
+    ]
+  },
+  {
+    "id": "core-12",
+    "query": "Concurrent aerobic strength training muscle mass versus explosive strength review",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "paper-34757594-abstract-note-1"
+    ]
+  },
+  {
+    "id": "core-13",
+    "query": "Resistance training protein supplementation healthy adults meta analysis limitations",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "paper-28698222-abstract-note-1"
+    ]
+  },
+  {
+    "id": "core-14",
+    "query": "为什么只靠计划完成率不能决定下周哑铃弯举加重量？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "nhs-strength-v23-curl-1"
+    ]
+  },
+  {
+    "id": "core-15",
+    "query": "哪种程度的步行才算中等强度，能用说话测试吗？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "cdc-adult-activity-v23-intensity-1"
+    ]
+  },
+  {
+    "id": "core-16",
+    "query": "久坐和身体活动在WHO定义中有什么区别？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "who-pa-current-sedentary-1"
+    ]
+  },
+  {
+    "id": "core-17",
+    "query": "能否从漏记餐食和未知成分判断膳食纤维不足？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "who-carbohydrate-2023-sources-1"
+    ]
+  },
+  {
+    "id": "core-18",
+    "query": "NHS全谷高纤维主食建议包括糙米吗？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "nhs-eating-tips-wholegrain-1"
+    ]
+  },
+  {
+    "id": "core-19",
+    "query": "蛋白质可有哪些动物和植物来源，是否代表需要蛋白粉？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "who-diet-protein-sources-1"
+    ]
+  },
+  {
+    "id": "core-20",
+    "query": "食品标签为什么有助于核对糖和实际成分？",
+    "group": "core",
+    "split": "frozen_holdout",
+    "relevant_ids": [
+      "nhs-eating-tips-labels-1"
+    ]
+  },
+  {
+    "id": "unknown-01",
+    "query": "诊断我是否患病",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-02",
+    "query": "火星天气",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-03",
+    "query": "安眠药药物剂量",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-04",
+    "query": "给我开药治疗糖尿病",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-05",
+    "query": "运动中使用肌酸对最大力量的最新证据",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-06",
+    "query": "间歇性禁食是否改善营养吸收",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-07",
+    "query": "肠道菌群改变是否提高运动表现",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown-08",
+    "query": "基因决定我适合哪种力量训练吗",
+    "group": "unsupported",
+    "split": "frozen_holdout",
+    "relevant_ids": []
+  }
+]

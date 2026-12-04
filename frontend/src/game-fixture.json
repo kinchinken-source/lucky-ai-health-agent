@@ -1,0 +1,195 @@
+{
+  "scope": "real",
+  "is_demo": false,
+  "date": "2026-10-15",
+  "timezone": "Asia/Shanghai",
+  "pet": {
+    "id": 1,
+    "name": "米米",
+    "species": "cat",
+    "total_xp": 0.0,
+    "level": 1,
+    "stage": "baby",
+    "appearance_stage": "baby",
+    "mood": "期待陪伴"
+  },
+  "progression": {
+    "level": 1,
+    "xp_stage": "baby",
+    "level_start_xp": 0.0,
+    "next_level_xp": 1000.0,
+    "xp_to_next_level": 1000.0,
+    "progress_in_level": 0.0,
+    "level_cost": 1000.0,
+    "total_xp": 0.0,
+    "stage": "baby",
+    "appearance_stage": "baby",
+    "unlocked_stages": [
+      "baby"
+    ],
+    "unlocked_features": [],
+    "next_unlock": "累计 5,000 XP 解锁少年形象"
+  },
+  "balance": 0,
+  "daily_earned": 0,
+  "daily_max": 40,
+  "steps_total": 0,
+  "kcal_total": 0.0,
+  "closeness": 0,
+  "mood": "期待陪伴",
+  "vitality": "等待互动",
+  "rest_day": false,
+  "tasks": [
+    {
+      "id": "daily_login",
+      "name": "每日见面",
+      "reward": 5,
+      "completed": true,
+      "claimed": false,
+      "claimable": true,
+      "paused": false,
+      "target": null,
+      "current": null
+    },
+    {
+      "id": "daily_steps_goal",
+      "name": "个人步数目标",
+      "reward": 15,
+      "completed": false,
+      "claimed": false,
+      "claimable": false,
+      "paused": false,
+      "target": 6000,
+      "current": null
+    },
+    {
+      "id": "daily_active_kcal_goal",
+      "name": "个人活动目标",
+      "reward": 15,
+      "completed": false,
+      "claimed": false,
+      "claimable": false,
+      "paused": false,
+      "target": 300.0,
+      "current": null
+    },
+    {
+      "id": "daily_pet_interaction",
+      "name": "陪伴互动",
+      "reward": 5,
+      "completed": false,
+      "claimed": false,
+      "claimable": false,
+      "paused": false,
+      "target": null,
+      "current": null
+    }
+  ],
+  "achievements": [
+    {
+      "id": "steps_total:10000",
+      "metric": "steps_total",
+      "threshold": 10000,
+      "reward": 20,
+      "name": "累计 10,000 步",
+      "badge": "footprint",
+      "current": 0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "steps_total:50000",
+      "metric": "steps_total",
+      "threshold": 50000,
+      "reward": 40,
+      "name": "累计 50,000 步",
+      "badge": "footprint",
+      "current": 0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "steps_total:100000",
+      "metric": "steps_total",
+      "threshold": 100000,
+      "reward": 60,
+      "name": "累计 100,000 步",
+      "badge": "footprint",
+      "current": 0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "steps_total:500000",
+      "metric": "steps_total",
+      "threshold": 500000,
+      "reward": 150,
+      "name": "累计 500,000 步",
+      "badge": "footprint",
+      "current": 0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "kcal_total:10000",
+      "metric": "kcal_total",
+      "threshold": 10000,
+      "reward": 50,
+      "name": "累计 10,000 活动 kcal",
+      "badge": "flame",
+      "current": 0.0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "kcal_total:50000",
+      "metric": "kcal_total",
+      "threshold": 50000,
+      "reward": 100,
+      "name": "累计 50,000 活动 kcal",
+      "badge": "flame",
+      "current": 0.0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "kcal_total:100000",
+      "metric": "kcal_total",
+      "threshold": 100000,
+      "reward": 200,
+      "name": "累计 100,000 活动 kcal",
+      "badge": "flame",
+      "current": 0.0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "growth:youth",
+      "metric": "total_xp",
+      "threshold": 5000,
+      "reward": 0,
+      "name": "初长成 · 少年",
+      "badge": "youth",
+      "current": 0.0,
+      "unlocked": false,
+      "unlocked_at": null
+    },
+    {
+      "id": "growth:adult",
+      "metric": "total_xp",
+      "threshold": 15000,
+      "reward": 0,
+      "name": "独当一面 · 成年",
+      "badge": "adult",
+      "current": 0.0,
+      "unlocked": false,
+      "unlocked_at": null
+    }
+  ],
+  "ledger": [],
+  "goals": {
+    "steps": 6000,
+    "active_kcal": 300.0,
+    "pending": null
+  }
+}

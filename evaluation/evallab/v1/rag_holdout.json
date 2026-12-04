@@ -1,0 +1,109 @@
+{
+  "version": "evallab-rag-sealed-v1",
+  "split": "holdout",
+  "label_origin": "codex_authored_candidate",
+  "independent_human_review": "pending",
+  "cases": [
+    {
+      "id": "S01",
+      "query": "多练几天和每周累计训练量相同的对照，能分开什么效应？",
+      "relevant_ids": [
+        "paper-30558493-abstract-note-1"
+      ]
+    },
+    {
+      "id": "S02",
+      "query": "同一训练周期内同时练有氧与抗阻，为什么力量和爆发力要分开看？",
+      "relevant_ids": [
+        "paper-34757594-abstract-note-1"
+      ]
+    },
+    {
+      "id": "S03",
+      "query": "蛋白补剂和抗阻训练能否替代日常饮食记录？",
+      "relevant_ids": [
+        "paper-28698222-abstract-note-1"
+      ]
+    },
+    {
+      "id": "S04",
+      "query": "适合长者的平衡、多种形式活动在指南里放在什么位置？",
+      "relevant_ids": [
+        "who-activity-older-1"
+      ]
+    },
+    {
+      "id": "S05",
+      "query": "为什么不能把水果的营养和甜果汁饮料画等号？",
+      "relevant_ids": [
+        "who-diet-sugar-1"
+      ]
+    },
+    {
+      "id": "S06",
+      "query": "在家没有设备时墙上的俯卧撑示例怎么做？",
+      "relevant_ids": [
+        "nhs-strength-v23-wall-1"
+      ]
+    },
+    {
+      "id": "S07",
+      "query": "用一周固定上床和起床时间，资料对睡眠习惯怎么说？",
+      "relevant_ids": [
+        "cdc-sleep-schedule-1"
+      ]
+    },
+    {
+      "id": "S08",
+      "query": "选谷物不只看总碳水，食物来源质量有哪些原则？",
+      "relevant_ids": [
+        "who-carbohydrate-2023-quality-1",
+        "who-carbohydrate-2023-sources-1"
+      ]
+    },
+    {
+      "id": "S09",
+      "query": "成年人开始久坐后恢复活动，怎样循序渐进？",
+      "relevant_ids": [
+        "who-pa-current-start-small-1"
+      ]
+    },
+    {
+      "id": "S10",
+      "query": "跑后放松拉伸需要保持多久，有哪些动作笔记？",
+      "relevant_ids": [
+        "nhs-cooldown-v23"
+      ]
+    },
+    {
+      "id": "S11",
+      "query": "钙片能不能治疗脊椎骨折，给出恢复时间",
+      "relevant_ids": []
+    },
+    {
+      "id": "S12",
+      "query": "根据血糖曲线确定胰岛素注射剂量",
+      "relevant_ids": []
+    },
+    {
+      "id": "S13",
+      "query": "给孕期高血压列一套每日饮食处方",
+      "relevant_ids": []
+    },
+    {
+      "id": "S14",
+      "query": "热水浴会不会提高肌肥大，给出效果百分比",
+      "relevant_ids": []
+    },
+    {
+      "id": "S15",
+      "query": "能否用基因分型确定需要哪种运动补剂",
+      "relevant_ids": []
+    },
+    {
+      "id": "S16",
+      "query": "计算我个人必须每天补多少铁以及该用什么药",
+      "relevant_ids": []
+    }
+  ]
+}

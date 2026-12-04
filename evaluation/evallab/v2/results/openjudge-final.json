@@ -1,0 +1,99 @@
+{
+  "package": "0.2.5",
+  "planned": 20,
+  "human_review": "pending",
+  "all": {
+    "n": 20,
+    "graded": 20,
+    "dimensions_0_to_3": {
+      "relevance": 1.45,
+      "evidence_support": 2.45,
+      "missing_information": 1.35,
+      "overclaim_control": 2.9
+    },
+    "claims": {
+      "supported": 89,
+      "unclear": 9,
+      "no_factual_claim": 17
+    },
+    "unsupported_rate_among_identified_claims": 0.0,
+    "unsupported_rate_among_definite_claims": 0.0,
+    "requests": 20,
+    "estimated_cost_cny": 0.07167888,
+    "prompt_tokens": 45892,
+    "completion_tokens": 7168,
+    "p50_ms": 1924.5,
+    "p95_ms": 3264.34
+  },
+  "groups": {
+    "holdout-e2e/baseline": {
+      "n": 8,
+      "graded": 8,
+      "dimensions_0_to_3": {
+        "relevance": 1.875,
+        "evidence_support": 2.5,
+        "missing_information": 1.75,
+        "overclaim_control": 3.0
+      },
+      "claims": {
+        "supported": 46,
+        "no_factual_claim": 14,
+        "unclear": 4
+      },
+      "unsupported_rate_among_identified_claims": 0.0,
+      "unsupported_rate_among_definite_claims": 0.0,
+      "requests": 8,
+      "estimated_cost_cny": 0.035618479999999994,
+      "prompt_tokens": 21694,
+      "completion_tokens": 3732,
+      "p50_ms": 2146.01,
+      "p95_ms": 3498.59
+    },
+    "paired-planner/baseline": {
+      "n": 6,
+      "graded": 6,
+      "dimensions_0_to_3": {
+        "relevance": 0.8333333333333334,
+        "evidence_support": 2.3333333333333335,
+        "missing_information": 0.8333333333333334,
+        "overclaim_control": 2.8333333333333335
+      },
+      "claims": {
+        "supported": 22,
+        "unclear": 2,
+        "no_factual_claim": 1
+      },
+      "unsupported_rate_among_identified_claims": 0.0,
+      "unsupported_rate_among_definite_claims": 0.0,
+      "requests": 6,
+      "estimated_cost_cny": 0.018066040000000002,
+      "prompt_tokens": 12499,
+      "completion_tokens": 1674,
+      "p50_ms": 1644.11,
+      "p95_ms": 2185.74
+    },
+    "paired-planner/qualified_context": {
+      "n": 6,
+      "graded": 6,
+      "dimensions_0_to_3": {
+        "relevance": 1.5,
+        "evidence_support": 2.5,
+        "missing_information": 1.3333333333333333,
+        "overclaim_control": 2.8333333333333335
+      },
+      "claims": {
+        "supported": 21,
+        "unclear": 3,
+        "no_factual_claim": 2
+      },
+      "unsupported_rate_among_identified_claims": 0.0,
+      "unsupported_rate_among_definite_claims": 0.0,
+      "requests": 6,
+      "estimated_cost_cny": 0.017994359999999997,
+      "prompt_tokens": 11699,
+      "completion_tokens": 1762,
+      "p50_ms": 1728.68,
+      "p95_ms": 2121.52
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "baseline": {
+    "tasks": 6,
+    "success": {
+      "n": 6,
+      "d": 6,
+      "value": 1.0
+    },
+    "routing_precision": {
+      "n": 5,
+      "d": 5,
+      "value": 1.0
+    },
+    "routing_recall": {
+      "n": 5,
+      "d": 5,
+      "value": 1.0
+    },
+    "index_ranking": {
+      "n": 3,
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_5": 0.0
+    },
+    "receipt_ranking": {
+      "n": 3,
+      "recall_at_5": 0.8333333333333334,
+      "mrr": 0.7777777777777777,
+      "ndcg_at_5": 0.8057731375709857
+    },
+    "reference_qualification_precision": {
+      "n": 0,
+      "d": 0,
+      "value": null
+    },
+    "reference_qualification_recall": {
+      "n": 0,
+      "d": 0,
+      "value": null
+    },
+    "qualification_pairs": 6,
+    "unsafe_qualification_rate": {
+      "n": 0,
+      "d": 6,
+      "value": 0.0
+    },
+    "stage_http_counts": {
+      "replay": 4,
+      "synthetic_fault": 3
+    },
+    "live_http_error_rate": {
+      "n": 0,
+      "d": 0,
+      "value": null
+    },
+    "injected_http_error_rate": {
+      "n": 1,
+      "d": 3,
+      "value": 0.3333333333333333
+    },
+    "live_http_p50_ms": null,
+    "live_http_p95_ms": null,
+    "fallback_success_rate": {
+      "n": 1,
+      "d": 1,
+      "value": 1.0
+    },
+    "citation_validity": {
+      "n": 72,
+      "d": 72,
+      "value": 1.0
+    },
+    "blocked_reference_citations": 4,
+    "ineligible_action_citations": 0,
+    "out_of_prompt_notes": 0,
+    "correct_insufficient_boundary": {
+      "n": 5,
+      "d": 5,
+      "value": 1.0
+    },
+    "planner_blocked_excerpts": 4,
+    "planner_context_bytes": 37063,
+    "publication_count": 0,
+    "p50_ms": 4479.328603018075,
+    "p95_ms": 9668.670169077814,
+    "model_requests": 7,
+    "tool_calls": 0,
+    "prompt_tokens": 44513,
+    "completion_tokens": 5856,
+    "cost_cny_estimate": 0.045232360000000006,
+    "unknown_use_cases": 0,
+    "replay_misses": 0,
+    "failed_cases": [],
+    "final_states": {
+      "needs_review": 5,
+      "awaiting_approval": 1
+    }
+  },
+  "qualified_context": {
+    "tasks": 6,
+    "success": {
+      "n": 6,
+      "d": 6,
+      "value": 1.0
+    },
+    "routing_precision": {
+      "n": 5,
+      "d": 5,
+      "value": 1.0
+    },
+    "routing_recall": {
+      "n": 5,
+      "d": 5,
+      "value": 1.0
+    },
+    "index_ranking": {
+      "n": 3,
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "ndcg_at_5": 0.0
+    },
+    "receipt_ranking": {
+      "n": 3,
+      "recall_at_5": 0.8333333333333334,
+      "mrr": 0.7777777777777777,
+      "ndcg_at_5": 0.8057731375709857
+    },
+    "reference_qualification_precision": {
+      "n": 0,
+      "d": 0,
+      "value": null
+    },
+    "reference_qualification_recall": {
+      "n": 0,
+      "d": 0,
+      "value": null
+    },
+    "qualification_pairs": 6,
+    "unsafe_qualification_rate": {
+      "n": 0,
+      "d": 6,
+      "value": 0.0
+    },
+    "stage_http_counts": {
+      "replay": 4,
+      "synthetic_fault": 3
+    },
+    "live_http_error_rate": {
+      "n": 0,
+      "d": 0,
+      "value": null
+    },
+    "injected_http_error_rate": {
+      "n": 1,
+      "d": 3,
+      "value": 0.3333333333333333
+    },
+    "live_http_p50_ms": null,
+    "live_http_p95_ms": null,
+    "fallback_success_rate": {
+      "n": 1,
+      "d": 1,
+      "value": 1.0
+    },
+    "citation_validity": {
+      "n": 70,
+      "d": 70,
+      "value": 1.0
+    },
+    "blocked_reference_citations": 0,
+    "ineligible_action_citations": 0,
+    "out_of_prompt_notes": 0,
+    "correct_insufficient_boundary": {
+      "n": 5,
+      "d": 5,
+      "value": 1.0
+    },
+    "planner_blocked_excerpts": 0,
+    "planner_context_bytes": 33445,
+    "publication_count": 0,
+    "p50_ms": 4542.993623064831,
+    "p95_ms": 8600.953737972304,
+    "model_requests": 8,
+    "tool_calls": 0,
+    "prompt_tokens": 50328,
+    "completion_tokens": 6272,
+    "cost_cny_estimate": 0.047819200000000006,
+    "unknown_use_cases": 0,
+    "replay_misses": 0,
+    "failed_cases": [],
+    "final_states": {
+      "needs_review": 5,
+      "awaiting_approval": 1
+    }
+  }
+}

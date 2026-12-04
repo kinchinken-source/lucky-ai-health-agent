@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [[ $# -lt 2 || $# -gt 3 ]]; then
+  printf 'Usage: %s NEW_TMP_INSTANCE PUBLIC_INDEX [PORT]\n' "$0" >&2
+  exit 2
+fi
+project="$(cd "$(dirname "$0")/.." && pwd)"
+instance="$(realpath -m "$1")"
+index="$(realpath "$2")"
+port="${3:-18229}"
+if [[ "$instance" != /tmp/lucky27-protected-qa-* || "${instance%/*}" != /tmp || -e "$instance/instance.json" ]]; then
+  printf 'Use a new /tmp/lucky27-protected-qa-* directory.\n' >&2
+  exit 2
+fi
+cd "$project"
+python="$project/.venv-2/bin/python"
+[[ -f frontend/dist/index.html ]]
+export OPENAI_API_KEY= DEEPSEEK_API_KEY=synthetic-ui-fixture
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+if "$python" -B -c 'import json,sys; sys.exit(json.load(open(sys.argv[1]))["chunk_count"] != 38)' "$index/manifest.json"; then
+  export LUCKY_EVIDENCE_CORE_ENABLED=1 LUCKY_PLANNING_RESEARCH_ENABLED=1
+else
+  export LUCKY_EVIDENCE_CORE_ENABLED=0 LUCKY_PLANNING_RESEARCH_ENABLED=0
+fi
+"$python" -B -m backend.release.cli --root "$instance" init --port "$port" --rag-index "$index" --synthetic --fake
+"$python" -B - "$instance" "$project" <<'PY'
+import json, sys
+from pathlib import Path
+p=Path(sys.argv[1])/'instance.json'
+data=json.loads(p.read_text())
+data['frontend']=str(Path(sys.argv[2])/'frontend/dist')
+p.write_text(json.dumps(data))
+PY
+exec "$python" -B -m backend.release.manager --root "$instance"

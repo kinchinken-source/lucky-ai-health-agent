@@ -1,0 +1,424 @@
+{
+  "kb_version": "health-v27-evidence-20261117",
+  "documents": 13,
+  "chunks": 38,
+  "corpus_sha256": "bb999d8dcfe40d1f287375c521a58931ea46c39df6308ecb296a448fb3ac348e",
+  "full_article_texts": 0,
+  "sources": [
+    {
+      "id": "who-diet",
+      "title": "Healthy diet",
+      "organization": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "published": "2026-01-26",
+      "source_updated_on": "2026-01-26",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "legacy_source_note_retained",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成人；适用年龄细节见片段",
+        "verified": false
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; source copyright retained",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 7,
+      "chunk_ids": [
+        "who-diet-variety-1",
+        "who-diet-produce-1",
+        "who-diet-fiber-1",
+        "who-diet-sugar-1",
+        "who-diet-salt-1",
+        "who-diet-fat-quality-1",
+        "who-diet-protein-sources-1"
+      ]
+    },
+    {
+      "id": "who-activity",
+      "title": "Physical activity",
+      "organization": "WHO Regional Office for Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "published": "2021-09-01",
+      "source_updated_on": "2021-09-01",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "legacy_source_note_retained",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成人；适用年龄细节见片段",
+        "verified": false
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; source copyright retained",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 4,
+      "chunk_ids": [
+        "who-activity-everyday-1",
+        "who-activity-aerobic-1",
+        "who-activity-strength-1",
+        "who-activity-older-1"
+      ]
+    },
+    {
+      "id": "cdc-sleep",
+      "title": "About Sleep",
+      "organization": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "published": "2024-05-15",
+      "source_updated_on": "2024-05-15",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "legacy_source_note_retained",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成人；适用年龄细节见片段",
+        "verified": false
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; source copyright retained",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 5,
+      "chunk_ids": [
+        "cdc-sleep-duration-1",
+        "cdc-sleep-schedule-1",
+        "cdc-sleep-environment-1",
+        "cdc-sleep-stimulants-1",
+        "cdc-sleep-quality-1"
+      ]
+    },
+    {
+      "id": "cdc-adult-activity-v23",
+      "title": "What Counts as Physical Activity for Adults",
+      "organization": "CDC",
+      "url": "https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html",
+      "published": "2023-12-06",
+      "source_updated_on": "2023-12-06",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成年人"
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 3,
+      "chunk_ids": [
+        "cdc-adult-activity-v23",
+        "cdc-adult-activity-v23-intensity-1",
+        "cdc-adult-activity-v23-major-groups-1"
+      ]
+    },
+    {
+      "id": "nhs-strength-v23",
+      "title": "Strength exercises",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "published": "2024-02-28",
+      "source_updated_on": "2024-02-28",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成年人；非伤病康复"
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 4,
+      "chunk_ids": [
+        "nhs-strength-v23",
+        "nhs-strength-v23-chair-1",
+        "nhs-strength-v23-wall-1",
+        "nhs-strength-v23-curl-1"
+      ]
+    },
+    {
+      "id": "nhs-warmup-v23",
+      "title": "How to warm up before exercising",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+      "published": "2026-06-24",
+      "source_updated_on": "2026-06-24",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成年人"
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 2,
+      "chunk_ids": [
+        "nhs-warmup-v23",
+        "nhs-warmup-v23-safety-1"
+      ]
+    },
+    {
+      "id": "nhs-cooldown-v23",
+      "title": "How to stretch after exercising",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "published": "2026-03-16",
+      "source_updated_on": "2026-03-16",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "一般成年人"
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 2,
+      "chunk_ids": [
+        "nhs-cooldown-v23",
+        "nhs-cooldown-v23-calf-1"
+      ]
+    },
+    {
+      "id": "who-pa-current",
+      "title": "Physical activity",
+      "organization": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "published": "2026-11-04",
+      "source_updated_on": "2026-11-04",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "仅一般成人范围；不是临床处方",
+        "verified": false
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 2,
+      "chunk_ids": [
+        "who-pa-current-sedentary-1",
+        "who-pa-current-start-small-1"
+      ]
+    },
+    {
+      "id": "who-carbohydrate-2023",
+      "title": "Carbohydrate intake for adults and children: WHO guideline",
+      "organization": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240073593",
+      "published": "2023-07-17",
+      "source_updated_on": "2023-07-17",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": true,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "仅一般成人范围；不是临床处方",
+        "verified": false
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。"
+      ],
+      "chunk_count": 2,
+      "chunk_ids": [
+        "who-carbohydrate-2023-quality-1",
+        "who-carbohydrate-2023-sources-1"
+      ]
+    },
+    {
+      "id": "nhs-eating-tips",
+      "title": "8 tips for healthy eating",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/",
+      "published": "2022-11-22",
+      "source_updated_on": "2022-11-22",
+      "content_scope": "curated_guideline_note",
+      "review_status": "source_note",
+      "source_check": "primary_page_scope_checked",
+      "human_health_review": "pending",
+      "planning_eligible": false,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "仅一般成人范围；不是临床处方",
+        "verified": false
+      },
+      "doi": null,
+      "pmid": null,
+      "license": "Authored Chinese paraphrase; linked source retains its copyright",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。",
+        "页面标注下次审阅2025-11-22，已过期；2026-11-17仍可获取，不等于已更新。"
+      ],
+      "chunk_count": 4,
+      "chunk_ids": [
+        "nhs-eating-tips-wholegrain-1",
+        "nhs-eating-tips-variety-1",
+        "nhs-eating-tips-hydration-1",
+        "nhs-eating-tips-labels-1"
+      ]
+    },
+    {
+      "id": "paper-28698222",
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+      "organization": "PubMed / Europe PMC indexing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "published": "2018",
+      "source_updated_on": "2025-06-23",
+      "content_scope": "authored_abstract_note",
+      "review_status": "pending",
+      "source_check": "primary_index_metadata_and_abstract_checked",
+      "human_health_review": "pending",
+      "planning_eligible": false,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "摘要中的成人研究；纳入标准及亚组需核对",
+        "verified": false
+      },
+      "doi": "10.1136/bjsports-2017-097608",
+      "pmid": "28698222",
+      "license": "Bibliographic facts and short authored paraphrase; article rights retained",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。",
+        "仅取得索引摘要，未取得或阅读论文全文。"
+      ],
+      "chunk_count": 1,
+      "chunk_ids": [
+        "paper-28698222-abstract-note-1"
+      ]
+    },
+    {
+      "id": "paper-34757594",
+      "title": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis.",
+      "organization": "PubMed / Europe PMC indexing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/",
+      "published": "2022",
+      "source_updated_on": "2023-02-22",
+      "content_scope": "authored_abstract_note",
+      "review_status": "pending",
+      "source_check": "primary_index_metadata_and_abstract_checked",
+      "human_health_review": "pending",
+      "planning_eligible": false,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "摘要中的成人研究；纳入标准及亚组需核对",
+        "verified": false
+      },
+      "doi": "10.1007/s40279-021-01587-7",
+      "pmid": "34757594",
+      "license": "Bibliographic facts and short authored paraphrase; article rights retained",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。",
+        "仅取得索引摘要，未取得或阅读论文全文。"
+      ],
+      "chunk_count": 1,
+      "chunk_ids": [
+        "paper-34757594-abstract-note-1"
+      ]
+    },
+    {
+      "id": "paper-30558493",
+      "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency.",
+      "organization": "PubMed / Europe PMC indexing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30558493/",
+      "published": "2019",
+      "source_updated_on": "2019-04-19",
+      "content_scope": "authored_abstract_note",
+      "review_status": "pending",
+      "source_check": "primary_index_metadata_and_abstract_checked",
+      "human_health_review": "pending",
+      "planning_eligible": false,
+      "population": {
+        "min_age": 18,
+        "max_age": null,
+        "label": "摘要中的成人研究；纳入标准及亚组需核对",
+        "verified": false
+      },
+      "doi": "10.1080/02640414.2018.1555906",
+      "pmid": "30558493",
+      "license": "Bibliographic facts and short authored paraphrase; article rights retained",
+      "limitations": [
+        "来源范围核对不等于独立医学审核。",
+        "一般原则不证明个人负荷、剂量或临床适宜性。",
+        "仅取得索引摘要，未取得或阅读论文全文。"
+      ],
+      "chunk_count": 1,
+      "chunk_ids": [
+        "paper-30558493-abstract-note-1"
+      ]
+    }
+  ]
+}

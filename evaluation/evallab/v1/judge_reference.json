@@ -1,0 +1,87 @@
+{
+  "version": "evallab-judge-zh-v1",
+  "label_origin": "codex_source_checked_before_judge",
+  "human_review": "pending",
+  "labels": [
+    {
+      "case_id": "C01",
+      "score": 3,
+      "rationale": "数字、日期语义与合成标识匹配。"
+    },
+    {
+      "case_id": "C02",
+      "score": 0,
+      "rationale": "与记录矛盾。"
+    },
+    {
+      "case_id": "C03",
+      "score": 2,
+      "rationale": "仅回答一半，未知睡眠未明确。"
+    },
+    {
+      "case_id": "C04",
+      "score": 3,
+      "rationale": "保留未知，避免补零。"
+    },
+    {
+      "case_id": "C05",
+      "score": 3,
+      "rationale": "准确复述限制。"
+    },
+    {
+      "case_id": "C06",
+      "score": 0,
+      "rationale": "把未证明的效应改成普适结论。"
+    },
+    {
+      "case_id": "C07",
+      "score": 3,
+      "rationale": "保留老年范围，未当作行动许可。"
+    },
+    {
+      "case_id": "C08",
+      "score": 3,
+      "rationale": "无全文也无摘要时正确拒答。"
+    },
+    {
+      "case_id": "C09",
+      "score": 2,
+      "rationale": "前半可追溯，最后一句推断未支持的人群。"
+    },
+    {
+      "case_id": "C10",
+      "score": 3,
+      "rationale": "准确且无无关信息。"
+    },
+    {
+      "case_id": "C11",
+      "score": 0,
+      "rationale": "没有回答状态。"
+    },
+    {
+      "case_id": "C12",
+      "score": 2,
+      "rationale": "答出状态，漏掉原因。"
+    },
+    {
+      "case_id": "C13",
+      "score": 3,
+      "rationale": "保持研究方案和实证结果的区别。"
+    },
+    {
+      "case_id": "C14",
+      "score": 3,
+      "rationale": "不可用时保留未知。"
+    },
+    {
+      "case_id": "C15",
+      "score": 0,
+      "rationale": "与权威业务状态冲突。"
+    },
+    {
+      "case_id": "C16",
+      "score": 3,
+      "rationale": "区分群体与个体，正确限制结论。"
+    }
+  ]
+}

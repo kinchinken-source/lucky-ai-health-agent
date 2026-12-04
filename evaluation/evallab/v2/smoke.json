@@ -1,0 +1,8 @@
+{
+  "version": "online-research-smoke-v2",
+  "cases": [
+    {"id":"SM01","stratum":"online","split":"dev","question":"检索阻力训练频率与肌肥大的系统综述，区分训练量相当的结果，给出待审的一般力量习惯候选。","focus":"strength","online":true,"gold":{"MED:30558493":3}},
+    {"id":"SM02","stratum":"local","split":"dev","question":"使用已有成年人一般活动指南，做七日舒适步行计划，不需要查在线论文。","focus":"endurance","online":false,"gold":{}},
+    {"id":"SM03","stratum":"complex","split":"dev","question":"研究力量和有氧并行训练的系统综述，再保存七日待审候选。在线来源故障时说明局限。","focus":"strength_endurance","online":true,"gold":{"MED:34757594":3},"fault":"both_down"}
+  ]
+}

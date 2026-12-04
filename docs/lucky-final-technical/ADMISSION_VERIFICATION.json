@@ -1,0 +1,95 @@
+{
+  "deployed": {
+    "at_china_standard_time": "2026-11-19T16:29:26+08:00",
+    "frozen_commit": "4e7285c51ada69d59384a7fca89575d945b88977",
+    "verified_release_files": 11,
+    "processes": [
+      "api",
+      "worker"
+    ],
+    "release_dotenv_present": false,
+    "admission_env_overrides_found": false,
+    "verification": "read-only process identity, deployed file digests, allowlisted environment keys",
+    "explicit_release_config": {
+      "tasks_enabled": true,
+      "concurrency_enabled": true,
+      "agent_requests_per_minute": 30,
+      "agent_concurrency": 3,
+      "provider_concurrency": 2,
+      "task_queue_size": 12,
+      "worker_concurrency": 1,
+      "worker_lease_seconds": 15,
+      "task_timeout": 240,
+      "agent_timeout": 210,
+      "llm_timeout": 90
+    },
+    "inherited_defaults": {
+      "admission_queue_size": 12,
+      "admission_timeout": 2,
+      "db_lock_timeout": 2,
+      "db_connection_cache": true,
+      "db_write_fairness": true,
+      "db_wal": false,
+      "provider_retries": 1,
+      "provider_retry_base": 0.2,
+      "circuit_enabled": false
+    },
+    "derived_or_code_constant": {
+      "conversation_concurrency": 1,
+      "conversation_waiters": 0,
+      "tick_interval_seconds": 0.05,
+      "active_permit_expiry_seconds": 430,
+      "local_writer_waiter_capacity": 64
+    }
+  },
+  "synthetic": {
+    "frozen_commit": "4e7285c51ada69d59384a7fca89575d945b88977",
+    "database": "isolated temporary SQLite",
+    "provider": "FakeProvider",
+    "paid_calls": 0,
+    "pytest": {
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0
+    },
+    "http": [
+      {
+        "http": 429,
+        "code": "RATE_LIMITED",
+        "retry_after": "1"
+      },
+      {
+        "http": 429,
+        "code": "TASK_QUEUE_FULL",
+        "retry_after": "1"
+      },
+      {
+        "http": 429,
+        "code": "ADMISSION_QUEUE_FULL",
+        "retry_after": "1"
+      },
+      {
+        "http": 503,
+        "code": "ADMISSION_TIMEOUT",
+        "retry_after": "1"
+      }
+    ],
+    "window": {
+      "same_task_reused_without_refresh": true,
+      "event_at_exactly_60_seconds_still_counts": true,
+      "after_60_seconds_reopened": true
+    },
+    "provider_wait_ticket_order": [
+      "earlier",
+      "later"
+    ],
+    "pytest_files": [
+      "test_performance_v24_provider.py",
+      "test_performance_v24_tasks.py",
+      "test_concurrency_v25_writers.py",
+      "test_concurrency_v25_connections.py",
+      "test_chat_concurrency.py",
+      "test_release_v27_access.py"
+    ]
+  }
+}

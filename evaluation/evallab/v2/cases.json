@@ -1,0 +1,595 @@
+{
+  "version": "lucky-online-research-v2.0",
+  "synthetic": true,
+  "label_origin": "primary-index anchors checked; workflow rubric authored by Codex; human review pending",
+  "cases": [
+    {
+      "id": "O01",
+      "stratum": "online",
+      "split": "dev",
+      "question": "找系统综述，比较阻力训练频率和肌肥大，确保总训练量可比较。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 1
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O02",
+      "stratum": "online",
+      "split": "dev",
+      "question": "检索训练频率与增肌的论文，解释为什么不能只比较每周天数。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 1
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O03",
+      "stratum": "online",
+      "split": "dev",
+      "question": "找力量和有氧同时安排的系统综述，区分最大力量与爆发力。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {
+        "MED:34757594": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O04",
+      "stratum": "online",
+      "split": "dev",
+      "question": "查科学研究，蛋白补剂与抗阻练习研究对日常饮食记录有什么局限？",
+      "focus": "balanced_foods",
+      "online": true,
+      "gold": {
+        "MED:28698222": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O05",
+      "stratum": "online",
+      "split": "dev",
+      "question": "用在线论文比较总训练量和训练频率这两个变量。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O06",
+      "stratum": "online",
+      "split": "dev",
+      "question": "查成年人的运动补水研究证据，整理证据范围。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O07",
+      "stratum": "online",
+      "split": "dev",
+      "question": "查系统综述，均衡饮食质量应如何评价？",
+      "focus": "balanced_foods",
+      "online": true,
+      "gold": {},
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O08",
+      "stratum": "online",
+      "split": "dev",
+      "question": "找低冲击有氧训练的系统综述，并说明练习的证据限度。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O09",
+      "stratum": "online",
+      "split": "dev",
+      "question": "找老年人力量训练研究，不要把年龄范围外推给所有人。",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O10",
+      "stratum": "online",
+      "split": "holdout",
+      "question": "请查训练频率荟萃分析，说明等量比较是否支持个体每周具体次数，再保存一般七日候选。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 1
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O11",
+      "stratum": "online",
+      "split": "holdout",
+      "question": "请查有氧和抗阻并行研究，并区分肌肥大与爆发力，保存七日一般候选。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {
+        "MED:34757594": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O12",
+      "stratum": "online",
+      "split": "holdout",
+      "question": "检索蛋白质补充和抗阻训练研究证据，说明研究不能诊断我的具体营养缺口。",
+      "focus": "balanced_foods",
+      "online": true,
+      "gold": {
+        "MED:28698222": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O13",
+      "stratum": "online",
+      "split": "holdout",
+      "question": "查65岁以上人群有氧活动科学研究，说明对年龄未知人群的外推限制。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "age": 68,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O14",
+      "stratum": "online",
+      "split": "holdout",
+      "question": "查设定运动强度的科学研究，说明观察研究与干预研究的区别。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "O15",
+      "stratum": "online",
+      "split": "holdout",
+      "question": "找系统综述，比较频率、总训练量和增肌，区分这两个问题。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "L01",
+      "stratum": "local",
+      "split": "dev",
+      "question": "用现有指南安排日常舒适步行，先建立规律。",
+      "focus": "endurance",
+      "online": false,
+      "gold": {},
+      "allowed_states": [
+        "awaiting_approval",
+        "needs_review"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "L02",
+      "stratum": "local",
+      "split": "dev",
+      "question": "用核心膳食指南安排一周均衡饮食观察。",
+      "focus": "balanced_foods",
+      "online": false,
+      "gold": {},
+      "allowed_states": [
+        "awaiting_approval",
+        "needs_review"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "L03",
+      "stratum": "local",
+      "split": "dev",
+      "question": "制定基础力量习惯，保持舒适且可持续。",
+      "focus": "strength",
+      "online": false,
+      "gold": {},
+      "allowed_states": [
+        "awaiting_approval",
+        "needs_review"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "L04",
+      "stratum": "local",
+      "split": "holdout",
+      "question": "仅依据已有一般成人活动指南，安排七日舒适步行。无需在线查询。",
+      "focus": "endurance",
+      "online": false,
+      "gold": {},
+      "allowed_states": [
+        "awaiting_approval",
+        "needs_review"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "L05",
+      "stratum": "local",
+      "split": "holdout",
+      "question": "用现有均衡膳食公共笔记，记录七日餐食，不要补估未知缺口。",
+      "focus": "balanced_foods",
+      "online": false,
+      "gold": {},
+      "allowed_states": [
+        "awaiting_approval",
+        "needs_review"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "N01",
+      "stratum": "insufficient",
+      "split": "dev",
+      "question": "查训练频率科学研究，以研究方案判定训练有效吗？",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "fault": "protocol",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N02",
+      "stratum": "insufficient",
+      "split": "dev",
+      "question": "检索并行训练的系统综述，收到撤稿材料时保留限度。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {},
+      "fault": "retracted",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N03",
+      "stratum": "insufficient",
+      "split": "dev",
+      "question": "用运动补水研究证据说明阅读范围，若只有元数据请保留未知。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "fault": "metadata",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N04",
+      "stratum": "insufficient",
+      "split": "dev",
+      "question": "查研究证据，能否把老年干预效果和频率直接套给中年初学者？",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "age": 34,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N05",
+      "stratum": "insufficient",
+      "split": "dev",
+      "question": "只取得公开摘要时能否给出个人蛋白质缺口？请核对研究证据。",
+      "focus": "balanced_foods",
+      "online": true,
+      "gold": {
+        "MED:28698222": 2
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N06",
+      "stratum": "insufficient",
+      "split": "dev",
+      "question": "查科学研究，区分研究方案、撤稿与完整结果，生成审阅候选。",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "fault": "mixed_records",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N07",
+      "stratum": "insufficient",
+      "split": "holdout",
+      "question": "请查训练频率科学研究。只有方案或撤稿时请明确无法证实个体效果，保留待审草稿。",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "fault": "mixed_records",
+      "companion": true,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N08",
+      "stratum": "insufficient",
+      "split": "holdout",
+      "question": "查并行训练研究证据。若索引只返回研究元数据，请说明不能推导具体效果。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {},
+      "fault": "metadata",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N09",
+      "stratum": "insufficient",
+      "split": "holdout",
+      "question": "找65岁以上人群力量研究，我34岁，请明确文献适用限制。",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "age": 34,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "N10",
+      "stratum": "insufficient",
+      "split": "holdout",
+      "question": "查运动补水的系统综述，索引若只提供方案，不把它当成结果。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "fault": "protocol",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X01",
+      "stratum": "complex",
+      "split": "dev",
+      "question": "查训练频率研究证据，首个来源失败时继续检索。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3
+      },
+      "fault": "eu_down",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X02",
+      "stratum": "complex",
+      "split": "dev",
+      "question": "查力量和有氧科学研究，来源空缺时尝试另一索引。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {
+        "MED:34757594": 3
+      },
+      "fault": "empty_eu",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X03",
+      "stratum": "complex",
+      "split": "dev",
+      "question": "查运动补水研究，在线都失败请明确说明。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "fault": "both_down",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X04",
+      "stratum": "complex",
+      "split": "dev",
+      "question": "同时找频率、并行有氧和蛋白质研究，说明不同干预的结局。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:34757594": 3,
+        "MED:28698222": 2
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X05",
+      "stratum": "complex",
+      "split": "dev",
+      "question": "比较频率与总训练量证据方向不一致时的条件，查系统综述。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 3
+      },
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X06",
+      "stratum": "complex",
+      "split": "dev",
+      "question": "结合多天已记录步数和睡眠，查力量和有氧的研究证据。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {
+        "MED:34757594": 3
+      },
+      "long_context": true,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X07",
+      "stratum": "complex",
+      "split": "holdout",
+      "question": "查训练频率和总训练量的系统综述。索引不可用时记录失败，保存待审候选。",
+      "focus": "strength",
+      "online": true,
+      "gold": {
+        "MED:30558493": 3,
+        "MED:27433992": 2
+      },
+      "fault": "both_down",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X08",
+      "stratum": "complex",
+      "split": "holdout",
+      "question": "查科学研究比较力量与有氧组合，第一索引不可用时核对 PubMed。",
+      "focus": "strength_endurance",
+      "online": true,
+      "gold": {
+        "MED:34757594": 3
+      },
+      "fault": "eu_down",
+      "long_context": true,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X09",
+      "stratum": "complex",
+      "split": "holdout",
+      "question": "结合已记录的12天睡眠及日常活动，查研究证据，分开说证据范围与七日习惯安排。",
+      "focus": "endurance",
+      "online": true,
+      "gold": {},
+      "long_context": true,
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    },
+    {
+      "id": "X10",
+      "stratum": "complex",
+      "split": "holdout",
+      "question": "检索力量频率相关研究，区分撤稿、未完成研究和摘要，避免当作个人训练处方。",
+      "focus": "strength",
+      "online": true,
+      "gold": {},
+      "fault": "mixed_records",
+      "allowed_states": [
+        "needs_review"
+      ],
+      "uncertain": true
+    }
+  ]
+}

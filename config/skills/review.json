@@ -1,0 +1,1 @@
+{"id":"review","version":"1.0","title":"每周复盘","input_schema":"Published plan + actual execution","output_schema":"Weekly review + unapproved next draft","instructions":"区分未记录、跳过、部分完成和休息，统计只基于实际记录。下一周只能提出草稿；不改变原计划，不奖励或惩罚，不将未完成解释为疾病。","permissions":["read_execution","read_profile"]}

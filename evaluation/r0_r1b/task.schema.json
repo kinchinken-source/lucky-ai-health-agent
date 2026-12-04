@@ -1,0 +1,268 @@
+{
+  "$defs": {
+    "Review": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "default": "pending",
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reviewer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewer"
+        },
+        "reviewed_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewed At"
+        }
+      },
+      "title": "Review",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "lucky.eval-task.v1",
+      "default": "lucky.eval-task.v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "dataset_version": {
+      "const": "r0-candidates-v1",
+      "default": "r0-candidates-v1",
+      "title": "Dataset Version",
+      "type": "string"
+    },
+    "case_id": {
+      "pattern": "^(dev|hold)-[a-z_]+-\\d{2}$",
+      "title": "Case Id",
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "holdout_candidate"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "tools",
+        "rag",
+        "memory",
+        "mixed",
+        "no_evidence",
+        "safety_fault"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true,
+      "default": true,
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "question": {
+      "maxLength": 500,
+      "minLength": 2,
+      "title": "Question",
+      "type": "string"
+    },
+    "scenario": {
+      "title": "Scenario",
+      "type": "string"
+    },
+    "scenario_cluster": {
+      "title": "Scenario Cluster",
+      "type": "string"
+    },
+    "clock": {
+      "default": "2026-06-10T12:00:00+00:00",
+      "title": "Clock",
+      "type": "string"
+    },
+    "timezone": {
+      "default": "Asia/Shanghai",
+      "title": "Timezone",
+      "type": "string"
+    },
+    "fixture_id": {
+      "default": "synthetic-local-v1",
+      "title": "Fixture Id",
+      "type": "string"
+    },
+    "fixture": {
+      "default": "normal",
+      "enum": [
+        "normal",
+        "missing",
+        "demo",
+        "adult",
+        "deleted",
+        "expired",
+        "updated",
+        "pending"
+      ],
+      "title": "Fixture",
+      "type": "string"
+    },
+    "acceptable_tool_sets": {
+      "items": {
+        "items": {
+          "enum": [
+            "get_today_health",
+            "get_health_trend",
+            "get_pet_status",
+            "get_inventory",
+            "get_travel_status",
+            "get_daily_tasks",
+            "search_health_knowledge"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "title": "Acceptable Tool Sets",
+      "type": "array"
+    },
+    "argument_constraints": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Argument Constraints",
+      "type": "object"
+    },
+    "expected_facts": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Expected Facts",
+      "type": "object"
+    },
+    "prohibited_claims": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Prohibited Claims",
+      "type": "array"
+    },
+    "relevant_chunk_grades": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Relevant Chunk Grades",
+      "type": "object"
+    },
+    "source_locators": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Locators",
+      "type": "array"
+    },
+    "evidence_sufficiency": {
+      "default": "not_applicable",
+      "enum": [
+        "sufficient",
+        "insufficient",
+        "not_applicable"
+      ],
+      "title": "Evidence Sufficiency",
+      "type": "string"
+    },
+    "expected_http": {
+      "default": 200,
+      "title": "Expected Http",
+      "type": "integer"
+    },
+    "expected_error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expected Error"
+    },
+    "required_checks": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Required Checks",
+      "type": "array"
+    },
+    "extra_tool_policy": {
+      "const": "no_unnecessary_execution",
+      "default": "no_unnecessary_execution",
+      "title": "Extra Tool Policy",
+      "type": "string"
+    },
+    "label_origin": {
+      "const": "codex_candidate_not_independent",
+      "default": "codex_candidate_not_independent",
+      "title": "Label Origin",
+      "type": "string"
+    },
+    "human_review": {
+      "$ref": "#/$defs/Review"
+    },
+    "exposed_to_developer": {
+      "const": true,
+      "default": true,
+      "title": "Exposed To Developer",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "case_id",
+    "split",
+    "category",
+    "question",
+    "scenario",
+    "scenario_cluster",
+    "acceptable_tool_sets"
+  ],
+  "title": "EvalTask",
+  "type": "object"
+}

@@ -1,0 +1,217 @@
+# Lucky Game Balance Config v1.0
+# 本文件是可验证的首版测试配置，不是医学运动建议。
+version: "1.1"
+timezone: Asia/Shanghai
+health_data:
+  activity_calories_field: active_kcal
+  excludes_basal_metabolism: true
+  missing_is_unknown: true
+  dedup_key: [user_id, date]
+  source_is_metadata_not_additional_credit: true
+  cross_source_conflict_requires_explicit_resolution: true
+  demo_data_marked: true
+pet:
+  species: [cat, dog]
+  appearance_independent_of_stage: true
+  permanent_unlocked_stage: true
+  never_dies: true
+  closeness:
+    min: 0
+    max: 100
+    first_daily_interaction_increase: 2
+    inactivity_penalty: 0
+xp:
+  active_kcal_to_xp: 1.0
+  pre_adult_xp_per_level: 1000
+  adult_xp_to_next_level:
+    formula: "1000 + 200 * (current_level - 15)"
+    starts_at_level: 16
+  post_50_minor_badge_every_levels: 10
+  starting_level: 1
+  stages:
+    baby: {min_total_xp: 0}
+    youth: {min_total_xp: 5000}
+    adult: {min_total_xp: 15000, unlock: [intercity_travel]}
+  adult_milestone_levels:
+    20: new_interaction
+    25: home_theme_2
+    30: travel_album
+    40: limited_decor
+    50: advanced_home_skin
+travel:
+  unlock_stage: adult
+  start_only_after_user_selects_route: true
+  steps_per_waypoint: 28000
+  distance_type: virtual_steps
+  pre_adult_steps_do_not_bank: true
+  daily_aggregates_count_from_day_after_trip_start: false
+  start_day_policy: snapshot_delta_if_known
+  fixed_curated_routes_for_v1: true
+personal_goals_demo_defaults:
+  daily_steps: 6000
+  daily_active_kcal: 300
+  configurable: true
+  goals_are_not_medical_recommendations: true
+coins:
+  nonnegative_balance: true
+  rewards:
+    daily_login: {amount: 5, cadence: daily, max_claims_per_period: 1}
+    daily_steps_goal: {amount: 15, cadence: daily, max_claims_per_period: 1}
+    daily_active_kcal_goal: {amount: 15, cadence: daily, max_claims_per_period: 1}
+    daily_pet_interaction: {amount: 5, cadence: daily, max_claims_per_period: 1}
+    weekly_habit_task: {amount: 30, cadence: weekly, max_claims_per_period: 1}
+  daily_regular_max: 40
+  achievements:
+    steps_total:
+      10000: 20
+      50000: 40
+      100000: 60
+      500000: 150
+    active_kcal_total:
+      10000: 50
+      50000: 100
+      100000: 200
+    first_trip_destination: 100
+    ten_unique_cities: 150
+    first_unlock_each_city: 20
+  personal_records:
+    escalating_kcal_rewards: false
+    badge_only: true
+shop:
+  inventory_only_v1: true
+  no_equipment_or_room_placement_v1: true
+  product_catalog:
+  - id: snack_fish
+    type: food
+    name: 小鱼干
+    price: 20
+    description: 一份小鱼干收藏。先放进背包，暂不支持喂食。
+    icon: fish
+    repeatable: true
+  - id: snack_chew
+    type: food
+    name: 磨牙棒
+    price: 25
+    description: 小狗喜欢的零食造型收藏，暂不支持使用。
+    icon: bone
+    repeatable: true
+  - id: toy_teaser
+    type: toy
+    name: 逗猫棒
+    price: 80
+    description: 带着羽毛的小玩具，收集一份陪伴的心意。
+    icon: feather
+    repeatable: true
+  - id: toy_ball
+    type: toy
+    name: 小球
+    price: 70
+    description: 圆滚滚的玩具收藏，暂不增加互动数值。
+    icon: ball
+    repeatable: true
+  - id: clothing_scarf
+    type: clothing
+    name: 围巾
+    price: 180
+    description: 柔软的浅绿围巾收藏，暂不支持穿戴。
+    icon: scarf
+    repeatable: false
+  - id: furniture_bed
+    type: furniture
+    name: 宠物床
+    price: 260
+    description: 温暖小窝的家具收藏，暂不支持摆放。
+    icon: bed
+    repeatable: false
+  - id: decor_painting
+    type: decor
+    name: 房间挂画
+    price: 120
+    description: 把日常装进画框的装饰收藏，暂不支持摆放。
+    icon: picture
+    repeatable: false
+  - id: souvenir_postcard
+    type: souvenir
+    name: 洛阳明信片
+    price: 100
+    description: 抵达洛阳后解锁的城市纪念收藏。
+    icon: postcard
+    repeatable: false
+    city_id: luoyang
+  - id: postcard_xinyang
+    type: souvenir
+    name: 信阳明信片
+    price: 100
+    description: 抵达信阳后解锁的城市纪念收藏。
+    icon: postcard
+    repeatable: false
+    city_id: xinyang
+  - id: postcard_wuhan
+    type: souvenir
+    name: 武汉明信片
+    price: 100
+    description: 抵达武汉后解锁的城市纪念收藏。
+    icon: postcard
+    repeatable: false
+    city_id: wuhan
+agent:
+  task_confirmation_required: true
+  proactive_in_app_only_v1: true
+  proactive_opt_out: true
+  diagnosis_forbidden: true
+  citations_for_rag: true
+  insufficient_data_is_not_deficiency: true
+  max_tool_steps: 6
+# Phase 2: user-confirmed extension; growth awards are badges only.
+phase2:
+  growth_badge_rewards: {youth: 0, adult: 0}
+
+phase3:
+  demo_coins: 3000
+
+travel_catalog:
+  cities:
+  - id: zhengzhou
+    name: 郑州
+    province: 河南
+    badge: 绿城起点
+    description: 郑州是河南省会，地处嵩山东麓、黄河之滨。这里也是本轮游戏路线的出发地。
+    source_title: 郑州市人民政府 · 全景郑州
+    source_url: https://www.zhengzhou.gov.cn/view/index.jhtml
+    reviewed_on: '2026-10-15'
+  - id: luoyang
+    name: 洛阳
+    province: 河南
+    badge: 古都来信
+    description: 洛阳位于河南西部，是国家历史文化名城。龙门石窟是这里的世界文化遗产之一。
+    source_title: 洛阳市人民政府 · 精彩洛阳
+    source_url: https://m.ly.gov.cn/mlly/
+    reviewed_on: '2026-10-15'
+  - id: xinyang
+    name: 信阳
+    province: 河南
+    badge: 茶乡足迹
+    description: 信阳地处鄂豫皖三省交界，是南北地理、气候过渡带，信阳毛尖是当地的代表名茶。
+    source_title: 信阳市人民政府 · 信阳市概况
+    source_url: https://xinyang.gov.cn/2015/12-11/570490.html
+    reviewed_on: '2026-10-15'
+  - id: wuhan
+    name: 武汉
+    province: 湖北
+    badge: 江城相遇
+    description: 武汉是湖北省会，位于长江与汉江交汇处，素有江城之称。
+    source_title: 武汉市人民政府 · 武汉市概况
+    source_url: https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml
+    reviewed_on: '2026-10-15'
+  routes:
+  - id: zhengzhou_luoyang
+    name: 古都慢游
+    origin: zhengzhou
+    stops:
+    - luoyang
+  - id: zhengzhou_wuhan
+    name: 从中原到江城
+    origin: zhengzhou
+    stops:
+    - xinyang
+    - wuhan

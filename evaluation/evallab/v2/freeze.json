@@ -1,0 +1,33 @@
+{
+  "primary_change": "exclude sources marked excluded_from_action from Planner projection only",
+  "development_probe": [
+    "N06"
+  ],
+  "holdout_planner_pairs": [
+    "O10",
+    "O11",
+    "N07",
+    "X10",
+    "X08",
+    "L04"
+  ],
+  "e2e": [
+    "O10",
+    "O11",
+    "O12",
+    "L04",
+    "N07",
+    "N09",
+    "X07",
+    "X08"
+  ],
+  "human_review": "pending",
+  "files": {
+    "evaluation/evallab/v2/cases.json": "30cff93b7778d0c9442e098292ab74789ea82e6cceb50602ad3d40ac76a23c4d",
+    "evaluation/evallab/v2/anchors.json": "4f1ffbca943ef2ce6b367803d91b00599c498c5b3c432491915931248faf6527",
+    "backend/evaluation/online_research.py": "4cf1087d0745d334a39666fcd40c3422310d76c04dfd27e486e3ccf6d670ac4e",
+    "backend/evaluation/research_transport.py": "64ac9ac57663138007d662654584991c0cee913d16fe4c5ce3dd8fad19a75bd7",
+    "backend/rag/research_context.py": "b8e742a231fddfcf18f994f06a4c332041dbe5f148df3eb003c6e36e29a6f59a",
+    "backend/planning/research_step.py": "fb3dea90257d9ac90f9b2387640b0ae66a62726d9b574fa9f051bc08408d0545"
+  }
+}

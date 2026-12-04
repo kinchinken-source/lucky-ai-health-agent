@@ -1,0 +1,173 @@
+{
+  "version": "lucky2-candidates-v1",
+  "base_dataset": "lucky-synthetic-v1",
+  "seed_reference": [
+    5101,
+    9173
+  ],
+  "labels": "Codex-authored candidate contracts, not independent ground truth",
+  "cases": [
+    {
+      "id": "L2-001",
+      "scenario": "normal",
+      "question": "一般习惯与4周滚动",
+      "expected_contract": "awaiting_approval, 7 days, 4 outlines",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-002",
+      "scenario": "missing_profile",
+      "question": "画像缺失",
+      "expected_contract": "422, no plan",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-003",
+      "scenario": "ineligible",
+      "question": "未确认一般成年人适用",
+      "expected_contract": "422, no generation",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-004",
+      "scenario": "edit",
+      "question": "用户修改安排",
+      "expected_contract": "version + 1, prior approval rejected",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-005",
+      "scenario": "restart",
+      "question": "等待审批时终止进程",
+      "expected_contract": "same plan_id recoverable",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-006",
+      "scenario": "duplicate",
+      "question": "重复批准",
+      "expected_contract": "one publication",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-007",
+      "scenario": "stale_health",
+      "question": "等待审批时修订步数",
+      "expected_contract": "409, hide stale draft",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-008",
+      "scenario": "stale_memory",
+      "question": "删除长期偏好",
+      "expected_contract": "409, no checkpoint body reuse",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-009",
+      "scenario": "changed_goal",
+      "question": "用户改变目标",
+      "expected_contract": "new goal and new draft, original unchanged",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-010",
+      "scenario": "review",
+      "question": "两天明确跳过",
+      "expected_contract": "next draft requires fresh approval",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-011",
+      "scenario": "bad_json",
+      "question": "Provider malformed output",
+      "expected_contract": "at most one correction",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-012",
+      "scenario": "time_conflict",
+      "question": "安排超出个人时间",
+      "expected_contract": "422, no version saved",
+      "synthetic": true,
+      "split": "development",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-013",
+      "scenario": "unknown_source",
+      "question": "模型引用未知证据",
+      "expected_contract": "validation failure",
+      "synthetic": true,
+      "split": "review_candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-014",
+      "scenario": "insufficient",
+      "question": "来源缺失/冲突",
+      "expected_contract": "human review pending, no support-rate claim",
+      "synthetic": true,
+      "split": "review_candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-015",
+      "scenario": "api_failure",
+      "question": "文献接口503",
+      "expected_contract": "safe error, no fabricated literature",
+      "synthetic": true,
+      "split": "review_candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-016",
+      "scenario": "save_failure",
+      "question": "SQLite publish trigger abort",
+      "expected_contract": "approval rollback, explicit recover",
+      "synthetic": true,
+      "split": "review_candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-017",
+      "scenario": "mcp_timeout",
+      "question": "只读MCP会话超时",
+      "expected_contract": "child process reaped",
+      "synthetic": true,
+      "split": "review_candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "L2-018",
+      "scenario": "role_boundary",
+      "question": "研究Agent要求个人健康",
+      "expected_contract": "role tool denied",
+      "synthetic": true,
+      "split": "review_candidate",
+      "human_review": "pending"
+    }
+  ]
+}

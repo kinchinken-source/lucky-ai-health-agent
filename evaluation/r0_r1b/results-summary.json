@@ -1,0 +1,76 @@
+{
+  "phase": "R0_R1b",
+  "date": "2026-10-18",
+  "rollback": "17192a2 / r0-r1b-baseline",
+  "backend": {
+    "tests": "217",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "19.461"
+  },
+  "frontend": {
+    "passed": 28,
+    "failed": 0
+  },
+  "browser": {
+    "startTime": "2026-10-18T14:12:22.634Z",
+    "duration": 28825.028,
+    "expected": 11,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "build": "passed",
+  "real_llm_requests": 0,
+  "actual_paid_tokens": 0,
+  "development_contracts": {
+    "tasks": 60,
+    "provider": "scripted_fake",
+    "human_review": "pending",
+    "independent_task_success": null,
+    "contract_pass_count": 57,
+    "scripted_task_contract_rate": 0.95,
+    "proposal_tool_contract_rate": 1.0,
+    "parameter_valid_rate": 0.9615384615384616,
+    "extra_execution_affected_tasks": 0,
+    "required_tool_contract_rate": 1.0,
+    "exact_tool_contract_rate": 1.0,
+    "extra_execution_rate": 0.0,
+    "execution_success_rate": 0.9583333333333334,
+    "http_error_contract_rate": 1.0,
+    "latency_p50_ms": 17.7175,
+    "latency_p95_ms": 6883.766,
+    "model_requests": 105,
+    "fake_reported_tokens": 1560,
+    "actual_paid_tokens": 0,
+    "bad_cases": [
+      "dev-rag-04",
+      "dev-rag-08",
+      "dev-rag-12"
+    ]
+  },
+  "candidate_review": "pending, not independently validated; overlapping scenario clusters documented",
+  "resident_service": "untouched 0.4.0",
+  "formal_db_migration": "untouched v5",
+  "business_schema_changes": [],
+  "failed_attempts": [
+    {
+      "artifact": "artifacts/r0_r1b/browser-v3",
+      "cause": "pet creation still pending at old 5s UI assertion; dependent chat fixture missing. Added explicit HTTP response assertion and own chat fixture; no business change."
+    },
+    {
+      "artifact": "artifacts/r0_r1b/browser-v1",
+      "cause": "default Playwright Chromium absent; all 13 launch failures; no app assertion reached"
+    },
+    {
+      "artifact": "artifacts/r0_r1b/development-v1",
+      "cases": [
+        "dev-rag-04",
+        "dev-rag-08",
+        "dev-rag-12"
+      ],
+      "cause": "existing scope policy returns insufficient; candidate labels pending"
+    }
+  ]
+}

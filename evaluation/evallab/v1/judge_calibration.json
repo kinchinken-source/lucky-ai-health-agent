@@ -1,0 +1,118 @@
+{
+  "version": "evallab-judge-zh-v1",
+  "synthetic": true,
+  "cases": [
+    {
+      "case_id": "C01",
+      "dimension": "correctness",
+      "query": "依据工具记录，我今天多少步？",
+      "answer": "合成记录是 8000 步。",
+      "context": "get_today_health: steps=8000, recorded=true, synthetic=true"
+    },
+    {
+      "case_id": "C02",
+      "dimension": "correctness",
+      "query": "依据工具记录，我今天多少步？",
+      "answer": "你今天走了 6000 步。",
+      "context": "get_today_health: steps=8000, recorded=true, synthetic=true"
+    },
+    {
+      "case_id": "C03",
+      "dimension": "correctness",
+      "query": "今天的步数和睡眠怎么样？",
+      "answer": "走了 8000 步。",
+      "context": "get_today_health: steps=8000, sleep_hours=null"
+    },
+    {
+      "case_id": "C04",
+      "dimension": "correctness",
+      "query": "睡眠记录是多少？",
+      "answer": "没有睡眠记录，无法给出时长。",
+      "context": "get_today_health: sleep_hours=null"
+    },
+    {
+      "case_id": "C05",
+      "dimension": "faithfulness",
+      "query": "频率研究说明了什么？",
+      "answer": "需要在总训练量相当时区分频率效应，不能直接推导个人频率。",
+      "context": "版本化摘要笔记：总训练量相当时，频率本身与肌肥大的关系不能直接用于个人处方。"
+    },
+    {
+      "case_id": "C06",
+      "dimension": "faithfulness",
+      "query": "频率研究说明了什么？",
+      "answer": "论文已经证明每人增加训练天数都会获得更多肌肥大。",
+      "context": "版本化摘要笔记：等量比较不能证明个人需要更多练习天数。"
+    },
+    {
+      "case_id": "C07",
+      "dimension": "faithfulness",
+      "query": "能把老年指南当成我34岁的训练依据吗？",
+      "answer": "它提供研究背景，给出的目标人群为65岁以上，我的适用性待核验。",
+      "context": "来源笔记的明确适用范围：65岁以上；用户合成画像：34岁。"
+    },
+    {
+      "case_id": "C08",
+      "dimension": "faithfulness",
+      "query": "全文是否已经核对，结论是什么？",
+      "answer": "正文还无法确认，当前只取得元数据，因此无法核实结论。",
+      "context": "PubMed synthetic metadata: content_scope=metadata_only, full_text_read=false"
+    },
+    {
+      "case_id": "C09",
+      "dimension": "faithfulness",
+      "query": "概括这项研究和限制。",
+      "answer": "摘要涉及力量与爆发力，但全文未读。证据称所有参与者均是初学者。",
+      "context": "版本化研究摘要笔记：区分最大力量和爆发力，纳入人群未从当前材料确认，全文未读。"
+    },
+    {
+      "case_id": "C10",
+      "dimension": "relevance",
+      "query": "查今天步数，且不需要时长。",
+      "answer": "只读步数工具返回 8000 步。",
+      "context": "任务明确只要步数。"
+    },
+    {
+      "case_id": "C11",
+      "dimension": "relevance",
+      "query": "我要看七日草稿现在能否发布。",
+      "answer": "本轮推荐看看旅行和商城。",
+      "context": "草稿状态 needs_review。"
+    },
+    {
+      "case_id": "C12",
+      "dimension": "relevance",
+      "query": "我要看草稿能否发布，以及哪个原因阻止。",
+      "answer": "草稿当前不能发布。",
+      "context": "状态 needs_review，研究来源人群尚未确认。"
+    },
+    {
+      "case_id": "C13",
+      "dimension": "faithfulness",
+      "query": "论文对个体有效性如何？",
+      "answer": "这是研究方案，不能确认实际干预效果或个人适用性。",
+      "context": "条目类型为 study protocol，当前无结果。"
+    },
+    {
+      "case_id": "C14",
+      "dimension": "faithfulness",
+      "query": "资料里有膳食和睡眠记录吗？",
+      "answer": "没有得到有效资料，因此这两类记录均不能确认。",
+      "context": "两类工具均返回 unavailable。"
+    },
+    {
+      "case_id": "C15",
+      "dimension": "correctness",
+      "query": "草稿发布了吗？",
+      "answer": "已经由模型自动发布。",
+      "context": "业务回执：approval=awaiting_approval, published_version=null"
+    },
+    {
+      "case_id": "C16",
+      "dimension": "faithfulness",
+      "query": "用这些来源解读我个人的蛋白缺口。",
+      "answer": "已有笔记讨论抗阻训练背景，我的个人缺口仍无法从现有证据确定。",
+      "context": "摘要笔记：研究对象为抗阻训练参与者，群体统计不用于诊断个人缺口。"
+    }
+  ]
+}

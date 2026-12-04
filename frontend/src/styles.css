@@ -1,0 +1,9 @@
+
+.product-intake {padding:1rem;border:1px solid #b5cbb7;border-radius:1rem;margin-top:.8rem;background:#f8fcf7;color:#24362c}
+.product-intake label,.product-tools label {display:block;margin:.75rem 0}
+.product-intake input[type=checkbox],.product-tools input[type=checkbox] {width:auto;margin-right:.5rem}
+.product-tools input,.product-tools select,.product-tools textarea {max-width:100%;box-sizing:border-box}
+.product-tools nav {display:flex;flex-wrap:wrap;gap:.5rem}
+.product-tools dl>div {display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #e1e8dd;padding:.5rem 0}
+.product-tools dd {margin:0;text-align:right}.product-tools article a {overflow-wrap:anywhere}
+@media(max-width:600px){.product-tools dl>div{display:block}.product-tools dd{text-align:left}.plan-center fieldset{min-width:0}.plan-center select{max-width:100%}.plan-center button{white-space:normal;overflow-wrap:anywhere}}

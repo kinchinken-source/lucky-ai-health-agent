@@ -1,0 +1,149 @@
+{
+  "version": "evidence-scope-26.1",
+  "sources": {
+    "cdc-adult-activity-v23": {
+      "note_digest": "626421db7a35185366688945cd070f6a683dad0f8bf847719c2aa6159d45e221",
+      "url": "https://www.cdc.gov/physical-activity-basics/adding-adults/what-counts.html",
+      "topic": "activity",
+      "catalog_ids": [
+        "walk_comfortable",
+        "cycle_easy",
+        "band_row",
+        "bodyweight_pushup"
+      ],
+      "source_updated_on": "2023-12-06",
+      "checked_on": "2026-11-14",
+      "population": {
+        "min_age": 18,
+        "max_age": null
+      },
+      "evidence_type": "public_guideline_or_exercise_example",
+      "supports": "活动形式的一般示例；不证明个人强度或本周日程",
+      "scope_level": "activity_form",
+      "unsupported_dimensions": [
+        "personal_dose",
+        "medical_suitability",
+        "treatment_effect",
+        "guaranteed_outcome"
+      ],
+      "human_health_review": "pending",
+      "content_scope": "curated_guideline_note"
+    },
+    "nhs-strength-v23": {
+      "note_digest": "64f06cb6491206f3eab8093a9c634474761517517a5c79a82fce61950842abd4",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "topic": "activity",
+      "catalog_ids": [
+        "wall_press",
+        "sit_stand",
+        "mini_squat",
+        "calf_raise",
+        "side_leg_raise",
+        "dumbbell_curl"
+      ],
+      "source_updated_on": "2024-02-28",
+      "checked_on": "2026-11-14",
+      "population": {
+        "min_age": 18,
+        "max_age": null
+      },
+      "evidence_type": "public_guideline_or_exercise_example",
+      "supports": "文中列举的基础动作形式；稳定支撑和个体适宜性需确认",
+      "scope_level": "activity_form",
+      "unsupported_dimensions": [
+        "personal_dose",
+        "medical_suitability",
+        "treatment_effect",
+        "guaranteed_outcome"
+      ],
+      "human_health_review": "pending",
+      "content_scope": "curated_guideline_note"
+    },
+    "nhs-warmup-v23": {
+      "note_digest": "0d21d9f3f1d7a9262cd5dbd7d8d40b89116e69b3521535b8986055161a0640d6",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+      "topic": "activity",
+      "catalog_ids": [
+        "march_warmup",
+        "shoulder_warmup"
+      ],
+      "source_updated_on": "2026-06-24",
+      "checked_on": "2026-11-14",
+      "population": {
+        "min_age": 18,
+        "max_age": null
+      },
+      "evidence_type": "public_guideline_or_exercise_example",
+      "supports": "热身动作形式；不等同保证不受伤",
+      "scope_level": "activity_form",
+      "unsupported_dimensions": [
+        "personal_dose",
+        "medical_suitability",
+        "treatment_effect",
+        "guaranteed_outcome"
+      ],
+      "human_health_review": "pending",
+      "content_scope": "curated_guideline_note"
+    },
+    "nhs-cooldown-v23": {
+      "note_digest": "b995af6e540bed3592cd0f9aa8cb2b79cb9234db0575a51bbb4a6dfab5b29e14",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "topic": "activity",
+      "catalog_ids": [
+        "gentle_stretch",
+        "calf_stretch",
+        "recovery_mobility"
+      ],
+      "source_updated_on": "2026-03-16",
+      "checked_on": "2026-11-14",
+      "population": {
+        "min_age": 18,
+        "max_age": null
+      },
+      "evidence_type": "public_guideline_or_exercise_example",
+      "supports": "舒适范围伸展的一般形式；恢复日安排是待审应用选择",
+      "scope_level": "activity_form",
+      "unsupported_dimensions": [
+        "personal_dose",
+        "medical_suitability",
+        "treatment_effect",
+        "guaranteed_outcome"
+      ],
+      "human_health_review": "pending",
+      "content_scope": "curated_guideline_note"
+    },
+    "who-diet-variety-1": {
+      "note_digest": "ea724942c28d362c9d243ce3118329e6e77facf1efbc975956467861f2e2ba78",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "topic": "nutrition",
+      "catalog_ids": [
+        "record_meal",
+        "balanced_plate",
+        "fruit_variety",
+        "whole_grain",
+        "protein_variety",
+        "legume_habit",
+        "vegetable_variety",
+        "ingredient_check",
+        "meal_routine"
+      ],
+      "source_updated_on": "2026-01-26",
+      "checked_on": "2026-11-14",
+      "population": {
+        "min_age": 18,
+        "max_age": null
+      },
+      "evidence_type": "public_guideline_or_exercise_example",
+      "supports": "食物多样、平衡的一般原则；记录/核对任务是应用习惯工具，不是疗效结论",
+      "scope_level": "general_principle",
+      "unsupported_dimensions": [
+        "personal_dose",
+        "medical_suitability",
+        "treatment_effect",
+        "guaranteed_outcome"
+      ],
+      "human_health_review": "pending",
+      "content_scope": "curated_guideline_note"
+    }
+  }
+}
